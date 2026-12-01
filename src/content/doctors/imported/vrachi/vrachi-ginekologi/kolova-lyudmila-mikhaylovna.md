@@ -1,11 +1,20 @@
 ---
-url: "/vrachi/vrachi-ginekologi/kolova-lyudmila-mikhaylovna/"
-title: "Колова Людмила Михайловна, врач гинеколог-эндокринолог в Красноярске"
-description: "Колова Людмила Михайловна, врач гинеколог-эндокринолог. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
-name: "Колова Людмила Михайловна"
-specialty: "Врач гинеколог-эндокринолог"
-specialization: "Гинекология"
+hidden: false
+name: Колова Людмила Михайловна
+specialty: Врач гинеколог-эндокринолог
+photo: ''
 clinics:
-  - "kurchatova"
-  - "kansk"
+  - kurchatova
+  - kansk
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-ginekologi/
+experienceYears: null
+qualification: ''
+specialization: Гинекология
+education: []
+prices: []
+title: Колова Людмила Михайловна, врач гинеколог-эндокринолог в Красноярске
+description: Колова Людмила Михайловна, врач гинеколог-эндокринолог. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03.
+url: /vrachi/vrachi-ginekologi/kolova-lyudmila-mikhaylovna/
 ---
