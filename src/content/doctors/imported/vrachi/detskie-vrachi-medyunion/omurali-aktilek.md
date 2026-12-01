@@ -1,14 +1,22 @@
 ---
-url: "/vrachi/detskie-vrachi-medyunion/omurali-aktilek/"
-title: "Омурали Актилек, травматолог-ортопед в Красноярске"
-description: "Омурали Актилек, травматолог-ортопед. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
-name: "Омурали Актилек"
-specialty: "Травматолог-ортопед"
-specialization: "Травматология и ортопедия"
+hidden: false
+name: Омурали Актилек
+specialty: Травматолог-ортопед
+photo: ''
 clinics:
-  - "instrumentalnaya"
-  - "kansk"
+  - instrumentalnaya
+  - kansk
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-travmatologi-ortopedy/
+experienceYears: null
+qualification: ''
+specialization: Травматология и ортопедия
+education: []
 prices:
-  - name: "Консультация травматолога-ортопеда (первичная)"
+  - name: Консультация травматолога-ортопеда (первичная)
     price: 2900
+title: Омурали Актилек, травматолог-ортопед в Красноярске
+description: Омурали Актилек, травматолог-ортопед. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03.
+url: /vrachi/detskie-vrachi-medyunion/omurali-aktilek/
 ---
