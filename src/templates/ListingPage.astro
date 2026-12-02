@@ -26,7 +26,7 @@ if (d.of === 'doctors') {
   const all = await getCollection('doctors');
   // A section lists the doctors whose card has it under «Показывать в разделах
   // врачей» (`groups`); «Все врачи» lists everyone
-  const everyone = /^Все врачи/.test(d.h1);
+  const everyone = d.url === '/vrachi/' || /^Все врачи/.test(d.h1);
   const picked = all.filter((doc) => everyone || doc.data.groups.includes(d.url));
   doctors = picked.sort((a, b) => a.data.name.localeCompare(b.data.name, 'ru'));
   // Specialty filters: the doctor sections under /vrachi/
