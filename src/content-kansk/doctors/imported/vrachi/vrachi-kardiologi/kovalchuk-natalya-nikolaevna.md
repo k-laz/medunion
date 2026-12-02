@@ -7,4 +7,6 @@ specialty: "Кардиолог"
 specialization: "Кардиология"
 clinics:
   - "kansk"
+groups:
+  - /vrachi/vrachi-kardiologi/
 ---

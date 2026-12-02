@@ -8,7 +8,6 @@ doctors:
   - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
   - "imported/vrachi/vrachi-medyunion/khitrova-ekaterina-nikolaevna"
   - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
-  - "imported/vrachi/vrachi-medyunion/malakhaeva-zhanna-vyacheslavovna"
 related:
   - "/uslugi/centr/travmatologiya-i-ortopediya/ultrasonografiya-sustavov/"
 ---

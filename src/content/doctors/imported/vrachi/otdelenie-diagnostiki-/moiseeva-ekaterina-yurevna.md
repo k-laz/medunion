@@ -11,6 +11,9 @@ clinics:
   - "kurchatova"
 education:
   - "1986 г. - Диплом по специальности «Лечебное дело», КГМУ"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/otdelenie-diagnostiki-/
 ---
 
 Прием взрослых и детей с 0 лет.

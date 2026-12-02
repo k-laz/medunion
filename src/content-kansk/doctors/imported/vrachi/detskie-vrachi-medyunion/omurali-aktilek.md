@@ -8,4 +8,7 @@ specialization: "Травматология и ортопедия"
 clinics:
   - "instrumentalnaya"
   - "kansk"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-travmatologi-ortopedy/
 ---

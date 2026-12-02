@@ -40,7 +40,7 @@ const others = (Object.keys(clinics) as ClinicKey[]).filter((k) => k !== key);
         </div>
         <div>
           <dt>Телефоны</dt>
-          <dd class="clinic-phones">{c.phones.map((p) => <a href={`tel:${p.tel}`}>{p.display}</a>)}</dd>
+          <dd class="clinic-phones">{c.phones.map((p) => <p>{p.label && <span class="phone-label">{p.label}</span>}<a href={`tel:${p.tel}`}>{p.display}</a></p>)}</dd>
         </div>
         <div>
           <dt>Работаем</dt>

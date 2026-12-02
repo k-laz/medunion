@@ -19,4 +19,6 @@ prices:
     price: 3100
   - name: "Консультация травматолога-ортопеда (первичная) + УЗИ суставов"
     price: 4200
+groups:
+  - /vrachi/vrachi-travmatologi-ortopedy/
 ---

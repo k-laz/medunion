@@ -8,6 +8,8 @@ specialization: "Нефрология"
 experienceYears: 25
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/vrachi-nefrologi/
 ---
 
 #### Образование

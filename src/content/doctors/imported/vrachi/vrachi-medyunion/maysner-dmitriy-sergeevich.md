@@ -48,4 +48,7 @@ prices:
     price: 500
   - name: "Нанесение лекарственных веществ на слизистую оболочку глотки"
     price: 330
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-otorinolaringologi/
 ---

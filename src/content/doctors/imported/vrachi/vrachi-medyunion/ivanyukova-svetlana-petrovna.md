@@ -7,4 +7,7 @@ specialty: "Невролог, психоневролог, психотерапе
 specialization: "Неврология"
 clinics:
   - "instrumentalnaya"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-nevrologi/
 ---

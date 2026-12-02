@@ -8,6 +8,10 @@ specialization: "Травматология и ортопедия, Прокто�
 experienceYears: 7
 clinics:
   - "kansk"
+groups:
+  - /vrachi/vrachi-khirurgi/
+  - /vrachi/vrachi-proktologi/
+  - /vrachi/vrachi-travmatologi-ortopedy/
 ---
 
 \- 2015 - Красноярский государственный медицинский университет имени профессора Войно-Ясенецкого (лечебное дело)

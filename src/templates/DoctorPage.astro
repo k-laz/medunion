@@ -77,13 +77,38 @@ const education = parsed.filter((e) => !isCourse(e)).sort(byYear);
 const courses = parsed.filter(isCourse).sort((a, b) => b.year.localeCompare(a.year) || a.i - b.i);
 const COURSES_SHOWN = 5;
 
-// Other doctors of the same department: the section this doctor's page sits in
-const section = d.url.split('/').slice(0, 3).join('/') + '/';
-const sectionList = (await getCollection('listings')).find((l) => l.data.url === section);
-const colleagues = (await getCollection('doctors'))
-  .filter((x) => x.id !== entry.id && (x.data.url.startsWith(section) || sectionList?.data.members?.includes(x.data.url)))
-  .sort((a, b) => a.data.name.localeCompare(b.data.name, 'ru'))
-  .slice(0, 3);
+// Other doctors of the same specialty: the first specialty on this doctor's card
+// («Травматолог-ортопед, проктолог» -> traumatologists), matched in theirs
+const SPECIALTY_KINDS: [string, RegExp][] = [
+  ['uzi', /ультразвук|узд/i], ['xray', /рентгенолог/i], ['func', /функциональн/i], ['endoscopy', /эндоскопист/i],
+  ['trauma', /травматолог|ортопед/i], ['neuro', /невролог|психоневролог/i], ['neurosurgery', /нейрохирург/i],
+  ['uro', /уролог/i], ['ent', /оториноларинголог|отоларинголог/i], ['cardio', /кардиолог|аритмолог/i],
+  ['gyn', /гинеколог/i], ['gastro', /гастроэнтеролог/i], ['endo', /(?<!гинеколог-)эндокринолог/i],
+  ['derm', /дерматолог|дерматовенеролог/i], ['allergy', /аллерголог|иммунолог/i], ['pulmo', /пульмонолог/i],
+  ['procto', /проктолог/i], ['vascular', /флеболог|сосудист/i], ['mammo', /маммолог|онколог/i],
+  ['nephro', /нефролог/i], ['pediatr', /педиатр|неонатолог/i], ['massage', /массаж/i],
+  ['surgery', /(^|,\s*)хирург/i], ['therapy', /(^|[\s,])терапевт/i],
+];
+const kindsOf = (sp: string) =>
+  SPECIALTY_KINDS.map(([k, re]) => [k, sp.search(re)] as const).filter(([, i]) => i >= 0).sort((a, b) => a[1] - b[1]).map(([k]) => k);
+const mainKind = kindsOf(d.specialty)[0];
+// «Все»: the doctors' section of that specialty
+const KIND_PAGE: Record<string, string> = {
+  uzi: 'otdelenie-diagnostiki-', xray: 'otdelenie-diagnostiki-', func: 'otdelenie-diagnostiki-', endoscopy: 'otdelenie-diagnostiki-',
+  trauma: 'vrachi-travmatologi-ortopedy', neuro: 'vrachi-nevrologi', neurosurgery: 'vrachi-neyrokhirurgi', uro: 'vrachi-urologi',
+  ent: 'vrachi-otorinolaringologi', cardio: 'vrachi-kardiologi', gyn: 'vrachi-ginekologi', gastro: 'vrachi-gastroenterologi',
+  endo: 'vrachi-endokrinologi', derm: 'vrachi-dermatologi-dermatovenerologi', allergy: 'vrachi-allergologi', pulmo: 'vrachi-pulmonologi',
+  procto: 'vrachi-proktologi', vascular: 'vrachi-sosudistye-khirurgi-flebologi', mammo: 'vrachi-onkologi-mammologi', nephro: 'vrachi-nefrologi',
+  pediatr: 'vrachi-pediatry', surgery: 'vrachi-khirurgi', therapy: 'vrachi-terapevty',
+};
+const kindPage = mainKind && KIND_PAGE[mainKind] ? `/vrachi/${KIND_PAGE[mainKind]}/` : '/vrachi/';
+const section = (await getCollection('listings')).some((l) => l.data.url === kindPage) ? kindPage : '/vrachi/';
+const colleagues = mainKind
+  ? (await getCollection('doctors'))
+      .filter((x) => x.id !== entry.id && kindsOf(x.data.specialty).includes(mainKind))
+      .sort((a, b) => a.data.name.localeCompare(b.data.name, 'ru'))
+      .slice(0, 3)
+  : [];
 
 const anchors = [
   hasText && { id: 'about', label: 'О враче' },
@@ -207,7 +232,7 @@ const anchors = [
     {colleagues.length > 0 && (
       <section class="block">
         <div class="block-head">
-          <h2>Другие врачи отделения</h2>
+          <h2>Другие врачи этой специальности</h2>
           <a class="link-more" href={section}>Все</a>
         </div>
         <div class="doctor-grid">

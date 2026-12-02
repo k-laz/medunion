@@ -7,4 +7,7 @@ specialty: "Педиатр"
 specialization: "Педиатрия, Неонатология"
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-pediatry/
 ---

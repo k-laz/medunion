@@ -17,4 +17,6 @@ prices:
     price: 650
   - name: "Электрокардиограмма (ЭКГ) с нагрузкой"
     price: 900
+groups:
+  - /vrachi/vrachi-kardiologi/
 ---

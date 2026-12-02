@@ -11,6 +11,9 @@ clinics:
 prices:
   - name: "Консультация нейрохирурга"
     price: 3200
+groups:
+  - /vrachi/vrachi-khirurgi/
+  - /vrachi/vrachi-neyrokhirurgi/
 ---
 
 ### Консультации по вопросам:

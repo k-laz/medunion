@@ -11,4 +11,6 @@ prices:
     price: 3000
   - name: "Консультация терапевта (первичная)"
     price: 3000
+groups:
+  - /vrachi/vrachi-terapevty/
 ---

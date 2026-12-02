@@ -6,7 +6,6 @@ h1: "Кардиология"
 doctors:
   - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
   - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
-  - "imported/vrachi/vrachi-medyunion/malakhaeva-zhanna-vyacheslavovna"
 related:
   - "/uslugi/diagnostika/ultrazvukovaya-diagnostika/ekho-serdtsa/"
   - "/uslugi/diagnostika/funktsionalnaya-diagnostika/kholterovskoe-monitorirovanie/"

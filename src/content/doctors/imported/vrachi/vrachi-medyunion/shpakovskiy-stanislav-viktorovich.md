@@ -7,4 +7,6 @@ specialty: "Массажист"
 specialization: "Медицинский массаж"
 clinics:
   - "instrumentalnaya"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
 ---

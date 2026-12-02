@@ -8,6 +8,8 @@ specialization: "УЗИ, функциональная диагностика"
 experienceYears: 18
 clinics:
   - "instrumentalnaya"
+groups:
+  - /vrachi/otdelenie-diagnostiki-/
 ---
 
 Ультразвуковая диагностика, №112404/0003637, до 14.02.2025

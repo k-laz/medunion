@@ -7,4 +7,7 @@ specialty: "Уролог"
 specialization: "Урология"
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-urologi/
 ---

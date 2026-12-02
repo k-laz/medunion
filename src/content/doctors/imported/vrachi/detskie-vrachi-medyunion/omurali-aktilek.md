@@ -9,6 +9,8 @@ clinics:
 groups:
   - /vrachi/detskie-vrachi-medyunion/
   - /vrachi/vrachi-travmatologi-ortopedy/
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-travmatologi-ortopedy/
 experienceYears: null
 qualification: ''
 specialization: Травматология и ортопедия

@@ -6,4 +6,6 @@ name: "Пергунова Юлия Александровна"
 specialty: "Терапевт"
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/vrachi-terapevty/
 ---

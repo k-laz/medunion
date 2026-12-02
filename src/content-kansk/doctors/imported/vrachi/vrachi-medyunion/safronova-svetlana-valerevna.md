@@ -10,4 +10,6 @@ clinics:
 prices:
   - name: "Консультация гинеколога-эндокринолога"
     price: 3000
+groups:
+  - /vrachi/vrachi-ginekologi/
 ---

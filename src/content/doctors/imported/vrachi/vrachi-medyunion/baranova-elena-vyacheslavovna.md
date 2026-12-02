@@ -7,6 +7,9 @@ specialty: "Невролог, психотерапевт"
 specialization: "Неврология"
 clinics:
   - "instrumentalnaya"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-nevrologi/
 ---
 
 Прием взрослых и детей с 3х лет

@@ -28,4 +28,6 @@ prices:
     price: 3700
   - name: "Консультация терапевта-гастроэнтеролога Кузякиной И.Г. (первичная)"
     price: 3700
+groups:
+  - /vrachi/vrachi-gastroenterologi/
 ---

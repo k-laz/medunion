@@ -35,4 +35,7 @@ prices:
     price: 750
   - name: "Анестезия носа"
     price: 750
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-otorinolaringologi/
 ---

@@ -10,6 +10,11 @@ clinics:
   - "kurchatova"
   - "instrumentalnaya"
   - "kansk"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-allergologi/
+  - /vrachi/vrachi-pediatry/
+  - /vrachi/vrachi-pulmonologi/
 ---
 
 2006 г. - Тихоокеанский государственный медицинский университет (педиатрия)

@@ -21,4 +21,6 @@ prices:
     price: 3500
   - name: "Консультация онколога-маммолога (первичная)"
     price: 3500
+groups:
+  - /vrachi/vrachi-onkologi-mammologi/
 ---

@@ -24,7 +24,7 @@ const route = (k: ClinicKey) => `https://yandex.ru/maps/?rtext=~${clinics[k].coo
           <p class="clinic-city">{c.city}{c.district && `, ${c.district}`}</p>
           <h2><a href={clinicPage[k]}>{c.address}</a></h2>
           <ul class="hours">{c.hours.map((h) => <li>{h}</li>)}</ul>
-          <p class="clinic-phone">{c.phones.map((p) => <a href={`tel:${p.tel}`}>{p.display}</a>)}</p>
+          <div class="clinic-phone">{c.phones.map((p) => <p>{p.label && <span class="phone-label">{p.label}</span>}<a href={`tel:${p.tel}`}>{p.display}</a></p>)}</div>
           <Ratings ratings={c.ratings} compact checked={false} />
           <div class="cta-row">
             <a class="btn btn-quiet" href={clinicPage[k]}>О клинике</a>

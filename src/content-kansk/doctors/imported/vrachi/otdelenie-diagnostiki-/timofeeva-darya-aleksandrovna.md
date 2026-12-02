@@ -8,4 +8,7 @@ specialization: "УЗИ, функциональная диагностика, П
 clinics:
   - "kurchatova"
   - "kansk"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/otdelenie-diagnostiki-/
 ---

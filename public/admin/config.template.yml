@@ -96,6 +96,69 @@ collections:
           - { name: price, label: 'Цена, ₽', widget: number, value_type: int, min: 1 }
       - { name: also, widget: hidden }
 
+  - name: clinics
+    label: Клиники и контакты
+    description: >-
+      Адреса, телефоны, часы работы и рейтинги трёх клиник. Видны на странице «Контакты», на страницах клиник,
+      в меню, подвале и на странице записи. Изменения появятся на сайте через 1–2 минуты после сохранения.
+    files:
+      - name: clinics
+        label: Клиники
+        file: src/data/clinics.json
+        format: json
+        fields:
+          - name: kurchatova
+            label: 'Красноярск, Курчатова'
+            widget: object
+            collapsed: true
+            fields: &clinic_fields
+              - { name: name, label: Название, widget: string }
+              - { name: short, label: Короткое название, widget: string, hint: 'Для меню и подписей, например «Курчатова».' }
+              - { name: city, label: Город, widget: string }
+              - { name: address, label: Адрес, widget: string }
+              - { name: district, label: Район, widget: string, required: false }
+              - { name: note, label: Как найти, widget: string, required: false, hint: 'Например «Въезд с ул. Лесопарковой».' }
+              - name: phones
+                label: Телефоны
+                label_singular: телефон
+                widget: list
+                summary: '{{fields.label}}: {{fields.number}}'
+                fields:
+                  - { name: label, label: Подпись, widget: string, required: false, hint: 'Например «Единый номер колл-центра» или «Внутренний номер центра».' }
+                  - { name: number, label: Номер, widget: string, hint: 'В виде +7 (391) 220-03-03.' }
+                  - { name: main, label: Основной номер клиники, widget: boolean, default: false, required: false, hint: 'Показывается в меню, подвале и на странице записи. Отметьте один номер.' }
+              - name: hours
+                label: Часы работы
+                label_singular: строку
+                widget: list
+                field: { name: line, label: Строка, widget: string, hint: 'Например «Пн–Пт 07:30–20:00».' }
+              - name: ratings
+                label: Рейтинги
+                label_singular: площадку
+                widget: list
+                summary: '{{fields.platform}} {{fields.rating}}'
+                fields:
+                  - name: platform
+                    label: Площадка
+                    widget: select
+                    options:
+                      - { label: 2ГИС, value: 2gis }
+                      - { label: ПроДокторов, value: prodoctorov }
+                      - { label: Яндекс Карты, value: yandex }
+                  - { name: url, label: Ссылка, widget: string }
+                  - { name: rating, label: Оценка, widget: number, value_type: float, required: false }
+                  - { name: count, label: Число отзывов, widget: number, value_type: int, required: false }
+          - name: instrumentalnaya
+            label: 'Красноярск, Инструментальная'
+            widget: object
+            collapsed: true
+            fields: *clinic_fields
+          - name: kansk
+            label: 'Канск, Урицкого'
+            widget: object
+            collapsed: true
+            fields: *clinic_fields
+
   - name: banners
     label: Баннеры на главной
     label_singular: баннер
@@ -168,8 +231,10 @@ collections:
     label: Врачи Красноярск
     label_singular: Врач
     description: >-
-      Врачи на сайте Красноярска (medunion.group). Найдите врача поиском вверху. Врач, который принимает и в Канске,
-      есть и в разделе «Врачи Канск»: там его карточку нужно поправить отдельно.
+      Врачи на сайте Красноярска (medunion.group). Все врачи видны, если нажать «Врачи Красноярск» слева, или найдите
+      врача поиском вверху. Папки слева остались от старого сайта и ничего не значат: в каких разделах сайта
+      показывается врач, задаёт поле «Показывать в разделах врачей» в его карточке. Врач, который принимает и
+      в Канске, есть и в разделе «Врачи Канск»: там его карточку нужно поправить отдельно.
     folder: src/content/doctors
     nested: { depth: 4, subfolders: false }
     extension: md
@@ -200,7 +265,7 @@ collections:
         widget: select
         multiple: true
         required: false
-        hint: 'Разделы на странице «Врачи». Врач, который уже есть в разделе, остаётся там и без этой отметки.'
+        hint: 'Разделы на странице «Врачи», где показывается врач, например «Неврологи» и «Детские врачи». Уберите раздел, и врач пропадёт из него. Папки слева в админке ничего не значат: это просто место хранения карточек.'
         options:
           - { label: 'Детские врачи', value: '/vrachi/detskie-vrachi-medyunion/' }
           - { label: 'Отделение диагностики', value: '/vrachi/otdelenie-diagnostiki-/' }

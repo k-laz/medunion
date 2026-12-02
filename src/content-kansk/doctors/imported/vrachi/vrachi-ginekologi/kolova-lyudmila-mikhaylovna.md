@@ -8,4 +8,6 @@ specialization: "Гинекология"
 clinics:
   - "kurchatova"
   - "kansk"
+groups:
+  - /vrachi/vrachi-ginekologi/
 ---

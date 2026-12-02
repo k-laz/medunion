@@ -8,6 +8,9 @@ specialization: "УЗИ, функциональная диагностика"
 experienceYears: 38
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/otdelenie-diagnostiki-/
 ---
 
 Красноярский государственный медицинский университет имени профессора Войно-Ясенецкого, 1985 - педиатрия, базовое образование

@@ -28,4 +28,6 @@ prices:
     price: 2600
   - name: "Консультация сосудистого хирурга, флеболога (первичный)"
     price: 2700
+groups:
+  - /vrachi/vrachi-sosudistye-khirurgi-flebologi/
 ---

@@ -7,4 +7,6 @@ specialty: "Врач-эндоскопист"
 specialization: "Гастроэнтерология, Эндоскопия"
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/otdelenie-diagnostiki-/
 ---

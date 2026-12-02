@@ -9,6 +9,9 @@ specialization: "УЗИ, функциональная диагностика"
 clinics:
   - "instrumentalnaya"
   - "kansk"
+groups:
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/otdelenie-diagnostiki-/
 ---
 
 Аккредитация. Ультразвуковая диагностика, № 7722 028769715, 27.12.2027

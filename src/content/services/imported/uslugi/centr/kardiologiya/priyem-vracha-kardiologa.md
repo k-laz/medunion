@@ -4,7 +4,6 @@ title: "Приём врача-кардиолога | Медюнион"
 description: "В нашем центре вы можете получить консультации высококвалифицированных специалистов: Кардиолога Ревматолога Сосудистого хирурга Мы предлагаем широкий спектр"
 h1: "Приём врача-кардиолога"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/malakhaeva-zhanna-vyacheslavovna"
   - "imported/vrachi/vrachi-medyunion/shtegman-oleg-anatolevich"
   - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
 teaser: "Диагностика заболеваний сердца и сосудов на современном высококачественном оборудовании. Лечение и наблюдение у квалифицированного врача кардиолога."

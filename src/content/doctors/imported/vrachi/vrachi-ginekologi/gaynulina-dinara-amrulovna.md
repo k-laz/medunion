@@ -8,6 +8,8 @@ clinics:
 groups:
   - /vrachi/detskie-vrachi-medyunion/
   - /vrachi/vrachi-ginekologi/
+  - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-ginekologi/
 experienceYears: null
 qualification: ''
 specialization: Гинекология, Стаж 10 лет. Принимает пациентов с 0 лет., Проводит ПЦР тесты, эстетическую гинекологию, цитологическое исследовнаие, пайпель тест, лечение дисплазии шейки матки, введение и удаление спирали.

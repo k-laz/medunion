@@ -8,6 +8,8 @@ specialization: "Нейрохирургия"
 experienceYears: 18
 clinics:
   - "kurchatova"
+groups:
+  - /vrachi/vrachi-neyrokhirurgi/
 ---
 
 2005 г. - Красноярский государственный медицинский университет имени профессора Войно-Ясенецкого (лечебное дело)

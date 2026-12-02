@@ -11,7 +11,6 @@ doctors:
   - "imported/vrachi/vrachi-medyunion/kuzyakina-irina-gennadevna"
   - "imported/vrachi/vrachi-medyunion/shtegman-oleg-anatolevich"
   - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
-  - "imported/vrachi/vrachi-medyunion/malakhaeva-zhanna-vyacheslavovna"
   - "imported/vrachi/vrachi-medyunion/mankovskaya-tatyana-vladimirovna"
 related:
   - "/uslugi/centr/travmatologiya-i-ortopediya/ultrasonografiya-sustavov/"

@@ -1,0 +1,131 @@
+{
+  "kurchatova": {
+    "name": "Медюнион на Курчатова",
+    "short": "Курчатова",
+    "city": "Красноярск",
+    "address": "ул. Курчатова, 17, стр. 15",
+    "district": "Октябрьский район",
+    "note": "Въезд с ул. Лесопарковой",
+    "phones": [
+      {
+        "label": "Единый номер колл-центра",
+        "number": "+7 (391) 220-03-03",
+        "main": true
+      },
+      {
+        "label": "Внутренний номер центра",
+        "number": "+7 (391) 298-50-40",
+        "main": false
+      }
+    ],
+    "hours": [
+      "Пн–Пт 07:30–20:00",
+      "Сб 08:00–17:00",
+      "Вс выходной"
+    ],
+    "ratings": [
+      {
+        "platform": "2gis",
+        "url": "https://2gis.ru/krasnoyarsk/geo/70000001034186673",
+        "rating": 4.8,
+        "count": 690
+      },
+      {
+        "platform": "prodoctorov",
+        "url": "https://prodoctorov.ru/krasnoyarsk/lpu/42671-medyunion-na-kurchatova/",
+        "rating": 4.4,
+        "count": 142
+      },
+      {
+        "platform": "yandex",
+        "url": "https://yandex.ru/maps/org/medyunion/1097246908/"
+      }
+    ]
+  },
+  "instrumentalnaya": {
+    "name": "Медюнион на Инструментальной",
+    "short": "Инструментальная",
+    "city": "Красноярск",
+    "address": "ул. Инструментальная, 12/35",
+    "district": "Ленинский район",
+    "note": "",
+    "phones": [
+      {
+        "label": "Единый номер колл-центра",
+        "number": "+7 (391) 220-03-03",
+        "main": true
+      },
+      {
+        "label": "Внутренний номер центра",
+        "number": "+7 (391) 264-44-70",
+        "main": false
+      }
+    ],
+    "hours": [
+      "Пн–Пт 07:30–20:00",
+      "Сб 08:00–17:00",
+      "Вс 09:00–14:00"
+    ],
+    "ratings": [
+      {
+        "platform": "2gis",
+        "url": "https://2gis.ru/krasnoyarsk/geo/70000001034186662",
+        "rating": 4.9,
+        "count": 689
+      },
+      {
+        "platform": "prodoctorov",
+        "url": "https://prodoctorov.ru/krasnoyarsk/lpu/42672-medyunion-na-instrumentalnoy/",
+        "rating": 4.6,
+        "count": 134
+      },
+      {
+        "platform": "yandex",
+        "url": "https://yandex.ru/maps/org/medyunion/1072862398/"
+      }
+    ]
+  },
+  "kansk": {
+    "name": "Медюнион в Канске",
+    "short": "Канск",
+    "city": "Канск",
+    "address": "ул. Урицкого, 8",
+    "district": "",
+    "note": "",
+    "phones": [
+      {
+        "label": "Единый номер колл-центра",
+        "number": "+7 (391) 220-03-03",
+        "main": false
+      },
+      {
+        "label": "Внутренний номер центра",
+        "number": "+7 (39161) 4-10-04",
+        "main": true
+      }
+    ],
+    "hours": [
+      "Пн–Пт 08:00–20:00",
+      "Сб 08:30–18:00",
+      "Вс выходной"
+    ],
+    "ratings": [
+      {
+        "platform": "2gis",
+        "url": "https://2gis.ru/krasnoyarsk/geo/70000001050369616",
+        "rating": 4.5,
+        "count": 44
+      },
+      {
+        "platform": "prodoctorov",
+        "url": "https://prodoctorov.ru/kansk/lpu/55245-medyunion-na-urickogo/",
+        "rating": 3.7,
+        "count": 24
+      },
+      {
+        "platform": "yandex",
+        "url": "https://yandex.ru/maps/org/medyunion/143183734001/"
+      }
+    ]
+  }
+}

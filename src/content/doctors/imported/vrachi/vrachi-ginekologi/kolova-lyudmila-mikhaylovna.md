@@ -9,6 +9,7 @@ clinics:
 groups:
   - /vrachi/detskie-vrachi-medyunion/
   - /vrachi/vrachi-ginekologi/
+  - /vrachi/vrachi-ginekologi/
 experienceYears: null
 qualification: ''
 specialization: Гинекология

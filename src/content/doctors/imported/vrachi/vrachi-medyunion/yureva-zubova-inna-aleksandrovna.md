@@ -25,4 +25,6 @@ education:
 prices:
   - name: "Консультация гинеколога"
     price: 2800
+groups:
+  - /vrachi/vrachi-ginekologi/
 ---

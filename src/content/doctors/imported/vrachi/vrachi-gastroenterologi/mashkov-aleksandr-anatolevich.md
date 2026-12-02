@@ -8,6 +8,7 @@ clinics:
 groups:
   - /vrachi/vrachi-gastroenterologi/
   - /vrachi/detskie-vrachi-medyunion/
+  - /vrachi/vrachi-gastroenterologi/
 experienceYears: null
 qualification: ''
 specialization: ''

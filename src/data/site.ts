@@ -14,64 +14,41 @@ export const platformName: Record<Platform, string> = { '2gis': '2ГИС', prodo
 export interface Rating { platform: Platform; url: string; rating?: number; count?: number; countWord?: 'оценка' | 'отзыв' }
 export const ratingsChecked = '2026-11-10';
 
+// Clinic contacts, hours and ratings: edited at /admin/ («Клиники и контакты»),
+// stored in clinics.json. What isn't editable there (map position, opening
+// date) stays here.
+import clinicData from './clinics.json';
+export type ClinicPhone = { display: string; tel: string; label: string };
+const telOf = (display: string) => {
+  let d = display.replace(/\D/g, '');
+  if (d.length === 11 && d.startsWith('8')) d = '7' + d.slice(1);
+  if (d.length === 10) d = '7' + d;
+  return '+' + d;
+};
+const fixed = {
+  kurchatova: { opened: '2011-11-22', coords: [56.017388, 92.775829] as [number, number] },
+  instrumentalnaya: { opened: '2011-11-22', coords: [56.017498, 92.97126] as [number, number] },
+  kansk: { opened: '2015-11-19', coords: [56.205636, 95.702387] as [number, number] },
+};
+const countWord = { '2gis': 'оценка', prodoctorov: 'отзыв' } as Record<string, 'оценка' | 'отзыв'>;
+function clinic(key: keyof typeof fixed) {
+  const c = clinicData[key];
+  const list: ClinicPhone[] = c.phones.filter((p) => p.number?.trim()).map((p) => ({ display: p.number.trim(), tel: telOf(p.number), label: p.label ?? '' }));
+  // The clinic's main number (menus, footer, booking page): the one marked «Основной», or the first
+  const main = list[c.phones.findIndex((p) => p.main)] ?? list[0];
+  return {
+    ...c,
+    ...fixed[key],
+    phone: main,
+    phones: list,
+    ratings: c.ratings.map((r) => ({ ...r, countWord: countWord[r.platform] })) as Rating[],
+  };
+}
 export const clinics = {
-  kurchatova: {
-    name: 'Медюнион на Курчатова',
-    short: 'Курчатова',
-    city: 'Красноярск',
-    address: 'ул. Курчатова, 17, стр. 15',
-    district: 'Октябрьский район',
-    note: 'Въезд с ул. Лесопарковой',
-    phone: phones.main,
-    phones: [phones.main, phones.second],
-    // From the clinic's own contact page, October 2026. The old site header said 21:00 / 18:00.
-    hours: ['Пн–Пт 07:30–20:00', 'Сб 08:00–17:00', 'Вс выходной'],
-    opened: '2011-11-22',
-    coords: [56.017388, 92.775829],
-    ratings: [
-      { platform: '2gis', url: 'https://2gis.ru/krasnoyarsk/geo/70000001034186673', rating: 4.8, count: 690, countWord: 'оценка' },
-      { platform: 'prodoctorov', url: 'https://prodoctorov.ru/krasnoyarsk/lpu/42671-medyunion-na-kurchatova/', rating: 4.4, count: 142, countWord: 'отзыв' },
-      { platform: 'yandex', url: 'https://yandex.ru/maps/org/medyunion/1097246908/' },
-    ] as Rating[],
-  },
-  instrumentalnaya: {
-    name: 'Медюнион на Инструментальной',
-    short: 'Инструментальная',
-    city: 'Красноярск',
-    address: 'ул. Инструментальная, 12/35',
-    district: 'Ленинский район',
-    note: '',
-    phone: phones.main,
-    phones: [phones.main, phones.second],
-    hours: ['Пн–Пт 07:30–20:00', 'Сб 08:00–17:00', 'Вс 09:00–14:00'],
-    opened: '2011-11-22',
-    coords: [56.017498, 92.97126],
-    ratings: [
-      { platform: '2gis', url: 'https://2gis.ru/krasnoyarsk/geo/70000001034186662', rating: 4.9, count: 689, countWord: 'оценка' },
-      { platform: 'prodoctorov', url: 'https://prodoctorov.ru/krasnoyarsk/lpu/42672-medyunion-na-instrumentalnoy/', rating: 4.6, count: 134, countWord: 'отзыв' },
-      { platform: 'yandex', url: 'https://yandex.ru/maps/org/medyunion/1072862398/' },
-    ] as Rating[],
-  },
-  kansk: {
-    name: 'Медюнион в Канске',
-    short: 'Канск',
-    city: 'Канск',
-    address: 'ул. Урицкого, 8',
-    district: '',
-    note: '',
-    phone: phones.kansk,
-    phones: [phones.kansk],
-    // The old main site says 20:00 on weekdays, kansk.medunion.group says 18:30. Ask the clinic.
-    hours: ['Пн–Пт 08:00–20:00', 'Сб 08:30–18:00', 'Вс выходной'],
-    opened: '2015-11-19',
-    coords: [56.205636, 95.702387],
-    ratings: [
-      { platform: '2gis', url: 'https://2gis.ru/krasnoyarsk/geo/70000001050369616', rating: 4.5, count: 44, countWord: 'оценка' },
-      { platform: 'prodoctorov', url: 'https://prodoctorov.ru/kansk/lpu/55245-medyunion-na-urickogo/', rating: 3.7, count: 24, countWord: 'отзыв' },
-      { platform: 'yandex', url: 'https://yandex.ru/maps/org/medyunion/143183734001/' },
-    ] as Rating[],
-  },
-} as const;
+  kurchatova: clinic('kurchatova'),
+  instrumentalnaya: clinic('instrumentalnaya'),
+  kansk: clinic('kansk'),
+};
 
 export type ClinicKey = keyof typeof clinics;
 
