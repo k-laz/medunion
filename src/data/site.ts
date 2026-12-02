@@ -2,7 +2,6 @@
 
 export const phones = {
   main: { display: '+7 (391) 220-03-03', tel: '+73912200303' },
-  second: { display: '+7 (391) 227-40-31', tel: '+73912274031' },
   kansk: { display: '+7 (39161) 4-10-04', tel: '+73916141004' },
 };
 
