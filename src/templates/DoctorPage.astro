@@ -57,7 +57,10 @@ const ownRows = currentPrices(d.prices).filter((p) => {
 const prices = ownRows.length
   ? ownRows
   : [...new Map(currentPrices(services.flatMap((s) => s.data.prices)).filter((p) => visit.test(p.name)).map((p) => [p.name, p])).values()];
-const from = prices.length ? Math.min(...prices.map((p) => p.price)) : 0;
+// «Приём врача от» counts only the visits themselves, not procedures
+// (an ENT's 180 ₽ throat smear is not the price of a visit).
+const visits = prices.filter((p) => visit.test(p.name));
+const from = visits.length ? Math.min(...visits.map((p) => p.price)) : 0;
 
 // Education, in two lists: degrees (university, residency, retraining) as a
 // timeline from oldest, and short courses (повышение квалификации, циклы,
