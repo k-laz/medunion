@@ -4,9 +4,9 @@ title: "Травматология и ортопедия в Канске | Ме�
 description: "Плановая и экстренная травматологическая помощь. Приём взрослого и детского травматолога и ортопеда (дети с 5 лет). Внутрисуставные инъекции, блокады: дипроспан, гиалуроновая кислота и др. Репозиция"
 h1: "Травматология и ортопедия"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
-  - "imported/vrachi/vrachi-medyunion/khitrova-ekaterina-nikolaevna"
+  - "baranova-elena-vyacheslavovna"
+  - "shinkarenko-elena-vladimirovna"
+  - "khitrova-ekaterina-nikolaevna"
 related:
   - "/uslugi/centr/nevrologiya/lechebnaya-blokada/"
 prices:

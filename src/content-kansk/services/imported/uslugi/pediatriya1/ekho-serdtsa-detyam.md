@@ -4,8 +4,8 @@ title: "ЭХО-сердца детям | Медюнион"
 description: "Эхокардиография (Эхо-КГ) детям: зачем и почему важно? Эхокардиография (Эхо КГ) - это абсолютно безвредный метод ультразвуковой диагностики, позволяющий детально"
 h1: "ЭХО-сердца детям"
 doctors:
-  - "imported/vrachi/otdelenie-diagnostiki-/timofeeva-darya-aleksandrovna"
-  - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
+  - "timofeeva-darya-aleksandrovna"
+  - "shurdesova-mariya-viktorovna"
 teaser: "Заботливая проверка, маленького сердечка:"
 ---
 

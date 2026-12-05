@@ -4,7 +4,7 @@ title: "КТ ребенку Врач педиатр в Красноярске | 
 description: "КТ ребенку в Медюнион, Красноярск. Цены, врачи, запись онлайн и по телефону +7 (391) 220-03-03."
 h1: "КТ ребенку"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "korolkov-vladislav-yurevich"
 related:
   - "/uslugi/diagnostika/mskt/kt-mskt-detyam/"
 prices:

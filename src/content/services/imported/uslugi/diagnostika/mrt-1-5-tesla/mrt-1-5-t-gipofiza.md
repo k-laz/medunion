@@ -4,8 +4,8 @@ title: "МРТ гипофиза | Медюнион"
 description: "МРТ гипофиза: Медюнион в Красноярске и Канске. Запись онлайн и по телефону +7 (391) 220-03-03."
 h1: "МРТ гипофиза"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "baranova-elena-vyacheslavovna"
+  - "korolkov-vladislav-yurevich"
 prices:
   - name: "МРТ (1,5Т) вен головного мозга"
     price: 6000

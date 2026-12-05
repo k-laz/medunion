@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { dropCity } from './data/city';
+import { phones } from './data/site';
 import { slug } from './lib/slug.mjs';
 
 // Every page is a Markdown file. The fields at the top of the file
@@ -13,7 +14,7 @@ import { slug } from './lib/slug.mjs';
 // `imported/` (keep the same `url`) and the converter will leave it alone.
 
 // Entry id = file path without ".md", so references are easy to read,
-// e.g. "imported/vrachi/vrachi-ginekologi/kolova-lyudmila-mikhaylovna".
+// e.g. "kolova-lyudmila-mikhaylovna".
 // The Kansk build reads its own copy of the city pages (src/content-kansk/).
 const KANSK = process.env.CITY === 'kansk';
 const ROOT = KANSK ? './src/content-kansk' : './src/content';
@@ -49,7 +50,10 @@ const newAddress = (id: string, d: Record<string, any>) => {
   return d.category ? `/articles/${d.category}/${name}/` : `/articles/${name}/`;
 };
 type Loader = ReturnType<typeof glob>;
-const editable = (loader: Loader): Loader => ({
+// keep: entries this site shows (the rest are left out like hidden ones);
+// adjust: changes this site makes to an entry's texts.
+type Entry = { data: Record<string, any>; body?: string; rendered?: { html: string } };
+const editable = (loader: Loader, keep?: (d: Record<string, any>) => boolean, adjust?: (e: Entry) => void): Loader => ({
   ...loader,
   load: (ctx) =>
     loader.load({
@@ -59,7 +63,7 @@ const editable = (loader: Loader): Loader => ({
           if (key !== 'set') { const v = Reflect.get(store, key); return typeof v === 'function' ? v.bind(store) : v; }
           return (entry: Parameters<typeof store.set>[0]) => {
             const d = entry.data as Record<string, any>;
-            if (d.hidden) { store.delete(entry.id); return false; }
+            if (d.hidden || (keep && !keep(d))) { store.delete(entry.id); return false; }
             // a new service saved without its section: not published until one is chosen
             if (!d.url && d.h1 !== undefined && d.kind === undefined && d.name === undefined && !d.section) {
               console.warn(`[content] «${d.h1}» (${entry.id}): no «Раздел» chosen at /admin/, not published yet`);
@@ -70,6 +74,7 @@ const editable = (loader: Loader): Loader => ({
             const heading = d.name !== undefined ? `${d.name}, ${String(d.specialty).toLowerCase()}` : d.h1;
             if (!d.title) d.title = cut(`${heading} | Медюнион`, 80);
             if (!d.description) d.description = cut(d.name !== undefined ? `${heading}. ${plain(entry.body)}`.trim() : plain(entry.body) || heading, 180);
+            adjust?.(entry as Entry);
             return store.set(entry);
           };
         },
@@ -137,8 +142,19 @@ const services = defineCollection({
   }))),
 });
 
+// Doctors: one list for both sites, in src/content/doctors. The Kansk site
+// shows the doctors who see patients in Kansk («Где принимает»), with Kansk
+// and its phone number in their texts.
+const kanskPhone = (s: string) =>
+  s.replaceAll(phones.main.display, phones.kansk.display).replaceAll(`tel:${phones.main.tel}`, `tel:${phones.kansk.tel}`);
 const doctors = defineCollection({
-  loader: editable(files(`${ROOT}/doctors`)),
+  loader: KANSK
+    ? editable(files('./src/content/doctors'), (d) => (d.clinics ?? []).includes('kansk'), (e) => {
+        e.data.description = kanskPhone(String(e.data.description).replace(/Медюнион, Красноярск(?=[.,])/g, 'Медюнион, Канск'));
+        if (e.body) e.body = kanskPhone(e.body);
+        if (e.rendered) e.rendered.html = kanskPhone(e.rendered.html);
+      })
+    : editable(files('./src/content/doctors')),
   schema: cityless(blankless(z.object({
     ...seoEditable,
     name: z.string(),

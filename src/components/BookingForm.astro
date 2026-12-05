@@ -11,11 +11,13 @@ import { getCollection } from 'astro:content';
 import { apiBase, consentPage } from '../data/site';
 import { city, isKansk } from '../data/city';
 import { photoFor } from '../lib/content';
+import { doctorPrices } from '../lib/prices';
 
 // What the site knows about each doctor, to dress up the МИС's bare names
 const site = await Promise.all(
   (await getCollection('doctors')).map(async (d) => {
-    const prices = (d.data.prices ?? []).map((p) => p.price).filter((p): p is number => typeof p === 'number' && p > 0);
+    // «Приём от»: the visits in the doctor's price list, not procedures
+    const prices = doctorPrices(d.data.prices ?? [], d.data.clinics).filter((p) => /при[её]м|консультац/i.test(p.name)).map((p) => p.price);
     return {
       url: d.data.url,
       name: d.data.name,

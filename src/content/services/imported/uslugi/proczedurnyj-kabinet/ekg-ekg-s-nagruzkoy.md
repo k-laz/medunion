@@ -4,8 +4,8 @@ title: "ЭКГ, ЭКГ с нагрузкой | Медюнион"
 description: "Электрокардиограмма (ЭКГ) — самый простой, но в то же время самый важный и информативный метод функциональной диагностики сердечно-сосудистых систем."
 h1: "ЭКГ, ЭКГ с нагрузкой"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/razumova-irina-vladimirovna"
-  - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
+  - "razumova-irina-vladimirovna"
+  - "shurdesova-mariya-viktorovna"
 teaser: "Скриннинговый метод исследования сердечной деятельности, основанный на регистрации электрических потенциалов сердца и графической записи их на бумаге."
 ---
 

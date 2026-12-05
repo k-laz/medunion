@@ -74,12 +74,12 @@ const news = articles
 
 // Numbers, awards, clinics with their ratings, and the latest reviews
 const age = yearsSince(founded);
-// Doctors in the whole network, the same number on both sites: the two cities'
-// doctor files together, each doctor once (by name), without those hidden at /admin/.
+// Doctors in the whole network, the same number on both sites: every doctor
+// file, each doctor once (by name), without those hidden at /admin/.
 const networkDoctors = () => {
   const urls = new Set<string>();
   const walk = (d: string): string[] => (existsSync(d) ? readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : e.name.endsWith('.md') ? [join(d, e.name)] : [])) : []);
-  for (const f of [...walk('src/content/doctors'), ...walk('src/content-kansk/doctors')]) {
+  for (const f of walk('src/content/doctors')) {
     const fm = readFileSync(f, 'utf8').match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
     if (/^hidden:\s*true/m.test(fm)) continue;
     urls.add(fm.match(/^name:\s*"?([^"\n]+?)"?\s*$/m)?.[1]?.trim() ?? f); // by name: one doctor can have a different address on each site

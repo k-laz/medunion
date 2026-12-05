@@ -4,9 +4,9 @@ title: "МРТ грудного отдела позвоночника | Медю
 description: "МРТ грудного отдела позвоночника: Медюнион в Красноярске и Канске. Запись онлайн и по телефону +7 (391) 220-03-03."
 h1: "МРТ грудного отдела позвоночника"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/vrachi-medyunion/zaytseva-zhanna-gennadevna"
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "baranova-elena-vyacheslavovna"
+  - "zaytseva-zhanna-gennadevna"
+  - "korolkov-vladislav-yurevich"
 prices:
   - name: "МРТ грудного отдела позвоночника (вес до 95 кг, обхват до 126 см, 30 мин)"
     price: 4700

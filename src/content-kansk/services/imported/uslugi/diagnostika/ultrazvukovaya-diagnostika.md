@@ -4,10 +4,10 @@ title: "Ультразвуковая диагностика в Канске | М
 description: "Ультразвуковая диагностика в Медюнион, Канск. Цены, врачи, запись онлайн и по телефону +7 (39161) 4-10-04."
 h1: "Ультразвуковая диагностика"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
-  - "imported/vrachi/vrachi-medyunion/khitrova-ekaterina-nikolaevna"
-  - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
+  - "baranova-elena-vyacheslavovna"
+  - "shinkarenko-elena-vladimirovna"
+  - "khitrova-ekaterina-nikolaevna"
+  - "shurdesova-mariya-viktorovna"
 related:
   - "/uslugi/centr/travmatologiya-i-ortopediya/ultrasonografiya-sustavov/"
 ---

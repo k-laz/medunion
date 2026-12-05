@@ -46,5 +46,19 @@ export const sectionFor = (page: string) => priceSections.find((s) => s.page ===
 
 /** Rows from a service or doctor page, with the current names and prices. Rows
  *  whose price was removed from the list are dropped. */
-export const currentPrices = (rows: readonly { name: string; price?: number }[]): PriceItem[] =>
-  [...new Map(rows.map((r) => byId.get(slug(r.name))).filter((x) => x !== undefined).map((x) => [x.id, x])).values()];
+export const currentPrices = (rows: readonly { name: string; price?: number }[], list: Map<string, PriceItem> = byId): PriceItem[] =>
+  [...new Map(rows.map((r) => list.get(slug(r.name))).filter((x) => x !== undefined).map((x) => [x.id, x])).values()];
+
+// The Kansk list, for the main site's pages about doctors who see patients
+// only in Kansk.
+const kanskById = new Map<string, PriceItem>();
+for (const [path, raw] of Object.entries(all)) {
+  if (!path.includes('/prices-kansk/')) continue;
+  for (const it of (parse(raw) ?? {}).items ?? []) {
+    const name = String(it.name ?? '').trim();
+    if (name && Number(it.price) > 0) kanskById.set(it.id || slug(name), { id: it.id || slug(name), name, price: Math.round(Number(it.price)) });
+  }
+}
+/** Prices for a doctor: the Kansk list for one who sees patients only in Kansk. */
+export const doctorPrices = (rows: readonly { name: string; price?: number }[], clinics: readonly string[]): PriceItem[] =>
+  currentPrices(rows, clinics.length > 0 && clinics.every((c) => c === 'kansk') ? kanskById : byId);

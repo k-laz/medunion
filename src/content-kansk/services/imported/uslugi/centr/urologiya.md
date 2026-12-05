@@ -4,7 +4,7 @@ title: "Урология | Медюнион"
 description: "Урология: Медюнион в Канске. Запись онлайн и по телефону +7 (39161) 4-10-04."
 h1: "Урология"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/evpak-aleksey-vyacheslavovich"
+  - "evpak-aleksey-vyacheslavovich"
 prices:
   - name: "Консультация уролога (повторная)"
     price: 3000

@@ -4,10 +4,10 @@ title: "Приём детского невролога | Медюнион"
 description: "Когда ребенку нужен детский невролог? Головные боли, тики, обмороки, судороги, нарушения развития и другие симптомы. Как проходит осмотр и какие обследования могут понадобиться."
 h1: "Когда ребёнку нужен детский невролог: симптомы, осмотр и диагностика"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/vrachi-medyunion/kozulina-ekaterina-aleksandrovna"
-  - "imported/vrachi/vrachi-medyunion/razumova-irina-vladimirovna"
-  - "imported/vrachi/vrachi-medyunion/zaytseva-zhanna-gennadevna"
+  - "baranova-elena-vyacheslavovna"
+  - "kozulina-ekaterina-aleksandrovna"
+  - "razumova-irina-vladimirovna"
+  - "zaytseva-zhanna-gennadevna"
 teaser: "Неврология — медицинская наука, занимающаяся изучением функционирования нервной системы:"
 ---
 

@@ -4,8 +4,8 @@ title: "Массаж детям | Медюнион"
 description: "Массаж Детям Массаж детям невероятно полезен: он укрепляет сердечную деятельность, улучшает кровообращение и нормализует работу нервной и гормональной систем."
 h1: "Массаж детям"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/goroshko-svetlana-mikhaylovna"
-  - "imported/vrachi/vrachi-medyunion/shpakovskiy-stanislav-viktorovich"
+  - "goroshko-svetlana-mikhaylovna"
+  - "shpakovskiy-stanislav-viktorovich"
 teaser: "Массаж детям - путь к сильному телу и крепкому здоровью:"
 ---
 

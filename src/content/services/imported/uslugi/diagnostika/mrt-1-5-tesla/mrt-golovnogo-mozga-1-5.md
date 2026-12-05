@@ -4,9 +4,9 @@ title: "МРТ головного мозга | Медюнион"
 description: "МРТ головного мозга: точная диагностика заболеваний нервной системы МРТ головного мозга (магнитно-резонансная томография) — это современный, высокоточный и"
 h1: "МРТ головного мозга"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/vrachi-medyunion/zaytseva-zhanna-gennadevna"
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "baranova-elena-vyacheslavovna"
+  - "zaytseva-zhanna-gennadevna"
+  - "korolkov-vladislav-yurevich"
 prices:
   - name: "МРТ (1,5 Т) головного мозга по программе эпилепсия"
     price: 10000

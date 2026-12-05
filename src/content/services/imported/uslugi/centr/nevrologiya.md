@@ -4,9 +4,9 @@ title: "Приём врача-невролога | Медюнион"
 description: "Приём взрослого невролога в Красноярске. Диагностика головной боли, головокружения, боли в спине, онемения и других неврологических симптомов. МРТ, КТ, рентген и УЗИ по показаниям."
 h1: "Приём врача-невролога для взрослых"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/gureev-fedor-alekseevich"
-  - "imported/vrachi/vrachi-medyunion/redkina-valentina-petrovna"
-  - "imported/vrachi/vrachi-medyunion/razumova-irina-vladimirovna"
+  - "gureev-fedor-alekseevich"
+  - "redkina-valentina-petrovna"
+  - "razumova-irina-vladimirovna"
 ---
 
 Головная боль, головокружение, онемение рук или ног, боли в спине и шее, нарушение сна, тремор или необычные ощущения в конечностях — симптомы, с которыми можно обратиться к врачу-неврологу.

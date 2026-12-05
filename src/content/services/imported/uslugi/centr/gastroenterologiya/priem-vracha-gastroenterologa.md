@@ -19,8 +19,8 @@ prices:
     price: 3700
 clinics: []
 doctors:
-  - imported/vrachi/vrachi-medyunion/kuzyakina-irina-gennadevna
-  - imported/vrachi/vrachi-medyunion/mankovskaya-tatyana-vladimirovna
+  - kuzyakina-irina-gennadevna
+  - mankovskaya-tatyana-vladimirovna
 faq: []
 title: Прием врача-гастроэнтеролога | Медюнион
 description: Гастроэнтерология — направление, которое занимается диагностикой, лечением и профилактикой заболеваний желудочно-кишечного тракта.

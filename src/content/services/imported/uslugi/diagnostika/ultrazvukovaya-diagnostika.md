@@ -4,14 +4,14 @@ title: "Ультразвуковая диагностика в Краснояр�
 description: "Ультразвуковая диагностика в Медюнион, Красноярск. Цены, врачи, запись онлайн и по телефону +7 (391) 220-03-03."
 h1: "Ультразвуковая диагностика"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/lapurenko-ilya-aleksandrovich"
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
-  - "imported/vrachi/otdelenie-diagnostiki-/moiseeva-ekaterina-yurevna"
-  - "imported/vrachi/vrachi-medyunion/kuzyakina-irina-gennadevna"
-  - "imported/vrachi/vrachi-medyunion/shtegman-oleg-anatolevich"
-  - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
-  - "imported/vrachi/vrachi-medyunion/mankovskaya-tatyana-vladimirovna"
+  - "lapurenko-ilya-aleksandrovich"
+  - "baranova-elena-vyacheslavovna"
+  - "shinkarenko-elena-vladimirovna"
+  - "moiseeva-ekaterina-yurevna"
+  - "kuzyakina-irina-gennadevna"
+  - "shtegman-oleg-anatolevich"
+  - "shurdesova-mariya-viktorovna"
+  - "mankovskaya-tatyana-vladimirovna"
 related:
   - "/uslugi/centr/travmatologiya-i-ortopediya/ultrasonografiya-sustavov/"
 prices:

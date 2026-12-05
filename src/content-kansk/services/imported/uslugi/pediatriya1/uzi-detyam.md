@@ -4,8 +4,8 @@ title: "УЗИ детям | Медюнион"
 description: "Ультразвуковое исследование для самых маленьких и подростков Ультразвуковое исследование (УЗИ) детям в нашей клинике УЗИ - это безопасный, информативный и"
 h1: "УЗИ детям"
 doctors:
-  - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
-  - "imported/vrachi/otdelenie-diagnostiki-/timofeeva-darya-aleksandrovna"
+  - "shinkarenko-elena-vladimirovna"
+  - "timofeeva-darya-aleksandrovna"
 teaser: "Ультразвуковое исследование для самых маленьких и подростков:"
 ---
 

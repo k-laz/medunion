@@ -5,7 +5,7 @@ description: "Исхакова Анна Сергеевна, терапевт. П
 name: "Исхакова Анна Сергеевна"
 specialty: "Терапевт"
 clinics:
-  - "kurchatova"
+  - "kansk"
 prices:
   - name: "Консультация терапевта (повторная)"
     price: 3000

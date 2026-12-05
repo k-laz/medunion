@@ -4,9 +4,9 @@ title: "МРТ 1,5 Тесла в Красноярске | Медюнион"
 description: "МРТ 1,5 Тесла — высокоточное магнитно‑резонансное исследование для диагностики заболеваний головного мозга, позвоночника, суставов и внутренних органов. Безопасная неинвазивная процедура с высокой"
 h1: "МРТ 1,5 Тесла"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/vrachi-medyunion/zaytseva-zhanna-gennadevna"
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "baranova-elena-vyacheslavovna"
+  - "zaytseva-zhanna-gennadevna"
+  - "korolkov-vladislav-yurevich"
 prices:
   - name: "МРТ грудного отдела позвоночника (вес до 95 кг, обхват до 126 см, 30 мин)"
     price: 4700

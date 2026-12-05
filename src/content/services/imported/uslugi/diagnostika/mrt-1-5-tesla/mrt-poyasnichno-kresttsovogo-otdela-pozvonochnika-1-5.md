@@ -4,9 +4,9 @@ title: "МРТ пояснично-крестцового отдела позво
 description: "МРТ пояснично-крестцового отдела позвоночника: Медюнион в Красноярске и Канске. Запись онлайн и по телефону +7 (391) 220-03-03."
 h1: "МРТ пояснично-крестцового отдела позвоночника"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/baranova-elena-vyacheslavovna"
-  - "imported/vrachi/vrachi-medyunion/zaytseva-zhanna-gennadevna"
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "baranova-elena-vyacheslavovna"
+  - "zaytseva-zhanna-gennadevna"
+  - "korolkov-vladislav-yurevich"
 ---
 
 МРТ пояснично-крестцового отдела позвоночника показывает поясничные позвонки, крестец, межпозвонковые диски, нервные корешки и окружающие мягкие ткани. Это основное исследование при болях в пояснице.

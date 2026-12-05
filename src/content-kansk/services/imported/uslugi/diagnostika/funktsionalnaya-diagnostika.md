@@ -4,8 +4,8 @@ title: "Функциональная диагностика в Канске | М
 description: "Функциональная диагностика в Медюнион, Канск. Цены, врачи, запись онлайн и по телефону +7 (39161) 4-10-04."
 h1: "Функциональная диагностика"
 doctors:
-  - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
-  - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
+  - "shinkarenko-elena-vladimirovna"
+  - "shurdesova-mariya-viktorovna"
 related:
   - "/uslugi/diagnostika/ultrazvukovaya-diagnostika/ekho-serdtsa/"
 ---

@@ -4,8 +4,8 @@ title: "ЭХО-сердца | Медюнион"
 description: "Эхокардиография (ЭХО КГ) – это ультразвуковое исследование сердца."
 h1: "ЭХО-сердца"
 doctors:
-  - "imported/vrachi/otdelenie-diagnostiki-/shinkarenko-elena-vladimirovna"
-  - "imported/vrachi/vrachi-medyunion/shurdesova-mariya-viktorovna"
+  - "shinkarenko-elena-vladimirovna"
+  - "shurdesova-mariya-viktorovna"
 teaser: "С помощью эхокардиографии можно оценить размеры полостей сердца, толщину стенок, сократимость, наличие и размеры рубцов, состояние и функцию клапанов, наличие внутрисердечных тромбов."
 ---
 

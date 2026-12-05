@@ -1,6 +1,6 @@
 // Writes public/admin/config.yml (the site editor's settings) from
 // public/admin/config.template.yml, filling its drop-down lists from the site's
-// own files: price names per city, doctors per city, and the service sections a
+// own files: price names per city, doctors, and the service sections a
 // new service can go in. Runs before every build, so a doctor or price added at
 // /admin/ shows up in these lists after the next build.
 //   node scripts/admin-config.mjs
@@ -53,10 +53,8 @@ async function sections(dir) {
 const lists = {
   __PRICES_KRASNOYARSK__: await prices('src/data/prices'),
   __PRICES_KANSK__: await prices('src/data/prices-kansk'),
-  __DOCTORS_KRASNOYARSK__: await doctors('src/content/doctors'),
-  __DOCTORS_KANSK__: await doctors('src/content-kansk/doctors'),
-  // Reviews: doctors of both cities, each once
-  __DOCTORS_ALL__: [...new Map([...(await doctors('src/content/doctors')), ...(await doctors('src/content-kansk/doctors'))].map((o) => [o.value, o])).values()],
+  // One doctor list for both sites
+  __DOCTORS__: await doctors('src/content/doctors'),
   __SECTIONS_KRASNOYARSK__: await sections('src/content/services'),
   __SECTIONS_KANSK__: await sections('src/content-kansk/services'),
 };

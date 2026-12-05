@@ -4,8 +4,8 @@ title: "Аллергология-иммунология | Медюнион"
 description: "Если симптомы повторяются, усиливаются в определенный сезон или мешают обычной жизни, важно не заниматься самолечением."
 h1: "Аллергология-иммунология"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/mishchuk-elena-viktorovna-"
-  - "imported/vrachi/vrachi-medyunion/kraskovskaya-natalya-leonidovna"
+  - "mishchuk-elena-viktorovna-"
+  - "kraskovskaya-natalya-leonidovna"
 prices:
   - name: "Консультация пульмонолога-аллерголога (первичная)"
     price: 2300

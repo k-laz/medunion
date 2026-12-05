@@ -228,15 +228,14 @@ collections:
   # ones are saved at the top of the folder. The page address and the Yandex
   # texts of a new entry are made at build time (src/content.config.ts).
   - name: doctors
-    label: Врачи Красноярск
+    label: Врачи
     label_singular: Врач
     description: >-
-      Врачи на сайте Красноярска (medunion.group). Все врачи видны, если нажать «Врачи Красноярск» слева, или найдите
-      врача поиском вверху. Папки слева остались от старого сайта и ничего не значат: в каких разделах сайта
-      показывается врач, задаёт поле «Показывать в разделах врачей» в его карточке. Врач, который принимает и
-      в Канске, есть и в разделе «Врачи Канск»: там его карточку нужно поправить отдельно.
+      Все врачи, одна карточка на врача для обоих сайтов. На каком сайте и странице клиники показывается врач, задаёт
+      поле «Где принимает»: с отметкой «Канск» врач есть и на сайте Канска. В каких разделах «Врачей» он показывается
+      (детские врачи, неврологи...), задаёт поле «Показывать в разделах врачей». Чтобы увидеть врачей одного раздела
+      или одной клиники, нажмите «Фильтр» над списком.
     folder: src/content/doctors
-    nested: { depth: 4, subfolders: false }
     extension: md
     format: frontmatter
     create: true
@@ -244,6 +243,31 @@ collections:
     identifier_field: name
     summary: '{{name}} · {{specialty}}'
     sortable_fields: [name, specialty]
+    view_filters:
+      - { name: kurchatova, label: 'Принимают на Курчатова', field: clinics, pattern: '^kurchatova$' }
+      - { name: instrumentalnaya, label: 'Принимают на Инструментальной', field: clinics, pattern: '^instrumentalnaya$' }
+      - { name: kansk, label: 'Принимают в Канске', field: clinics, pattern: '^kansk$' }
+      - { name: group1, label: 'Раздел: Детские врачи', field: groups, pattern: '^/vrachi/detskie-vrachi-medyunion/$' }
+      - { name: group2, label: 'Раздел: Отделение диагностики', field: groups, pattern: '^/vrachi/otdelenie-diagnostiki-/$' }
+      - { name: group3, label: 'Раздел: Аллергологи', field: groups, pattern: '^/vrachi/vrachi-allergologi/$' }
+      - { name: group4, label: 'Раздел: Дерматологи, дерматовенерологи', field: groups, pattern: '^/vrachi/vrachi-dermatologi-dermatovenerologi/$' }
+      - { name: group5, label: 'Раздел: Эндокринологи', field: groups, pattern: '^/vrachi/vrachi-endokrinologi/$' }
+      - { name: group6, label: 'Раздел: Гастроэнтерологи', field: groups, pattern: '^/vrachi/vrachi-gastroenterologi/$' }
+      - { name: group7, label: 'Раздел: Гинекологи', field: groups, pattern: '^/vrachi/vrachi-ginekologi/$' }
+      - { name: group8, label: 'Раздел: Кардиологи', field: groups, pattern: '^/vrachi/vrachi-kardiologi/$' }
+      - { name: group9, label: 'Раздел: Хирурги', field: groups, pattern: '^/vrachi/vrachi-khirurgi/$' }
+      - { name: group10, label: 'Раздел: Нефрологи', field: groups, pattern: '^/vrachi/vrachi-nefrologi/$' }
+      - { name: group11, label: 'Раздел: Неврологи', field: groups, pattern: '^/vrachi/vrachi-nevrologi/$' }
+      - { name: group12, label: 'Раздел: Нейрохирурги', field: groups, pattern: '^/vrachi/vrachi-neyrokhirurgi/$' }
+      - { name: group13, label: 'Раздел: Онкологи-маммологи', field: groups, pattern: '^/vrachi/vrachi-onkologi-mammologi/$' }
+      - { name: group14, label: 'Раздел: Оториноларингологи', field: groups, pattern: '^/vrachi/vrachi-otorinolaringologi/$' }
+      - { name: group15, label: 'Раздел: Педиатры', field: groups, pattern: '^/vrachi/vrachi-pediatry/$' }
+      - { name: group16, label: 'Раздел: Проктологи', field: groups, pattern: '^/vrachi/vrachi-proktologi/$' }
+      - { name: group17, label: 'Раздел: Пульмонологи', field: groups, pattern: '^/vrachi/vrachi-pulmonologi/$' }
+      - { name: group18, label: 'Раздел: Сосудистые хирурги, флебологи', field: groups, pattern: '^/vrachi/vrachi-sosudistye-khirurgi-flebologi/$' }
+      - { name: group19, label: 'Раздел: Терапевты', field: groups, pattern: '^/vrachi/vrachi-terapevty/$' }
+      - { name: group20, label: 'Раздел: Травматологи-ортопеды', field: groups, pattern: '^/vrachi/vrachi-travmatologi-ortopedy/$' }
+      - { name: group21, label: 'Раздел: Урологи', field: groups, pattern: '^/vrachi/vrachi-urologi/$' }
     media_folder: /src/assets/doctors
     public_folder: /src/assets/doctors
     fields: &doctor_fields
@@ -256,6 +280,7 @@ collections:
         widget: select
         multiple: true
         required: false
+        hint: 'Врач показывается на страницах этих клиник. С отметкой «Канск» он есть и на сайте Канска.'
         options:
           - { label: 'Красноярск, Курчатова, 17', value: kurchatova }
           - { label: 'Красноярск, Инструментальная, 12/35', value: instrumentalnaya }
@@ -265,7 +290,7 @@ collections:
         widget: select
         multiple: true
         required: false
-        hint: 'Разделы на странице «Врачи», где показывается врач, например «Неврологи» и «Детские врачи». Уберите раздел, и врач пропадёт из него. Папки слева в админке ничего не значат: это просто место хранения карточек.'
+        hint: 'Разделы на странице «Врачи», где показывается врач, например «Неврологи» и «Детские врачи». Уберите раздел, и врач пропадёт из него.'
         options:
           - { label: 'Детские врачи', value: '/vrachi/detskie-vrachi-medyunion/' }
           - { label: 'Отделение диагностики', value: '/vrachi/otdelenie-diagnostiki-/' }
@@ -310,25 +335,6 @@ collections:
       - { name: title, label: Заголовок для Яндекса, widget: string, required: false, hint: 'Синяя ссылка в поиске Яндекса, до 80 знаков. Можно не заполнять: возьмётся из заголовка.' }
       - { name: description, label: Описание для Яндекса, widget: text, required: false, hint: 'Серый текст под ссылкой в поиске, 50–200 знаков. Можно не заполнять: возьмётся начало текста.' }
       - { name: url, widget: hidden }
-
-  - name: doctors-kansk
-    label: Врачи Канск
-    label_singular: Врач (Канск)
-    description: >-
-      Врачи на сайте Канска (kansk.medunion.group). Карточки отдельные от красноярских: если врач принимает в обоих
-      городах, правьте его в обоих разделах.
-    folder: src/content-kansk/doctors
-    nested: { depth: 4, subfolders: false }
-    extension: md
-    format: frontmatter
-    create: true
-    delete: true
-    identifier_field: name
-    summary: '{{name}} · {{specialty}}'
-    sortable_fields: [name, specialty]
-    media_folder: /src/assets/doctors
-    public_folder: /src/assets/doctors
-    fields: *doctor_fields
 
   - name: articles
     label: Статьи
@@ -490,7 +496,7 @@ collections:
                 widget: select
                 required: false
                 hint: 'Если отзыв о враче: он появится и на странице врача.'
-                options: __DOCTORS_ALL__
+                options: __DOCTORS__
               - { name: text, label: Текст отзыва, widget: text }
               - { name: reply, label: Ответ клиники, widget: text, required: false }
 
@@ -545,7 +551,7 @@ collections:
         multiple: true
         required: false
         hint: 'Врачи, которые оказывают эту услугу. Новый врач появится в списке после того, как сайт пересоберётся (1–2 минуты после сохранения врача).'
-        options: __DOCTORS_KRASNOYARSK__
+        options: __DOCTORS__
       - name: faq
         label: Вопросы и ответы
         label_singular: вопрос
@@ -612,7 +618,7 @@ collections:
         multiple: true
         required: false
         hint: 'Врачи, которые оказывают эту услугу. Новый врач появится в списке после того, как сайт пересоберётся (1–2 минуты после сохранения врача).'
-        options: __DOCTORS_KANSK__
+        options: __DOCTORS__
       - name: faq
         label: Вопросы и ответы
         label_singular: вопрос

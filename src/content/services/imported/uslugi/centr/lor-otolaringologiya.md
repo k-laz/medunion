@@ -4,7 +4,7 @@ title: "Отоларингология | Медюнион"
 description: "Лечение и диагностика заболеваний ЛОР-органов. Лучшие ЛОРы Красноярска"
 h1: "Отоларингология"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/maysner-dmitriy-sergeevich"
+  - "maysner-dmitriy-sergeevich"
 prices:
   - name: "Консультация оториноларинголога с проведением эндоскопического обследования (первичная)"
     price: 2500

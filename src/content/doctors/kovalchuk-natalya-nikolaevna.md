@@ -9,4 +9,7 @@ clinics:
   - "kansk"
 groups:
   - /vrachi/vrachi-kardiologi/
+prices:
+  - name: "Консультация кардиолога (первичная)"
+  - name: "Консультация кардиолога (повторная)"
 ---

@@ -4,7 +4,7 @@ title: "Детский рентген в Красноярске | Медюнио
 description: "Детский рентген в Медюнион, Красноярск. Цены, врачи, запись онлайн и по телефону +7 (391) 220-03-03."
 h1: "Детский рентген"
 doctors:
-  - "imported/vrachi/vrachi-medyunion/korolkov-vladislav-yurevich"
+  - "korolkov-vladislav-yurevich"
 prices:
   - name: "Рентгенография легких (1 проекция) (лёжа)"
     price: 1750
