@@ -271,7 +271,9 @@ const reviews = defineCollection({
 // dates; the site rebuilds every night so they appear and disappear on time.
 const banners = defineCollection({
   loader: glob({ pattern: '*.yml', base: 'src/content/banners' }),
-  schema: z
+  // blankless: a field cleared in the admin (e.g. «Показывать до») is saved
+  // as '' and means "not given", not an invalid date.
+  schema: blankless(z
     .object({
       enabled: z.boolean().default(true),
       city: z.enum(['both', 'krasnoyarsk', 'kansk']).default('both'),
@@ -292,7 +294,7 @@ const banners = defineCollection({
       order: z.number().default(10),
     })
     .refine((b) => b.image || b.title, { message: 'Баннер: нужна картинка или заголовок' })
-    .refine((b) => !b.image || (b.alt && b.alt.trim().length > 3), { message: 'Баннер с картинкой: заполните «Текст с картинки»' }),
+    .refine((b) => !b.image || (b.alt && b.alt.trim().length > 3), { message: 'Баннер с картинкой: заполните «Текст с картинки»' })),
 });
 
 export const collections = { services, doctors, articles, prices, listings, pages, reviews, banners };
