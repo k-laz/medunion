@@ -1,7 +1,8 @@
-# Checks medunion.group the way search engines will see it (scripts/check-switch.sh).
-# Actions > Switch check > Run workflow:
+# Checks medunion.group or kansk.medunion.group the way search engines will see it
+# (scripts/check-switch.sh). Actions > Switch check > Run workflow:
 #   "new server"  before the DNS change: medunion.group is pointed at the Yandex server for this check only
 #   "live domain" after the DNS change: checks whatever the domain points to now
+#   site: which of the two sites to check
 name: Switch check
 on:
   workflow_dispatch:
@@ -11,6 +12,11 @@ on:
         type: choice
         options: ['new server', 'live domain']
         default: 'new server'
+      site:
+        description: Which site
+        type: choice
+        options: ['medunion.group', 'kansk.medunion.group']
+        default: 'medunion.group'
 permissions:
   contents: read
 
@@ -22,6 +28,7 @@ jobs:
       - name: Check
         env:
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          SITE: ${{ inputs.site == 'kansk.medunion.group' && 'kansk' || '' }}
         run: |
           if [ "${{ inputs.target }}" = "new server" ]; then IP="$DEPLOY_HOST"; else IP=""; fi
           set -o pipefail

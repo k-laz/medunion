@@ -157,6 +157,12 @@ sudo nginx -t && sudo systemctl reload nginx
 
 Then in Beget DNS change the `A` record of `kansk` to the server IP.
 
+Check it before and after the DNS change with GitHub Actions > Switch check, site
+`kansk.medunion.group` ("new server" before, "live domain" after), or on a computer:
+`SITE=kansk bash scripts/check-switch.sh <server IP>`. Every address that worked on the
+old Kansk site must open or 301 to a page that opens; pages the Kansk site does not
+have may end on medunion.group.
+
 ## 7. Online booking (the МИС «Ариадна»)
 
 The form on /appointment/ talks to a small program on this server
