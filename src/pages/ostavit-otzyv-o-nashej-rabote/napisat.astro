@@ -8,7 +8,7 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import ReviewForm from '../../components/ReviewForm.astro';
 import Ratings from '../../components/Ratings.astro';
-import { clinics, platformName, reviewFormOn, type ClinicKey } from '../../data/site';
+import { clinics, fullAddress, platformName, reviewFormOn, type ClinicKey } from '../../data/site';
 import { city } from '../../data/city';
 
 // This city's clinics first
@@ -35,7 +35,7 @@ const doctors = Object.fromEntries((await getCollection('doctors')).map((d) => [
             <p class="info-note">Там его увидят те, кто выбирает клинику, и он войдёт в её рейтинг.</p>
             {keys.map((k) => (
               <div class="review-places">
-                <p class="info-heading">{clinics[k].city}, {clinics[k].address}</p>
+                <p class="info-heading">{fullAddress(k)}</p>
                 <p class="review-places-links">{clinics[k].ratings.map((r, i) => <>{i > 0 && ' · '}<a href={r.url} target="_blank" rel="noopener">{platformName[r.platform]}</a></>)}</p>
               </div>
             ))}

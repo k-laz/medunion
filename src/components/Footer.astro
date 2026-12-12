@@ -1,6 +1,6 @@
 ---
 import { city } from '../data/city';
-import { clinics, phones, integrations, legal, bookingPage, consentPage, cookiePage } from '../data/site';
+import { clinics, fullAddress, phones, integrations, legal, bookingPage, consentPage, cookiePage, type ClinicKey } from '../data/site';
 import Social from './Social.astro';
 const year = new Date().getFullYear();
 const bookingUrl = bookingPage; // our /appointment/ page
@@ -35,7 +35,7 @@ const pages: Record<string, string> = {
       {Object.entries(clinics).map(([key, c]) => (
         <div class="footer-col">
           <p class="footer-head"><a href={pages[key]}>{c.name}</a></p>
-          <p>{c.city}, {c.address}</p>
+          <p>{fullAddress(key as ClinicKey)}</p>
           <p><a href={`tel:${c.phone.tel}`}>{c.phone.display}</a></p>
           {c.hours.map((h) => <p class="muted">{h}</p>)}
         </div>
