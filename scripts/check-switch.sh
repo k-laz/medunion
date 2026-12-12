@@ -69,7 +69,13 @@ home=$("${C[@]}" "https://$D/")
 grep -q 'name="robots" content="noindex' <<<"$home" && report "home page has noindex"
 grep -q "<link rel=\"canonical\" href=\"https://$D/\"" <<<"$home" || report "home page canonical is not https://$D/"
 grep -q 'yandex-verification' <<<"$home" || report "Yandex verification tag missing"
-[ "$("${C[@]}" -o /dev/null -w '%{http_code}' "https://$D/no-such-page-check/")" = 404 ] || report "a missing page does not answer 404"
+# The Kansk site sends an address it does not have to medunion.group (301), which answers 404
+if [ "$D" = "$MAIN" ]; then
+  [ "$("${C[@]}" -o /dev/null -w '%{http_code}' "https://$D/no-such-page-check/")" = 404 ] || report "a missing page does not answer 404"
+else
+  got=$("${C[@]}" -o /dev/null -L --max-redirs 3 -w '%{http_code} %{url_effective}' "https://$D/no-such-page-check/")
+  [ "$got" = "404 https://$MAIN/no-such-page-check/" ] || report "a missing page should 301 to $MAIN and answer 404 there, got: $got"
+fi
 
 echo
 echo "Old addresses: $ok open as before, $moved redirect to their new page, $urlfail fail. Other checks failed: $((fail - urlfail))."
