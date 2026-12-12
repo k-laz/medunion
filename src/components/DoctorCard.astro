@@ -1,5 +1,5 @@
 ---
-import { clinics, type ClinicKey } from '../data/site';
+import { fullAddress, type ClinicKey } from '../data/site';
 import { initials, years, photoFor } from '../lib/content';
 
 interface Props {
@@ -22,7 +22,7 @@ const photo = await photoFor(url, Astro.props.photo);
     <h3><a href={url}>{name}</a></h3>
     <p class="doctor-card-spec">{specialty}</p>
     {experienceYears && <p class="doctor-card-meta">Стаж: {years(experienceYears)}</p>}
-    {clinicKeys.length > 0 && <p class="doctor-card-meta">{clinicKeys.map((k) => clinics[k].address).join('; ')}</p>}
+    {clinicKeys.length > 0 && <p class="doctor-card-meta">{clinicKeys.map(fullAddress).join('; ')}</p>}
   </div>
   <a class="btn btn-outline btn-wide" href={url}>Подробнее</a>
 </article>

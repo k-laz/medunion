@@ -6,10 +6,10 @@ import { city } from '../data/city';
 // Real site: if the server or the МИС doesn't answer, the block removes
 // itself and the page keeps the phone booking. Preview builds have no server,
 // so they show clearly marked sample times to show how the block looks.
-import { apiBase, bookingPage, clinics, isProduction, phones, type ClinicKey } from '../data/site';
+import { apiBase, bookingPage, clinics, fullAddress, isProduction, phones, type ClinicKey } from '../data/site';
 interface Props { doctorUrl: string; clinicKeys: ClinicKey[] }
 const { doctorUrl, clinicKeys } = Astro.props;
-const places = Object.fromEntries(Object.entries(clinics).map(([k, c]) => [k, `${c.city}, ${c.address}`]));
+const places = Object.fromEntries(Object.keys(clinics).map((k) => [k, fullAddress(k as ClinicKey)]));
 ---
 
 <section

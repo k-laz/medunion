@@ -10,7 +10,7 @@ import DoctorSchedule from '../components/DoctorSchedule.astro';
 import ReviewList from '../components/ReviewList.astro';
 import DoctorCard from '../components/DoctorCard.astro';
 import { servicesOfDoctor, initials, years, rub, shortName, photoFor } from '../lib/content';
-import { clinics, phones, reviewsPage, reviewFormPage, bookingPage, bookingFormOn, showSchedule } from '../data/site';
+import { clinics, fullAddress, phones, reviewsPage, reviewFormPage, bookingPage, bookingFormOn, showSchedule } from '../data/site';
 import { doctorPrices } from '../lib/prices';
 
 interface Props { entry: CollectionEntry<'doctors'> }
@@ -156,7 +156,7 @@ const anchors = [
       {d.clinics.length > 0 && (
         <p class="doctor-where">
           <span class="muted">Ведёт приём:</span>
-          {d.clinics.map((k, i) => <>{i > 0 && ', '}<a href={pages[k]}>{clinics[k].city}, {clinics[k].address}</a></>)}
+          {d.clinics.map((k, i) => <>{i > 0 && '; '}<a href={pages[k]}>{fullAddress(k)}</a></>)}
         </p>
       )}
       {d.specialization && <p class="doctor-where"><span class="muted">Специализация:</span> {d.specialization}</p>}
