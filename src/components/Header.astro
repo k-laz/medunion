@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { phones, clinics, clinicPage, bookingPage } from '../data/site';
+import { phones, clinics, clinicPage, fullAddress, bookingPage, type ClinicKey } from '../data/site';
 import { CITY, city, cities } from '../data/city';
 import SearchBox from './SearchBox.astro';
 import Social from './Social.astro';
@@ -96,7 +96,7 @@ const directions = childrenOf('/uslugi/', await getCollection('services')).map((
     <section class="menu-clinics" aria-label="Клиники">
       {Object.entries(clinics).map(([key, c]) => (
         <div class="menu-clinic">
-          <a class="menu-clinic-addr" href={clinicPage[key]}>{c.city}, {c.address}</a>
+          <a class="menu-clinic-addr" href={clinicPage[key]}>{fullAddress(key as ClinicKey)}</a>
           <span class="muted">{c.hours[0]}</span>
           <a class="menu-clinic-phone" href={`tel:${c.phone.tel}`}>{c.phone.display}</a>
         </div>

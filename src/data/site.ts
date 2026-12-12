@@ -51,6 +51,10 @@ export const clinics = {
 
 export type ClinicKey = keyof typeof clinics;
 
+/** A clinic's address with its city, «г. Канск, ул. Урицкого, 8», so a patient
+ * always sees which city a doctor or clinic is in. */
+export const fullAddress = (k: ClinicKey) => `г. ${clinics[k].city}, ${clinics[k].address}`;
+
 // Each clinic's own page.
 export const clinicPage: Record<ClinicKey, string> = {
   kurchatova: '/contacts/klinika-na-kurchatova/',
