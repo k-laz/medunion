@@ -7,7 +7,7 @@ import { currentPrices } from '../lib/prices';
 import DoctorCard from '../components/DoctorCard.astro';
 import SearchBox from '../components/SearchBox.astro';
 import ServiceNav from '../components/ServiceNav.astro';
-import { childrenOf, tileLabel, shortTeaser, leadText, shortName, doctorsForService } from '../lib/content';
+import { childrenOf, tileLabel, shortTeaser, leadText, shortName, doctorsForService, rub } from '../lib/content';
 import { integrations, phones, bookingPage } from '../data/site';
 import { saleInfo as loadSaleInfo } from '../lib/sales';
 import type { SaleInfo } from '../data/sales';
@@ -24,6 +24,11 @@ const hasText = (entry.body ?? '').trim().length > 0;
 const doctors = await doctorsForService(d.url, d.doctors);
 const allServices = await getCollection('services');
 const children = childrenOf(d.url, allServices);
+// On a section's tiles: the lowest price of each sub-page, if it lists any.
+const fromPrice = (rows: readonly { name: string; price?: number }[]) => {
+  const p = currentPrices(rows);
+  return p.length ? `от ${rub(Math.min(...p.map((x) => x.price)))}` : undefined;
+};
 const related = d.related.map((u) => allServices.find((x) => x.data.url === u)).filter((x) => x !== undefined);
 const bookingUrl = bookingPage; // our /appointment/ page
 
@@ -128,7 +133,7 @@ const reads = readUrls
       <h2>Услуги раздела</h2>
       <ul class="tile-grid">
         {children.map((c) => (
-          <li><a class="tile" href={c.data.url}><span class="tile-text"><span class="tile-title">{shortName(c.data.url, c.data.h1)}</span>{c.data.teaser && <span class="tile-teaser">{shortTeaser(c.data.teaser)}</span>}</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></a></li>
+          <li><a class="tile" href={c.data.url}><span class="tile-text"><span class="tile-title">{shortName(c.data.url, c.data.h1)}</span>{c.data.teaser && <span class="tile-teaser">{shortTeaser(c.data.teaser)}</span>}{fromPrice(c.data.prices) && <span class="tile-price">{fromPrice(c.data.prices)}</span>}</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></a></li>
         ))}
       </ul>
     </section>
