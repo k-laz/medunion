@@ -9,7 +9,7 @@ import { city } from '../data/city';
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import BookingForm from '../components/BookingForm.astro';
-import { clinics, bookingFormOn } from '../data/site';
+import { clinics, fullAddress, bookingFormOn, type ClinicKey } from '../data/site';
 ---
 
 <Base
@@ -28,9 +28,9 @@ import { clinics, bookingFormOn } from '../data/site';
     </section>
 
     <ul class="booking-clinics">
-      {Object.values(clinics).map((c) => (
+      {Object.entries(clinics).map(([k, c]) => (
         <li class="info-card">
-          <h2>{c.city}, {c.address}</h2>
+          <h2>{fullAddress(k as ClinicKey)}</h2>
           <ul class="booking-hours">{c.hours.map((h) => <li>{h}</li>)}</ul>
           <a href={`tel:${c.phone.tel}`}>{c.phone.display}</a>
         </li>

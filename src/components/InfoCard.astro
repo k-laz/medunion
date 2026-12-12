@@ -2,7 +2,7 @@
 import { city } from '../data/city';
 // Booking card in the right-hand column: starting price, where, when, book.
 // On articles it can name the related service and skip the clinic hours.
-import { clinics, type ClinicKey, bookingPage } from '../data/site';
+import { clinics, fullAddress, type ClinicKey, bookingPage } from '../data/site';
 import { rub } from '../lib/content';
 
 interface Props {
@@ -29,7 +29,7 @@ const phonesShown = [...new Map(clinicKeys.map((k) => [clinics[k].phone.tel, cli
     <ul class="info-places">
       {clinicKeys.map((k) => (
         <li>
-          <strong>{clinics[k].city}, {clinics[k].address}</strong>
+          <strong>{fullAddress(k)}</strong>
           <span>{clinics[k].hours.join(' · ')}</span>
         </li>
       ))}
