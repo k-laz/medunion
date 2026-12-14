@@ -4,6 +4,7 @@ title: "Майснер Дмитрий Сергеевич, оторинолари
 description: "Майснер Дмитрий Сергеевич, оториноларинголог, стаж 17 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Майснер Дмитрий Сергеевич"
 specialty: "Оториноларинголог"
+photo: /src/assets/doctors/maysner-dmitriy-sergeevich.jpg
 experienceYears: 17
 clinics:
   - "instrumentalnaya"

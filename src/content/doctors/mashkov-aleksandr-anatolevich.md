@@ -2,7 +2,7 @@
 hidden: false
 name: Машков Александр Анатольевич
 specialty: Гастроэнтеролог
-photo: ''
+photo: /src/assets/doctors/mashkov-aleksandr-anatolevich.jpg
 clinics:
   - kurchatova
 groups:

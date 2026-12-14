@@ -4,6 +4,7 @@ title: "Корольков Владислав Юрьевич, врач-рент�
 description: "Корольков Владислав Юрьевич, врач-рентгенолог, стаж 11 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Корольков Владислав Юрьевич"
 specialty: "Врач-рентгенолог"
+photo: /src/assets/doctors/korolkov-vladislav-yurevich.jpg
 experienceYears: 11
 clinics:
   - "kurchatova"

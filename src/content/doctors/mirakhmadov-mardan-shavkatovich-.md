@@ -4,6 +4,7 @@ title: "Мирахмадов Мардан Шавкатович, оторинол
 description: "Мирахмадов Мардан Шавкатович, оториноларинголог. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Мирахмадов Мардан Шавкатович"
 specialty: "Оториноларинголог"
+photo: /src/assets/doctors/mirakhmadov-mardan-shavkatovich-.jpg
 clinics:
   - "instrumentalnaya"
   - "kansk"

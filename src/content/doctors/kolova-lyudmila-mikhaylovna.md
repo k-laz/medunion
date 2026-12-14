@@ -2,7 +2,7 @@
 hidden: false
 name: Колова Людмила Михайловна
 specialty: Врач гинеколог-эндокринолог
-photo: ''
+photo: /src/assets/doctors/kolova-lyudmila-mikhaylovna.jpg
 clinics:
   - kurchatova
   - kansk

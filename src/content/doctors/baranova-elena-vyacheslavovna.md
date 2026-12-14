@@ -4,6 +4,7 @@ title: "Баранова Елена Вячеславовна, невролог, 
 description: "Баранова Елена Вячеславовна, невролог, психотерапевт. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Баранова Елена Вячеславовна"
 specialty: "Невролог, психотерапевт"
+photo: /src/assets/doctors/baranova-elena-vyacheslavovna.jpg
 specialization: "Неврология"
 clinics:
   - "instrumentalnaya"

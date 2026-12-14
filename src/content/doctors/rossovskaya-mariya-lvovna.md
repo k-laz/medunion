@@ -4,6 +4,7 @@ title: "Россовская Мария Львовна, нефролог в Кр
 description: "Россовская Мария Львовна, нефролог, стаж 25 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Россовская Мария Львовна"
 specialty: "Нефролог"
+photo: /src/assets/doctors/rossovskaya-mariya-lvovna.jpg
 specialization: "Нефрология"
 experienceYears: 25
 clinics:

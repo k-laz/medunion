@@ -1,8 +1,9 @@
-# Crops doctor photos to 4:5 portraits framed on the face (640x800 JPEG) for public/doctors/.
+# Crops doctor photos to 4:5 portraits framed on the face (640x800 JPEG) for src/assets/doctors/.
 # The file name is the last part of the doctor's page address: /vrachi/.../kolova-lyudmila-mikhaylovna/
-# -> public/doctors/kolova-lyudmila-mikhaylovna.jpg. Pages pick it up on their own (photoFor in src/lib/content.ts).
+# -> src/assets/doctors/kolova-lyudmila-mikhaylovna.jpg. Then set
+# photo: /src/assets/doctors/kolova-lyudmila-mikhaylovna.jpg in the doctor's file, so /admin/ shows it too.
 #   pip install pillow pillow-heif "opencv-python-headless<5"
-#   python3 scripts/crop-doctor-photos.py jobs.json public/doctors
+#   python3 scripts/crop-doctor-photos.py jobs.json src/assets/doctors
 # jobs.json: [["path/to/original.jpg", "kolova-lyudmila-mikhaylovna"], ...]
 # Transparent PNGs are put on a light grey backdrop like the studio photos.
 import sys, os, json, cv2, numpy as np

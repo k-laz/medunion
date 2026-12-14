@@ -4,6 +4,7 @@ title: "Козулина Екатерина Александровна, невр
 description: "Козулина Екатерина Александровна, невролог, генетик. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Козулина Екатерина Александровна"
 specialty: "Невролог, генетик"
+photo: /src/assets/doctors/kozulina-ekaterina-aleksandrovna.jpg
 specialization: "Неврология"
 clinics:
   - "instrumentalnaya"

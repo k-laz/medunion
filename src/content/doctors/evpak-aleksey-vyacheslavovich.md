@@ -4,6 +4,7 @@ title: "Евпак Алексей Вячеславович, уролог в Кр
 description: "Евпак Алексей Вячеславович, уролог. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Евпак Алексей Вячеславович"
 specialty: "Уролог"
+photo: /src/assets/doctors/evpak-aleksey-vyacheslavovich.jpg
 specialization: "Урология"
 clinics:
   - "kurchatova"

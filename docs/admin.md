@@ -46,7 +46,9 @@ to `main`; the deploy workflow rebuilds the site and the new price is live in
   In the editor's folder tree new entries sit at the top level, whatever section
   their page is in.
 - Doctor photos uploaded here go to `src/assets/doctors/` and are cut to 640x800
-  from the top at build. Photos cropped to the face by hand stay in `public/doctors/`.
+  from the top at build. Every doctor's photo is in their «Фото» field, including
+  those cropped to the face by hand, so the editor shows what the site shows. An
+  empty field means no photo: the site shows the doctor's initials.
 - A doctor's prices are only service names; the price shown comes from the price list.
 - Offers carry their card details (group, summary, badge, short title, links to
   services); an offer shows on the service pages it links to.

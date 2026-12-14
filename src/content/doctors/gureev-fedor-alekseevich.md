@@ -4,6 +4,7 @@ title: "Гуреев Федор Алексеевич, невролог в Кра
 description: "Гуреев Ф.А. ведет приём в Медюнион по адресу ул.Инструментальная, 12 корпус 35 (территория 20-ой больницы)"
 name: "Гуреев Федор Алексеевич"
 specialty: "Невролог"
+photo: /src/assets/doctors/gureev-fedor-alekseevich.jpg
 specialization: "Неврология"
 experienceYears: 13
 education:

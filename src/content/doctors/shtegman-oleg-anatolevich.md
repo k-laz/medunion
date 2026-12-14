@@ -4,6 +4,7 @@ title: "Штегман Олег Анатольевич, кардиолог, ар
 description: "Штегман Олег Анатольевич, кардиолог, аритмолог, доктор медицинских наук, стаж 31 лет. Приём в Медюнион, Красноярск."
 name: "Штегман Олег Анатольевич"
 specialty: "Кардиолог, аритмолог"
+photo: /src/assets/doctors/shtegman-oleg-anatolevich.jpg
 qualification: "Доктор медицинских наук"
 specialization: "Кардиология"
 experienceYears: 31
