@@ -1,15 +1,20 @@
 ---
-url: "/vrachi/vrachi-medyunion/stolyarenko-tatyana-anatolevna-/"
-title: "Столяренко Татьяна Анатольевна, нейрохирург в Красноярске"
-description: "Столяренко Татьяна Анатольевна, нейрохирург, стаж 18 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
-name: "Столяренко Татьяна Анатольевна"
-specialty: "Нейрохирург"
-specialization: "Нейрохирургия"
-experienceYears: 18
+hidden: false
+name: Столяренко Татьяна Анатольевна
+specialty: Нейрохирург
+photo: /src/assets/doctors/посты-18.jpg
 clinics:
-  - "kurchatova"
+  - kurchatova
 groups:
   - /vrachi/vrachi-neyrokhirurgi/
+experienceYears: 18
+qualification: ''
+specialization: Нейрохирургия
+education: []
+prices: []
+title: Столяренко Татьяна Анатольевна, нейрохирург в Красноярске
+description: Столяренко Татьяна Анатольевна, нейрохирург, стаж 18 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03.
+url: /vrachi/vrachi-medyunion/stolyarenko-tatyana-anatolevna-/
 ---
 
 2005 г. - Красноярский государственный медицинский университет имени профессора Войно-Ясенецкого (лечебное дело)
