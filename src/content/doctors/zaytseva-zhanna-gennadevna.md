@@ -4,6 +4,7 @@ title: "Зайцева Жанна Геннадьевна, невролог в К
 description: "Зайцева Жанна Геннадьевна, невролог, стаж 11 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Зайцева Жанна Геннадьевна"
 specialty: "Невролог"
+photo: /src/assets/doctors/zaytseva-zhanna-gennadevna.jpg
 specialization: "Неврология"
 experienceYears: 11
 clinics:

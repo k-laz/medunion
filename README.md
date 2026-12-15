@@ -38,7 +38,7 @@ That turns on Metrica, Bitrix24 call tracking and chat, the messenger widget, an
 
 **Change a price.** Open the service file, find the `prices:` list at the top, change the number, update `pricesCheckedOn`.
 
-**Add a doctor.** Copy an existing file in `src/content/doctors/`, rename it, change the fields. Then add the file name (without `.md`) to the `doctors:` list of each service page they work on. Photos go in `public/doctors/`.
+**Add a doctor.** Copy an existing file in `src/content/doctors/`, rename it, change the fields. Then add the file name (without `.md`) to the `doctors:` list of each service page they work on. Put the photo in `src/assets/doctors/` and add `photo: /src/assets/doctors/name.jpg` to the doctor's file (or upload it at /admin/).
 
 **Add a service page.** Copy an existing file in `src/content/services/`. The `url` field must be the exact old address from the Bitrix site, so Yandex keeps the page's ranking.
 
@@ -82,7 +82,7 @@ Known gaps after import:
   ```
 
   It saves every file the pages use into `public/upload/` and points the pages at the local copies. Running `npm run convert` again afterwards keeps the local copies.
-- The old site has no doctor photos, so there were none to import. Put photos in `public/doctors/` and add `photo: /doctors/name.jpg` to the doctor's file.
+- The old site has no doctor photos, so there were none to import. Put photos in `src/assets/doctors/` and add `photo: /src/assets/doctors/name.jpg` to the doctor's file.
 - The Kansk subdomain is not imported.
 
 ## Preview link

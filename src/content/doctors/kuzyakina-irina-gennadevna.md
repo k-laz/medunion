@@ -4,6 +4,7 @@ title: "Кузякина Ирина Геннадьевна, гастроэнте
 description: "Кузякина Ирина Геннадьевна, гастроэнтеролог-паразитолог, высшая категория, стаж 40 лет. Приём в Медюнион, Красноярск."
 name: "Кузякина Ирина Геннадьевна"
 specialty: "Гастроэнтеролог-паразитолог"
+photo: /src/assets/doctors/kuzyakina-irina-gennadevna.jpg
 qualification: "Высшая категория"
 specialization: "Гастроэнтерология, Терапия"
 experienceYears: 40

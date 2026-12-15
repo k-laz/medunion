@@ -4,6 +4,7 @@ title: "Редькина Валентина Петровна, невролог �
 description: "Редькина Валентина Петровна, невролог, врач высшей категории, стаж 32 лет. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Редькина Валентина Петровна"
 specialty: "Невролог"
+photo: /src/assets/doctors/redkina-valentina-petrovna.jpg
 qualification: "Врач высшей категории"
 specialization: "Неврология"
 experienceYears: 32

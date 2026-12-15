@@ -2,7 +2,7 @@
 hidden: false
 name: Омурали Актилек
 specialty: Травматолог-ортопед
-photo: ''
+photo: /src/assets/doctors/omurali-aktilek.jpg
 clinics:
   - instrumentalnaya
   - kansk

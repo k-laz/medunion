@@ -162,9 +162,8 @@ const doctors = defineCollection({
     qualification: z.string().optional(),
     specialization: z.string().optional(),
     experienceYears: z.number().int().positive().optional(),
-    // Optional: a photo uploaded at /admin/ (src/assets/doctors/...). Without it,
-    // public/doctors/<last part of the url>.jpg is used when it exists
-    // (scripts/crop-doctor-photos.py makes those).
+    // Optional: a photo uploaded at /admin/ (src/assets/doctors/...). Without it
+    // the doctor has no photo, and the site shows their initials.
     photo: z.string().optional(),
     clinics: z.array(clinic).default([]),
     // Doctor sections (/vrachi/vrachi-kardiologi/ ...) the doctor is shown in,

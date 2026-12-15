@@ -1,8 +1,6 @@
 // Small helpers shared by the page templates.
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
 
 export const segments = (url: string) => url.split('/').filter(Boolean);
 
@@ -183,9 +181,9 @@ export const yearsSince = (iso: string, now = new Date()) => now.getFullYear() -
 /** "2026-11-10" -> "10.11.2026" */
 export const dmy = (iso: string) => iso.split('-').reverse().join('.');
 
-/** A doctor's photo: one uploaded at /admin/ (src/assets/doctors/, cut to 640x800
- *  from the top, where the face is), else public/doctors/<last part of the page
- *  address>.jpg (640x800, cropped to the face by scripts/crop-doctor-photos.py). */
+/** A doctor's photo: the one in the entry's photo field, uploaded at /admin/
+ *  (src/assets/doctors/, cut to 640x800 from the top, where the face is). An
+ *  empty field means no photo: the card and page show the doctor's initials. */
 const uploaded = import.meta.glob<{ default: ImageMetadata }>('/src/assets/doctors/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG,WEBP}', { eager: true });
 export const photoFor = async (url: string, photo?: string) => {
   if (photo?.startsWith('/src/assets/')) {
@@ -193,7 +191,5 @@ export const photoFor = async (url: string, photo?: string) => {
     if (!img) throw new Error(`Врач ${url}: фото ${photo} не найдено в src/assets/doctors/`);
     return (await getImage({ src: img, width: 640, height: 800, fit: 'cover', position: 'top', format: 'jpg', quality: 84 })).src;
   }
-  if (photo) return photo;
-  const file = `/doctors/${url.split('/').filter(Boolean).pop()}.jpg`;
-  return existsSync(join(process.cwd(), 'public', file)) ? file : undefined;
+  return photo || undefined;
 };

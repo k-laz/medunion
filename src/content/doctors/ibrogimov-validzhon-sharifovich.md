@@ -4,6 +4,7 @@ title: "Иброгимов Валиджон Шарифович, колопрок
 description: "Иброгимов Валиджон Шарифович, колопроктолог. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Иброгимов Валиджон Шарифович"
 specialty: "Колопроктолог"
+photo: /src/assets/doctors/ibrogimov-validzhon-sharifovich.jpg
 specialization: "Колопроктология"
 clinics:
   - "kurchatova"

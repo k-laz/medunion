@@ -4,6 +4,7 @@ title: "Разумова Ирина Владимировна, невролог �
 description: "Разумова Ирина Владимировна, невролог. Приём в Медюнион, Красноярск. Запись онлайн и по телефону +7 (391) 220-03-03."
 name: "Разумова Ирина Владимировна"
 specialty: "Невролог"
+photo: /src/assets/doctors/razumova-irina-vladimirovna.jpg
 specialization: "Неврология"
 clinics:
   - "instrumentalnaya"

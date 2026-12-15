@@ -2,7 +2,7 @@
 hidden: false
 name: Гайнулина Динара Амруловна
 specialty: Гинеколог
-photo: ''
+photo: /src/assets/doctors/gaynulina-dinara-amrulovna.jpg
 clinics:
   - kurchatova
 groups:
