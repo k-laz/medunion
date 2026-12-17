@@ -224,3 +224,9 @@ items:
   - id: blokada-plechevogo-sustava
     name: "Блокада плечевого сустава"
     price: 6200
+  - id: blokada-triggernoy-zony-so-stoimostyu-lekarstva
+    name: "Блокада триггерной зоны со стоимостью лекарства"
+    price: 6200
+  - id: blokada-triggernoy-zony-bez-stoimosti-lekarstva
+    name: "Блокада триггерной зоны без стоимости лекарства"
+    price: 3600
