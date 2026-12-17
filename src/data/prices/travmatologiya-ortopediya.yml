@@ -62,3 +62,165 @@ items:
   - id: nalozhenie-gipsovoy-povyazki-predpleche-plecho-stopa-lodyzhka
     name: Наложение гипсовой повязки (предплечье, плечо, стопа, лодыжка)
     price: 1800
+  - id: udarno-volnovaya-terapiya-sustavov-dlya-travmatologa-ortopeda-8-000-udarov-2-zony
+    name: "Ударно-волновая терапия суставов для травматолога- ортопеда 8 000 ударов 2 зоны"
+    price: 5000
+  - id: udarno-volnovaya-terapiya-sustavov-dlya-travmatologa-ortopeda-4-000-udarov-odna-zona-1-seans
+    name: "Ударно-волновая терапия суставов для травматолога - ортопеда 4 000 ударов одна зона (1 сеанс)"
+    price: 2600
+  - id: udarno-volnovaya-terapiya-pyatochnaya-shpora-8-000-udarov
+    name: "Ударно-волновая терапия - пяточная шпора 8 000 ударов"
+    price: 5000
+  - id: udarno-volnovaya-terapiya-odna-zona-pyatochnaya-shpora-4-000-udara-1-seans
+    name: "Ударно-волновая терапия - одна зона пяточная шпора 4 000 удара (1 сеанс)"
+    price: 2600
+  - id: udalenie-spits-posle-zakrytogo-osteosinteza-bez-stoimosti-anestezii-1-2-spits
+    name: "Удаление спиц после закрытого остеосинтеза ( без стоимости анестезии) 1-2 спиц"
+    price: 2500
+  - id: snyatie-immobiliziruyushchey-gipsovoy-povyazki
+    name: "Снятие иммобилизирующей (гипсовой) повязки"
+    price: 700
+  - id: punktsiya-sustava-bez-uzi-kontrolya
+    name: "Пункция сустава без УЗИ контроля"
+    price: 2050
+  - id: provedenie-repozitsii-pri-smeshchenii-melkikh-kostey-kisti-i-stopy
+    name: "Проведение репозиции при смещении: мелких костей кисти и стопы"
+    price: 1900
+  - id: provedenie-repozitsii-pri-smeshchenii-kostey-predplechya-lodyzhki-goleni
+    name: "Проведение репозиции при смещении: костей предплечья, лодыжки, голени"
+    price: 3800
+  - id: provedenie-repozitsii-pri-smeshchenii-klyuchitsy-s-fiksatsiey-povyazkoy
+    name: "Проведение репозиции при смещении: ключицы с фиксацией повязкой"
+    price: 2000
+  - id: podbor-individualnoy-stelki-yuniory-golubye-3
+    name: "Подбор индивидуальной стельки ЮНИОРЫ голубые (3)"
+    price: 6000
+  - id: podbor-individualnoy-stelki-yuniory-golubye-2
+    name: "Подбор индивидуальной стельки ЮНИОРЫ голубые (2)"
+    price: 6000
+  - id: podbor-individualnoy-stelki-yuniory-golubye-1
+    name: "Подбор индивидуальной стельки ЮНИОРЫ голубые (1)"
+    price: 6000
+  - id: podbor-individualnoy-stelki-yuniory-bezhevye-3
+    name: "Подбор индивидуальной стельки ЮНИОРЫ бежевые (3)"
+    price: 6000
+  - id: podbor-individualnoy-stelki-yuniory-bezhevye-2
+    name: "Подбор индивидуальной стельки ЮНИОРЫ бежевые (2)"
+    price: 6000
+  - id: podbor-individualnoy-stelki-yuniory-bezhevye-1
+    name: "Подбор индивидуальной стельки ЮНИОРЫ бежевые (1)"
+    price: 6000
+  - id: podbor-individualnoy-stelki-chernye-xs
+    name: "Подбор индивидуальной стельки ЧЁРНЫЕ (XS)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-chernye-xl
+    name: "Подбор индивидуальной стельки ЧЁРНЫЕ (XL)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-chernye-s
+    name: "Подбор индивидуальной стельки ЧЁРНЫЕ (S)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-chernye-m
+    name: "Подбор индивидуальной стельки ЧЁРНЫЕ (M)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-chernye-l
+    name: "Подбор индивидуальной стельки ЧЁРНЫЕ (L)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-cherno-bezhevye-xs
+    name: "Подбор индивидуальной стельки ЧЁРНО-БЕЖЕВЫЕ (XS)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-cherno-bezhevye-xl
+    name: "Подбор индивидуальной стельки ЧЁРНО-БЕЖЕВЫЕ (XL)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-cherno-bezhevye-s
+    name: "Подбор индивидуальной стельки ЧЁРНО-БЕЖЕВЫЕ (S)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-cherno-bezhevye-m
+    name: "Подбор индивидуальной стельки ЧЁРНО-БЕЖЕВЫЕ (M)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-cherno-bezhevye-l
+    name: "Подбор индивидуальной стельки ЧЁРНО-БЕЖЕВЫЕ (L)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-krasno-golubye-xl
+    name: "Подбор индивидуальной стельки КРАСНО-ГОЛУБЫЕ (XL)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-krasno-golubye-m
+    name: "Подбор индивидуальной стельки КРАСНО-ГОЛУБЫЕ (M)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-krasno-golubye-l
+    name: "Подбор индивидуальной стельки КРАСНО-ГОЛУБЫЕ (L)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-golubye-xs
+    name: "Подбор индивидуальной стельки ГОЛУБЫЕ (XS)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-golubye-s
+    name: "Подбор индивидуальной стельки ГОЛУБЫЕ (S)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-golubye-m
+    name: "Подбор индивидуальной стельки ГОЛУБЫЕ (M)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-golubye-l
+    name: "Подбор индивидуальной стельки ГОЛУБЫЕ (L)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-bezhevye-xs
+    name: "Подбор индивидуальной стельки БЕЖЕВЫЕ (XS)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-bezhevye-xl
+    name: "Подбор индивидуальной стельки БЕЖЕВЫЕ (XL)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-bezhevye-s
+    name: "Подбор индивидуальной стельки БЕЖЕВЫЕ (S)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-bezhevye-m
+    name: "Подбор индивидуальной стельки БЕЖЕВЫЕ (M)"
+    price: 9500
+  - id: podbor-individualnoy-stelki-bezhevye-l
+    name: "Подбор индивидуальной стельки БЕЖЕВЫЕ (L)"
+    price: 9500
+  - id: plazmolifting-sustava
+    name: "Плазмолифтинг сустава"
+    price: 4000
+  - id: periartikulyarnoe-vvedenie-lekarstvennogo-preparata-so-stoimostyu-preparata
+    name: "Периартикулярное введение лекарственного препарата со стоимостью препарата"
+    price: 2750
+  - id: osmotr-vracha-pered-manipulyatsiey
+    name: "Осмотр врача перед манипуляцией"
+    price: 600
+  - id: obrabotka-ozhogovykh-poverkhnostey-i-ii-stepeni-termicheskie-khimicheskie-posle-priema
+    name: "Обработка ожоговых поверхностей I II степени (термические, химические) (после приема)"
+    price: 1500
+  - id: nalozhenie-poliuretanovoy-povyazki-kist-zapyaste-predpleche-lodyzhka-stopa-malaya-deti
+    name: "Наложение полиуретановой повязки кисть, запястье,предплечье,лодыжка стопа (малая) дети"
+    price: 1900
+  - id: nalozhenie-gipsovoy-povyazki-falangi-paltsev-kist
+    name: "Наложение гипсовой повязки (фаланги пальцев, кисть)"
+    price: 1700
+  - id: korrektsiya-individualnykh-stelek
+    name: "Коррекция индивидуальных стелек"
+    price: 680
+  - id: konsultatsiya-travmatologa-ortopeda-so-skidkoy-5-pri-mrt-obsledovanii-sustavov
+    name: "Консультация травматолога-ортопеда со скидкой 5% при МРТ-обследовании суставов"
+    price: 2755
+  - id: konsultatsiya-travmatologa-ortopeda-povtornaya-v-techenii-1-mesyatsa
+    name: "Консультация травматолога-ортопеда (повторная в течении 1 месяца)"
+    price: 2800
+  - id: konsultatsiya-detskogo-travmatologa-ortopeda-povtornaya
+    name: "Консультация детского травматолога-ортопеда (повторная)"
+    price: 2800
+  - id: konsultatsiya-detskogo-travmatologa-ortopeda-pervichnaya
+    name: "Консультация детского травматолога-ортопеда (первичная)"
+    price: 2900
+  - id: izvlechenie-kleshcha
+    name: "Извлечение клеща"
+    price: 500
+  - id: vnutrisustavnoe-vvedenie-preparata-bez-stoimosti-preparata
+    name: "Внутрисуставное введение препарата без стоимости препарата"
+    price: 2000
+  - id: vnutrisustavnoe-vvedenie-lekarstvennogo-preparata-so-stoimostyu-preparata
+    name: "Внутрисуставное введение лекарственного препарата со стоимостью препарата"
+    price: 2750
+  - id: vnutrimyshechnoe-vvedenie-lekarstvennogo-preparata-so-stoimostyu-preparata
+    name: "Внутримышечное введение лекарственного препарата со стоимостью препарата"
+    price: 2000
+  - id: blokada-plechevogo-sustava
+    name: "Блокада плечевого сустава"
+    price: 6200

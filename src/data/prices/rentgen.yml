@@ -77,3 +77,204 @@ items:
   - id: rentgenografiya-kisti-na-artroz-artrit-1-proektsiya
     name: Рентгенография кисти на артроз, артрит (1 проекция)
     price: 1400
+  - id: snimok-pri-rentgenologicheskom-issledovanii-na-plenke
+    name: "Снимок при рентгенологическом исследовании на пленке"
+    price: 400
+  - id: rentgenografiya-kostey-goleni-2-proektsii
+    name: "Рентгенография костей голени (2 проекции)"
+    price: 1650
+  - id: rentgenografiya-grudiny-2-proektsii
+    name: "Рентгенография грудины (2 проекции)"
+    price: 1500
+  - id: rentgenografiya-grudnogo-otdela-pozvonochnika-2-proektsii
+    name: "Рентгенография грудного отдела позвоночника (2 проекции)"
+    price: 1650
+  - id: rentgenografiya-klyuchitsy-1-proektsiya
+    name: "Рентгенография ключицы (1 проекция)"
+    price: 1500
+  - id: rentgenografiya-kostey-nosa-2-snimka-v-bokovykh-proektsiyakh
+    name: "Рентгенография костей носа (2 снимка в боковых проекциях)"
+    price: 1650
+  - id: rentgenografiya-kostey-taza-1-proektsiya
+    name: "Рентгенография костей таза (1 проекция)"
+    price: 1650
+  - id: rentgenografiya-kresttsovo-podvzdoshnogo-sochleneniya-1-proektsiya
+    name: "Рентгенография крестцово-подвздошного сочленения (1 проекция)"
+    price: 1500
+  - id: rentgenografiya-turetskogo-sedla-1-proektsiya
+    name: "Рентгенография турецкого седла (1 проекция)"
+    price: 1400
+  - id: rentgenografiya-loktevogo-sustava-2-proektsii
+    name: "Рентгенография локтевого сустава (2 проекции)"
+    price: 1700
+  - id: rentgenografiya-predplechya-loktevoy-kosti-i-luchevoy-kosti-2-proektsii
+    name: "Рентгенография предплечья/локтевой кости и лучевой кости (2 проекции)"
+    price: 1650
+  - id: rentgenografiya-paltsa-2-proektsii
+    name: "Рентгенография пальца (2 проекции)"
+    price: 1500
+  - id: rentgenografiya-pervogo-i-vtorogo-sheynogo-pozvonka-cherez-otkrytyy-rot
+    name: "Рентгенография первого и второго шейного позвонка (через открытый рот)"
+    price: 1850
+  - id: rentgenografiya-plechevogo-sustava-1-proektsiya
+    name: "Рентгенография плечевого сустава (1 проекция)"
+    price: 1700
+  - id: rentgenografiya-plechevogo-sustava-2-proektsii
+    name: "Рентгенография плечевого сустава (2 проекции)"
+    price: 1800
+  - id: rentgenografiya-plechevoy-kosti-2-proektsii
+    name: "Рентгенография плечевой кости (2 проекции)"
+    price: 1500
+  - id: rentgenografiya-pozvonochnika-odin-otdel-funktsionalnye-snimki
+    name: "Рентгенография позвоночника один отдел (функциональные снимки)"
+    price: 1400
+  - id: rentgenografiya-poyasnichno-kresttsovogo-otdela-pozvonochnika-2-proektsii
+    name: "Рентгенография пояснично-крестцового отдела позвоночника (2 проекции)"
+    price: 1650
+  - id: rentgenografiya-predplechya-2-proektsii
+    name: "Рентгенография предплечья (2 проекции)"
+    price: 1500
+  - id: rentgenografiya-pridatochnykh-pazukh-nosa-1-proektsiya
+    name: "Рентгенография придаточных пазух носа (1 проекция)"
+    price: 1500
+  - id: rentgenografiya-pyatochnoy-kosti-1-proektsiya-pri-pyatochnoy-shpore
+    name: "Рентгенография пяточной кости (1 проекция) при пяточной шпоре"
+    price: 1650
+  - id: rentgenografiya-rebra-reber-1-proektsiya
+    name: "Рентгенография ребра/ребер (1 проекция)"
+    price: 1500
+  - id: rentgenografiya-rebra-reber-2-proektsii
+    name: "Рентгенография ребра/ребер (2 проекции)"
+    price: 1650
+  - id: rentgenografiya-stopy-na-artrit-artroz-podagru-1-proektsiya
+    name: "Рентгенография стопы на артрит, артроз, подагру (1 проекция)"
+    price: 1500
+  - id: rentgenografiya-stopy-2-proektsii
+    name: "Рентгенография стопы (2 проекции)"
+    price: 1600
+  - id: rentgenografiya-tazobedrennykh-sustavov-v-aksialnykh-proektsiyakh-2-snimka-2-proektsii
+    name: "Рентгенография тазобедренных суставов в аксиальных проекциях (2 снимка, 2 проекции)"
+    price: 2600
+  - id: rentgenografiya-cherepa-2-proektsii
+    name: "Рентгенография черепа (2 проекции)"
+    price: 1700
+  - id: rentgenografiya-sheynogo-otdela-pozvonochnika-2-proektsii
+    name: "Рентгенография шейного отдела позвоночника (2 проекции)"
+    price: 1650
+  - id: rentgenografiya-poyasnichnyy-otdel-funktsionalnye-snimki-4-snimka
+    name: "Рентгенография поясничный отдел + функциональные снимки (4 снимка)"
+    price: 2550
+  - id: rentgenografiya-grudo-poyasnichnogo-otdela-pozvonochnika-na-skolioz-2-proektsii-na-dvukh-snimkakh
+    name: "Рентгенография грудо-поясничного отдела позвоночника на сколиоз (2 проекции) на двух снимках"
+    price: 3300
+  - id: rentgenografiya-kolennogo-sustava-2-proektsii
+    name: "Рентгенография коленного сустава (2 проекции)"
+    price: 1700
+  - id: rentgenografiya-kolennogo-sustava-1-proektsiya
+    name: "Рентгенография коленного сустава (1 проекция)"
+    price: 1500
+  - id: povtornyy-r-kontrol-posle-repozitsii-ili-vpravleniya-vyvikha
+    name: "Повторный R-контроль (после репозиции или вправления вывиха)"
+    price: 1300
+  - id: rentgenografiya-poyasnichnogo-otdela-pozvonochnika-v-odnoy-proektsii
+    name: "Рентгенография поясничного отдела позвоночника в одной проекции"
+    price: 1400
+  - id: rentgenografiya-sheynogo-otdela-pozvonochnika-v-odnoy-proektsii
+    name: "Рентгенография шейного отдела позвоночника в одной проекции"
+    price: 1400
+  - id: rentgenografiya-skulovoy-kosti
+    name: "Рентгенография скуловой кости"
+    price: 1400
+  - id: rentgenografiya-legkikh-v-odnoy-proektsii-lezha
+    name: "Рентгенография легких в одной проекции (лёжа)"
+    price: 1750
+  - id: rentgenografiya-lopatki-v-odnoy-proektsii
+    name: "Рентгенография лопатки в одной проекции"
+    price: 1450
+  - id: rentgenografiya-lopatki-v-dvukh-proektsiyakh
+    name: "Рентгенография лопатки в двух проекциях"
+    price: 1750
+  - id: rentgenografiya-luchezapyastnogo-sustava-v-dvukh-proektsiyakh
+    name: "Рентгенография лучезапястного сустава в двух проекциях"
+    price: 1700
+  - id: rentgenografiya-obeikh-kistey-v-dvukh-proektsiyakh
+    name: "Рентгенография обеих кистей в двух проекциях"
+    price: 3400
+  - id: rentgenografiya-obeikh-kistey-ruk-v-odnoy-proektsii-opredelenie-kostnogo-vozvrasta
+    name: "Рентгенография обеих кистей рук в одной проекции (определение костного возвраста)"
+    price: 2200
+  - id: rentgenografiya-dvukh-kistey-na-artroz-artrit-1-proektsiya
+    name: "Рентгенография двух кистей на артроз, артрит (1 проекция)"
+    price: 2600
+  - id: rentgenografiya-bedrennoy-kosti-v-dvukh-proektsiyakh
+    name: "Рентгенография бедренной кости в двух проекциях"
+    price: 1600
+  - id: rentgenografiya-goleni-v-trekh-proektsiyakh
+    name: "Рентгенография голени в трех проекциях"
+    price: 2000
+  - id: rentgenografiya-golenostopnykh-sustavov-v-odnoy-proektsii-stoya
+    name: "Рентгенография голеностопных суставов в одной проекции (стоя)"
+    price: 2100
+  - id: rentgenografiya-golenostopnykh-sustavov-v-dvukh-proektsiyakh-stoya
+    name: "Рентгенография голеностопных суставов в двух проекциях (стоя)"
+    price: 2900
+  - id: rentgenografiya-kolennykh-sustavov-v-odnoy-proektsii
+    name: "Рентгенография коленных суставов в одной проекции"
+    price: 2600
+  - id: rentgenografiya-kolennykh-sustavov-v-dvukh-proektsiyakh-4-snimka
+    name: "Рентгенография коленных суставов в двух проекциях, 4 снимка"
+    price: 3350
+  - id: rentgenografiya-kolennykh-sustavov-v-odnoy-proektsii-stoya
+    name: "Рентгенография коленных суставов в одной проекции (стоя)"
+    price: 2550
+  - id: rentgenografiya-kolennykh-sustavov-v-dvukh-proektsiyakh-stoya
+    name: "Рентгенография коленных суставов в двух проекциях (стоя)"
+    price: 3350
+  - id: rentgenografiya-kostey-stopy-v-odnoy-proektsii
+    name: "Рентгенография костей стопы в одной проекции"
+    price: 1400
+  - id: rentgenografiya-kostey-stopy-v-dvukh-proektsiyakh
+    name: "Рентгенография костей стопы в двух проекциях"
+    price: 1650
+  - id: rentgenografiya-pyatochnoy-kosti-v-odnoy-proektsii
+    name: "Рентгенография пяточной кости в одной проекции"
+    price: 1400
+  - id: rentgenografiya-stop-v-odnoy-proektsii
+    name: "Рентгенография стоп в одной проекции"
+    price: 1450
+  - id: rentgenografiya-stop-v-dvukh-proektsiyakh-4-snimka
+    name: "Рентгенография стоп в двух проекциях, 4 снимка"
+    price: 3450
+  - id: rentgenografiya-stop-dlya-kombinirovannogo-ploskostopiya-v-2-kh-proektsiyakh-v-masshtabe-100-4-snimka-dlya-voenkomatov
+    name: "Рентгенография стоп для комбинированного плоскостопия в 2-х проекциях, в масштабе 100% (4 снимка) для военкоматов"
+    price: 3550
+  - id: rentgenografiya-stop-na-poperechnoe-ploskostopie-s-fizicheskoy-nagruzkoy-nemasshtabirovannaya
+    name: "Рентгенография стоп на поперечное плоскостопие с физической нагрузкой (немасштабированная)"
+    price: 2000
+  - id: rentgenografiya-stop-na-prodolnoe-ploskostopie-s-fizicheskoy-nagruzkoy-nemasshtabirovannaya
+    name: "Рентгенография стоп на продольное плоскостопие с физической нагрузкой (немасштабированная)"
+    price: 2000
+  - id: rentgenografiya-dvukh-pyatochnykh-kostey-v-odnoy-proektsii
+    name: "Рентгенография двух пяточных костей в одной проекции"
+    price: 1700
+  - id: rentgenografiya-podvzdoshno-kresttsovykh-sochleneniy
+    name: "Рентгенография подвздошно-крестцовых сочленений"
+    price: 1700
+  - id: rentgenografiya-dvukh-tazobedrennykh-sustavov-v-odnoy-proektsii
+    name: "Рентгенография двух тазобедренных суставов в одной проекции"
+    price: 2600
+  - id: rentgenografiya-tazobedrennykh-sustavov-v-dvukh-proektsiyakh
+    name: "Рентгенография тазобедренных суставов в двух проекциях"
+    price: 3550
+  - id: rentgenografiya-grudnogo-otdela-pozvonochnika-v-odnoy-proektsii
+    name: "Рентгенография грудного отдела позвоночника в одной проекции"
+    price: 1400
+  - id: rentgenografiya-kresttsa-i-kopchika-v-odnoy-proektsii
+    name: "Рентгенография крестца и копчика в одной проекции"
+    price: 1400
+  - id: rentgenografiya-kresttsa-i-kopchika-v-dvukh-proektsiyakh
+    name: "Рентгенография крестца и копчика в двух проекциях"
+    price: 1700
+  - id: rentgenografiya-pridatochnykh-pazukh-nosa-2-snimka
+    name: "Рентгенография придаточных пазух носа 2 снимка"
+    price: 1650
