@@ -19,7 +19,7 @@ teaser: "Широкий спектр детских специалистов и 
 - [Детский аллерголог-иммунолог](/uslugi/pediatriya1/priem-detskogo-allergologa-immunologa/)
 - [Детский невролог](/uslugi/pediatriya1/priyem-detskogo-nevrologa/)
 - [Детский травматолог](/uslugi/pediatriya1/detskiy-travmatolog-ortoped/)
-- [Детский гинеколо](/uslugi/pediatriya1/)[г](/uslugi/pediatriya1/)
+- [Детский гинеколог](/uslugi/centr/ginekologiya/priyem-vracha-ginekologa-ginekologa-endokrinologa/)
 - [Гинеколог для девочек подростков](/uslugi/pediatriya1/podrostkovaya-ginekologiya/)
 - [Детский уролог](/uslugi/pediatriya1/priyem-detskogo-vracha-urologa/)
 - [Детский дерматовенеролог](/uslugi/pediatriya1/priem-detskogo-dermatovenerologa/)
