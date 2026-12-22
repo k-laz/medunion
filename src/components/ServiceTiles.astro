@@ -2,15 +2,15 @@
 // A grid of links to service pages: the services of a section, or pages worth
 // seeing from this one. `price` gives the line under a tile ("от 1 500 ₽").
 import { shortTeaser, shortName } from '../lib/content';
-interface Props { items: { data: { url: string; h1: string; teaser?: string; prices: readonly { name: string; price?: number }[] } }[]; price?: (rows: readonly { name: string; price?: number }[]) => string | undefined }
-const { items, price } = Astro.props;
+interface Props { items: { data: { url: string; h1: string; teaser?: string; prices: readonly { name: string; price?: number }[] } }[]; price?: (rows: readonly { name: string; price?: number }[]) => string | undefined; compact?: boolean }
+const { items, price, compact = false } = Astro.props;
 ---
 
-<ul class="tile-grid">
+<ul class:list={['tile-grid', { 'tile-grid-compact': compact }]}>
   {items.map((c) => {
     const p = price?.(c.data.prices);
     return (
-      <li><a class="tile" href={c.data.url}><span class="tile-text"><span class="tile-title">{shortName(c.data.url, c.data.h1)}</span>{c.data.teaser && <span class="tile-teaser">{shortTeaser(c.data.teaser)}</span>}{p && <span class="tile-price">{p}</span>}</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></a></li>
+      <li><a class="tile" href={c.data.url}><span class="tile-text"><span class="tile-title">{shortName(c.data.url, c.data.h1)}</span>{!compact && c.data.teaser && <span class="tile-teaser">{shortTeaser(c.data.teaser)}</span>}{p && <span class="tile-price">{p}</span>}</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></a></li>
     );
   })}
 </ul>
