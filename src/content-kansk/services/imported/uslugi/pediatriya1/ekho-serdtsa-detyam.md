@@ -7,6 +7,9 @@ doctors:
   - "timofeeva-darya-aleksandrovna"
   - "shurdesova-mariya-viktorovna"
 teaser: "Заботливая проверка, маленького сердечка:"
+prices:
+  - name: "Эхокардиография с допплеровским анализом (УЗИ-сердца)"
+    price: 2450
 ---
 
 ## Эхокардиография (Эхо-КГ) детям: зачем и почему важно?
