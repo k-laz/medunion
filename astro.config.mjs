@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
+import { satteri } from '@astrojs/markdown-satteri';
+import linkArticles from './scripts/link-articles.mjs';
 
 // The live domain. Keep it here so canonical links and the sitemap
 // always point at the real domain, even on preview builds.
@@ -20,5 +22,7 @@ export default defineConfig({
   build: { format: 'directory' },
   // The floating Astro toolbar in `npm run dev` covers the mobile booking bar.
   devToolbar: { enabled: false },
+  // Service descriptions: the first mention of a topic links to our article on it
+  markdown: { processor: satteri({ hastPlugins: [linkArticles] }) },
   integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/napisat/') && !sharedCopy(page) })],
 });

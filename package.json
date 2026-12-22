@@ -11,6 +11,7 @@
     "build:kansk": "node scripts/thumbs.mjs && CITY=kansk astro build && node scripts/rehost.mjs dist-kansk && node scripts/hidden-redirects.mjs dist-kansk dist-kansk.redirects.conf dist-kansk.redirects.conf src/content-kansk src/content/articles"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.10",
     "@astrojs/sitemap": "^3.7.4",
     "@fontsource/montserrat": "5.3.0",
     "@fontsource/roboto": "5.3.0",
