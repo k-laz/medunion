@@ -44,10 +44,11 @@ const catalog = isCatalog
       .map((sec) => ({ sec, items: childrenOf(sec.data.url, allServices).sort((a, b) => shortName(a.data.url, a.data.h1).localeCompare(shortName(b.data.url, b.data.h1), 'ru')) }))
   : [];
 
-// Page order: prices, doctors, then the description. A section page without
-// prices of its own starts with its services instead (their tiles show
-// "от ... ₽"); one with prices lists its services after the description.
-const subFirst = !isCatalog && children.length > 0 && prices.length === 0;
+// Page order: prices, doctors, then the description. A section page starts
+// with its services, right under the heading (their tiles show "от ... ₽"),
+// so someone after one of them goes straight there. When the section has its
+// own prices too, the tiles are short (no teaser) to keep the prices close.
+const subFirst = !isCatalog && children.length > 0;
 
 // Context links under the title, only where they apply: an offer for this
 // service (from the offers' own links) and an article on how to prepare or
@@ -95,7 +96,6 @@ const tabs = isCatalog ? [] : [
   doctors.length && { id: 'doctors', label: 'Врачи' },
   hasAbout && { id: 'about', label: 'Описание' },
   d.faq.length && { id: 'faq', label: 'Вопросы' },
-  children.length && !subFirst && { id: 'sub', label: 'Услуги раздела' },
 ].filter(Boolean) as { id: string; label: string }[];
 ---
 
@@ -156,7 +156,7 @@ const tabs = isCatalog ? [] : [
   {subFirst && (
     <section id="sub" class="block">
       <h2>Услуги раздела</h2>
-      <ServiceTiles items={children} price={fromPrice} />
+      <ServiceTiles items={children} price={fromPrice} compact={prices.length > 0} />
     </section>
   )}
 
@@ -228,13 +228,6 @@ const tabs = isCatalog ? [] : [
           <p>{item.a}</p>
         </details>
       ))}
-    </section>
-  )}
-
-  {!isCatalog && !subFirst && children.length > 0 && (
-    <section id="sub" class="block">
-      <h2>Услуги раздела</h2>
-      <ServiceTiles items={children} price={fromPrice} />
     </section>
   )}
 

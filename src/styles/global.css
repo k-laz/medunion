@@ -1046,3 +1046,9 @@ li:nth-child(3n+3) > .post-card .post-card-pic.is-plain { background: var(--tone
 .svc-book-price { color: var(--brand); white-space: nowrap; }
 .svc-book-note { margin-top: 4px !important; font-size: var(--step--1); color: var(--muted); }
 .svc-book-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+/* Section pages with their own prices: the section's services as short tiles
+   above the prices (ServiceTiles compact) */
+.with-nav .tile-grid-compact, .tile-grid-compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tile-grid-compact .tile { padding: 12px 14px; }
+@media (max-width: 1000px) { .with-nav .tile-grid-compact, .tile-grid-compact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .with-nav .tile-grid-compact, .tile-grid-compact { grid-template-columns: 1fr; } }
