@@ -1027,3 +1027,22 @@ li:nth-child(3n+3) > .post-card .post-card-pic.is-plain { background: var(--tone
 .topic-articles a { display: inline-flex; align-items: flex-start; gap: 8px; color: var(--ink); text-decoration: none; }
 .topic-articles a:hover { color: var(--brand); }
 .topic-articles svg { color: var(--brand); flex: none; margin-top: 4px; }
+/* Service pages: the description. It runs the width of the column like the
+   prices and doctors above it; its own headings stay smaller than the page's
+   section headings («Цены», «Врачи», «Описание»), and lists sit closer. */
+.svc-about .prose { max-width: none; font-size: 1rem; line-height: 1.65; }
+.svc-about .prose > :first-child { margin-top: 0; }
+.svc-about .prose h2 { font-size: 1.25rem; font-weight: 600; margin: 1.75rem 0 0.5rem; }
+.svc-about .prose h3 { font-size: 1.0625rem; font-weight: 600; margin: 1.5rem 0 0.4rem; }
+.svc-about .prose :is(h4, h5, h6) { font-size: 1rem; font-weight: 600; margin: 1.25rem 0 0.35rem; }
+.svc-about .prose li { margin-bottom: 0.2em; }
+.svc-about .prose ul, .svc-about .prose ol { margin-bottom: 1em; }
+.svc-about .prose img { max-width: 100%; height: auto; border-radius: var(--radius); }
+.svc-about .topic-articles { max-width: none; }
+/* Booking box at the end of the description */
+.svc-book { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 28px; padding: 20px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.svc-book p { margin: 0; }
+.svc-book-title { font-family: var(--font-head); font-weight: 600; font-size: 1.125rem; color: var(--ink); }
+.svc-book-price { color: var(--brand); white-space: nowrap; }
+.svc-book-note { margin-top: 4px !important; font-size: var(--step--1); color: var(--muted); }
+.svc-book-actions { display: flex; flex-wrap: wrap; gap: 10px; }

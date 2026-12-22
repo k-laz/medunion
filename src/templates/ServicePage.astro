@@ -85,6 +85,8 @@ const topicArticles = serviceArticleLinks
   .filter((e) => e !== undefined)
   .slice(0, 3);
 
+// Lowest price on this page (its own rows, else its services'), for the booking box
+const fromAll = fromPrice(prices.length ? d.prices : children.flatMap((c) => c.data.prices));
 const DOCTORS_SHOWN = 4; // more fold behind «Показать всех врачей»
 const hasAbout = hasText || topicArticles.length > 0;
 const tabs = isCatalog ? [] : [
@@ -182,7 +184,7 @@ const tabs = isCatalog ? [] : [
   )}
 
   {hasAbout && (
-    <section id="about" class="block">
+    <section id="about" class="block svc-about">
       <h2>Описание</h2>
       {hasText && (
         <>
@@ -200,6 +202,18 @@ const tabs = isCatalog ? [] : [
               <li><a href={a.data.url}><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5"/></svg><span>{a.data.h1}</span></a></li>
             ))}
           </ul>
+        </div>
+      )}
+      {hasText && (
+        <div class="svc-book">
+          <div class="svc-book-text">
+            <p class="svc-book-title">Запись на приём{fromAll && <span class="svc-book-price"> {fromAll}</span>}</p>
+            <p class="svc-book-note">Выберите удобное время онлайн или позвоните нам.</p>
+          </div>
+          <div class="svc-book-actions">
+            <a class="btn btn-primary" href={bookingUrl}>Записаться</a>
+            <a class="btn btn-quiet btn-phone" href={`tel:${city.phone.tel}`}>{city.phone.display}</a>
+          </div>
         </div>
       )}
     </section>
