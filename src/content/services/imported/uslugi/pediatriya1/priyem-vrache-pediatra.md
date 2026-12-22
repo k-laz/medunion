@@ -24,7 +24,7 @@ prices:
 - [Детский аллерголог-иммунолог](/uslugi/pediatriya1/priem-detskogo-allergologa-immunologa/)
 - [Детский невролог](/uslugi/pediatriya1/priyem-detskogo-nevrologa/)
 - [Детский травматолог](/uslugi/pediatriya1/detskiy-travmatolog-ortoped/)
-- [Детский гинеколо](/uslugi/pediatriya1/detskiy-vrach-ginekolog/)[г](/uslugi/pediatriya1/detskiy-vrach-ginekolog/)
+- [Детский гинеколог](/uslugi/pediatriya1/detskiy-vrach-ginekolog/)
 - [Гинеколог для девочек подростков](/uslugi/pediatriya1/podrostkovaya-ginekologiya/)
 - [Детский уролог](/uslugi/pediatriya1/priyem-detskogo-vracha-urologa/)
 - [Детский дерматовенеролог](/uslugi/pediatriya1/priem-detskogo-dermatovenerologa/)
