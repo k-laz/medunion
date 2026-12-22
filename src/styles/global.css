@@ -1013,3 +1013,17 @@ li:nth-child(3n+3) > .post-card .post-card-pic.is-plain { background: var(--tone
   .booking-day-n { font-size: 1.1rem; }
   .booking-captcha { grid-template-columns: 1fr; }
 }
+/* Service pages: long doctor lists show the first few (ServicePage.astro) */
+.doctor-cell { display: contents; }
+.is-folded .doctor-more { display: none; }
+.doctors-toggle { margin: 16px 0 4px; }
+/* Service pages: a word in the description linked to our article on it, and
+   the other articles on the service under the text */
+.prose a.article-link { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.prose a.article-link:hover { text-decoration-thickness: 2px; }
+.topic-articles { margin-top: 28px; padding: 20px 24px; border-radius: var(--radius); background: var(--tint); max-width: 70ch; }
+.topic-articles h3 { margin: 0 0 10px; font-size: 1.0625rem; font-weight: 600; }
+.topic-articles ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.topic-articles a { display: inline-flex; align-items: flex-start; gap: 8px; color: var(--ink); text-decoration: none; }
+.topic-articles a:hover { color: var(--brand); }
+.topic-articles svg { color: var(--brand); flex: none; margin-top: 4px; }
