@@ -1,0 +1,40 @@
+title: Услуги процедурного кабинета
+page: /ceny/uslugi-protsedurnogo-kabineta/
+order: 15
+items:
+  - id: plazmolifting-sustava
+    name: "Плазмолифтинг сустава"
+    price: 4000
+  - id: vzyatie-mazka-zabor-mazkov
+    name: "Взятие мазка (забор мазков)"
+    price: 350
+  - id: zabor-krovi-iz-veny-1-issledovanie
+    name: "Забор крови из вены (1 исследование)"
+    price: 170
+  - id: zabor-krovi-iz-veny-bolee-5-ti-issledovaniy
+    name: "Забор крови из вены (более 5-ти исследований)"
+    price: 300
+  - id: zabor-krovi-iz-veny-ot-2-kh-do-5-ti-issledovaniy
+    name: "Забор крови из вены (от 2-х до 5-ти исследований)"
+    price: 250
+  - id: podkozhnaya-inektsiya
+    name: "Подкожная инъекция"
+    price: 100
+  - id: vnutrimyshechnaya-inektsiya
+    name: "Внутримышечная инъекция"
+    price: 200
+  - id: vnutrivennoe-kapelnoe-vvedenie-lekarstvennogo-veshchestva-bez-stoimosti-fiz-rastvora
+    name: "Внутривенное капельное введение лекарственного вещества (без стоимости физ раствора)"
+    price: 550
+  - id: vnutrivennoe-kapelnoe-vvedenie-lekarstvennogo-veshchestva-so-stoimostyu-fiz-rastvora
+    name: "Внутривенное капельное введение лекарственного вещества (со стоимостью физ раствора)"
+    price: 600
+  - id: vnutrivennoe-kapelnoe-vvedenie-neskolkikh-lekarstvennykh-preparatov-bez-stoimosti-fiz-rastvora
+    name: "Внутривенное капельное введение нескольких лекарственных препаратов (без стоимости физ раствора)"
+    price: 850
+  - id: vnutrivennoe-kapelnoe-vvedenie-neskolkikh-lekarstvennykh-preparatov-so-stoimostyu-fizrastvora
+    name: "Внутривенное капельное введение нескольких лекарственных препаратов (со стоимостью физраствора)"
+    price: 950
+  - id: vnutrivennoe-struynoe-vvedenie-lekarstvennogo-preparata-bez-stoimosti-fiz-rastvora
+    name: "Внутривенное струйное введение лекарственного препарата (без стоимости физ раствора)"
+    price: 450

@@ -10,7 +10,7 @@ items:
     price: 3000
   - id: vnutrisustavnoe-vvedenie-preparata-diprospan-bez-stoimosti-preparata
     name: Внутрисуставное введение препарата (Дипроспан) (без стоимости препарата)
-    price: 1800
+    price: 2000
   - id: vnutrisustavnoe-vvedenie-lekarstvennogo-preparata-diprospan-kenalog
     name: Внутрисуставное введение лекарственного препарата (Дипроспан/Кеналог)
     price: 2750
@@ -22,7 +22,7 @@ items:
     price: 2350
   - id: vpravlenie-vyvikhov-sustavov-krupnykh-sustavov-plecho
     name: "Вправление вывихов суставов: крупных суставов (плечо)"
-    price: 2900
+    price: 3400
   - id: vpravlenie-vyvikhov-sustavov-malykh-sustavov-kisti
     name: "Вправление вывихов суставов: малых суставов кисти"
     price: 1900

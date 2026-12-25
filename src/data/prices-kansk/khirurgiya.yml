@@ -4,19 +4,19 @@ order: 12
 items:
   - id: konsultatsiya-khirurga-pervichnaya
     name: Консультация хирурга (первичная)
-    price: 2000
+    price: 3000
   - id: konsultatsiya-khirurga-povtornaya
     name: Консультация хирурга (повторная)
-    price: 2000
+    price: 2900
   - id: vskrytie-gematomy
     name: Вскрытие гематомы
-    price: 2350
+    price: 2500
   - id: vskrytie-paronikhiya
     name: Вскрытие паронихия
     price: 2350
   - id: vskrytie-furunkula
     name: Вскрытие фурункула
-    price: 2550
+    price: 4000
   - id: gistologicheskoe-issledovanie-biologicheskogo-materiala-1-obrazovanie
     name: Гистологическое исследование биологического материала (1 образование)
     price: 2000
@@ -28,13 +28,13 @@ items:
     price: 3600
   - id: kraevaya-rezektsiya-vrosshego-nogtya
     name: Краевая резекция вросшего ногтя
-    price: 4550
+    price: 5000
   - id: perevyazka
     name: Перевязка
-    price: 1200
+    price: 1500
   - id: posleoperatsionnyy-osmotr-khirurga-s-perevyazkoy
     name: Послеоперационный осмотр хирурга с перевязкой
-    price: 1400
+    price: 2200
   - id: punktsiya-limfaticheskogo-uzla-1-lokalizatsiya
     name: Пункция лимфатического узла (1 локализация)
     price: 1500
@@ -46,7 +46,7 @@ items:
     price: 4400
   - id: snyatie-shvov
     name: Снятие швов
-    price: 950
+    price: 1200
   - id: udalenie-ateromy-1-stepeni
     name: Удаление атеромы ( 1 степени)
     price: 5750
@@ -55,10 +55,52 @@ items:
     price: 6700
   - id: udalenie-vrosshego-nogtya
     name: Удаление вросшего ногтя
-    price: 5900
+    price: 6000
   - id: udalenie-lipomy-1-stepeni
     name: Удаление липомы (1 степени)
-    price: 5900
+    price: 6500
   - id: udalenie-lipomy-1-stepeni-s-primeneniem-shovnogo-materiala
     name: Удаление липомы (1 степени) с применением шовного материала
     price: 6650
+  - id: udalenie-nevus-1-stepeni-bez-stoimosti-gistologicheskogo-issledovaniya
+    name: "Удаление невус (1 степени) (без стоимости гистологического исследования)"
+    price: 3200
+  - id: udalenie-nogtevoy-plastiny
+    name: "Удаление ногтевой пластины"
+    price: 1900
+  - id: udalenie-papillomy-1-sht-bez-stoimosti-gistologicheskogo-issledovaniya
+    name: "Удаление папилломы (1 шт) (без стоимости гистологического исследования)"
+    price: 1800
+  - id: udalenie-papillomy-6-do-10-sht-bez-stoimosti-gistologicheskogo-issledovaniya
+    name: "Удаление папилломы (6 до 10 шт) (без стоимости гистологического исследования)"
+    price: 3000
+  - id: udalenie-papillomy-ot-2-do-5-sht-bez-stoimosti-gistologicheskogo-issledovaniya
+    name: "Удаление папилломы (от 2 до 5 шт) (без стоимости гистологического исследования)"
+    price: 2500
+  - id: udalenie-papillomy-keratomy-borodavki-ot-11-do-20-sht-bez-stoimosti-gistologichesskogo-obsledovaniya
+    name: "Удаление папилломы, кератомы, бородавки (от 11 до 20 шт) (без стоимости гистологичесского обследования)"
+    price: 4500
+  - id: udalenie-poverkhnostnykh-inorodnykh-tel
+    name: "Удаление поверхностных инородных тел"
+    price: 4500
+  - id: udalenie-sukhoy-mozoli-giperkeratoz-bez-gistologicheskogo-issledovaniya
+    name: "Удаление сухой мозоли (гиперкератоз) (без гистологического исследования)"
+    price: 4000
+  - id: udalenie-fibromy-1-stepeni
+    name: "Удаление фибромы (1 степени)"
+    price: 6000
+  - id: udalenie-fibromy-i-stepeni-s-primeneniem-shovnogo-materiala
+    name: "Удаление фибромы (I степени) с применением шовного материала"
+    price: 7000
+  - id: khirurgicheskaya-obrabotka-rany
+    name: "Хирургическая обработка раны"
+    price: 2150
+  - id: udalenie-inorodnogo-tela-myagkikh-tkaney-1-stepeni
+    name: "Удаление инородного тела мягких тканей 1 степени"
+    price: 1000
+  - id: udalenie-inorodnogo-tela-myagkikh-tkaney-2-stepeni
+    name: "Удаление инородного тела мягких тканей 2 степени"
+    price: 1600
+  - id: udalenie-inorodnogo-tela-myagkikh-tkaney-3-stepeni
+    name: "Удаление инородного тела мягких тканей 3 степени"
+    price: 2300

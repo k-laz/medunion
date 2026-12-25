@@ -16,7 +16,7 @@ items:
     price: 700
   - id: ekhokardiografiya-s-dopplerovskim-analizom-uzi-serdtsa
     name: Эхокардиография с допплеровским анализом (УЗИ-сердца)
-    price: 2450
+    price: 3100
   - id: elektroentsefalografiya-eeg-30-min
     name: Электроэнцефалография (ЭЭГ) 30 мин
     price: 1900
@@ -29,3 +29,6 @@ items:
   - id: reoentsefalografiya-reg
     name: Реоэнцефалография (РЭГ)
     price: 1450
+  - id: elektroentsefalografiya-eeg-90-min
+    name: "Электроэнцефалография (ЭЭГ) 90 мин"
+    price: 4800

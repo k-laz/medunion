@@ -4,7 +4,70 @@ order: 8
 items:
   - id: vzyatie-mazka-dlya-lora-zabor-mazkov
     name: Взятие мазка ДЛЯ ЛОРА (забор мазков)
-    price: 200
+    price: 150
+  - id: vlivanie-v-gortan-lekarstvennogo-veshchestva
+    name: "Вливание в гортань лекарственного вещества"
+    price: 950
+  - id: vnutrinosovaya-blokada
+    name: "Внутриносовая блокада"
+    price: 1000
+  - id: vskrytie-gematomy-nosovoy-peregorodki
+    name: "Вскрытие гематомы носовой перегородки"
+    price: 2000
+  - id: vskrytie-otogematomy
+    name: "Вскрытие отогематомы"
+    price: 2100
+  - id: produvanie-slukhovykh-trub-po-polittseru
+    name: "Продувание слуховых труб по Политцеру"
+    price: 700
+  - id: promyvanie-lakun-nebnykh-mindalin
+    name: "Промывание лакун небных миндалин"
+    price: 1100
+  - id: punktsiya-pazukhi-nosa-s-dvukh-storon
+    name: "Пункция пазухи носа (с двух сторон)"
+    price: 2300
+  - id: punktsiya-pazukhi-nosa-s-odnoy-storony
+    name: "Пункция пазухи носа (с одной стороны)"
+    price: 1300
+  - id: repozitsiya-kostey-nosa
+    name: "Репозиция костей носа"
+    price: 1300
+  - id: tamponada-nosa-pri-nosovom-krovotechenii
+    name: "Тампонада носа при носовом кровотечении"
+    price: 2000
+  - id: tualet-naruzhnogo-slukhovogo-prokhoda-pri-otomikoze-s-dvukh-storon
+    name: "Туалет наружного слухового прохода при отомикозе (с двух сторон)"
+    price: 1600
+  - id: tualet-naruzhnogo-slukhovogo-prokhoda-pri-otomikoze-s-odnoy-storony
+    name: "Туалет наружного слухового прохода при отомикозе (с одной стороны)"
+    price: 1000
+  - id: tualet-polosti-nosa
+    name: "Туалет полости носа"
+    price: 1000
+  - id: tualet-polosti-ukha
+    name: "Туалет полости уха"
+    price: 990
+  - id: udalenie-inorodnogo-tela-iz-glotki
+    name: "Удаление инородного тела из глотки"
+    price: 2800
+  - id: udalenie-inorodnogo-tela-iz-gortani
+    name: "Удаление инородного тела из гортани"
+    price: 3200
+  - id: udalenie-inorodnogo-tela-iz-naruzhnogo-slukhovogo-prokhoda-s-lekarstvennym-sredstvom-s-odnoy-storony
+    name: "Удаление инородного тела из наружного слухового прохода с лекарственным средством (с одной стороны)"
+    price: 1100
+  - id: vnutrinosnoe-peremeshchenie-lekarstvennykh-veshchestv-po-proettsu-kukushka
+    name: "Внутриносное перемещение лекарственных веществ по Проэтцу (\"кукушка\")"
+    price: 1350
+  - id: udalenie-inorodnogo-tela-iz-nosa
+    name: "Удаление инородного тела из носа"
+    price: 3000
+  - id: udalenie-sernoy-probki-s-dvukh-storon
+    name: "Удаление серной пробки (с двух сторон)"
+    price: 1600
+  - id: udalenie-sernoy-probki-s-odnoy-storony
+    name: "Удаление серной пробки (с одной стороны)"
+    price: 1300
 also:
   - konsultativnyy-priem-vracha-otorinolaringologa-pervichnyy
   - konsultativnyy-priem-vracha-otorinolaringologa-povtornyy

@@ -1,7 +1,16 @@
 title: Дополнительные услуги
 page: /ceny/dopolnitelnye-uslugi/
 order: 14
-items: []
+items:
+  - id: spravka-o-dopuske-v-detskiy-sad-shkolu
+    name: "Справка о допуске в детский сад, школу"
+    price: 600
+  - id: oformlenie-meditsinskoy-spravki-v-basseyn-sportivnuyu-sektsiyu
+    name: "Оформление медицинской справки в бассейн, спортивную секцию"
+    price: 900
+  - id: spravka-o-sostoyanii-zdorovya
+    name: "Справка о состоянии здоровья"
+    price: 1000
 also:
   - paravertebralnaya-blokada-nevrologa-bez-stoimosti-lekrstvennykh-preparatov
   - paravertebralnaya-blokada-nevrologa-s-diprospanom-diprometoy
