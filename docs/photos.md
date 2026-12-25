@@ -17,7 +17,7 @@
 | `bakterialnyy-vaginoz-simptomy-diagnostika-i-lechenie.webp` | https://www.pexels.com/photo/7088498/ | mart-production | Pexels License |
 | `ginekolog-dlya-podrostka.webp` | https://www.pexels.com/photo/7108327/ | pavel-danilyuk | Pexels License |
 | `molochnitsa-ili-vaginalnyy-kandidoz.webp` | https://www.pexels.com/photo/5938358/ | sora-shimazaki | Pexels License |
-| `sindrom-polikistoznykh-yaichnikov-spkya.webp` | https://www.pexels.com/photo/7089394/ | mart-production | Pexels License |
+| `spkya-matka-i-yaichniki.webp` | https://www.pexels.com/photo/7467100/ | nadezhda-moryak | Pexels License |
 | `budushchee-nashikh-sosudov-faktory-riska.webp` | https://www.pexels.com/photo/7108344/ | pavel-danilyuk | Pexels License |
 | `furunkul-simptomy-i-lechenie-u-khirurga-v-krasnoyarske.webp` | https://www.pexels.com/photo/39192334/ | silverkblack | Pexels License |
 | `infitsirovannaya-rana-priznaki-infektsii-obrabotka-i-lechenie.webp` | https://www.pexels.com/photo/6520110/ | rdne | Pexels License |
@@ -57,8 +57,8 @@
 | `uzi-molochnykh-zhelyez-kogda-naznachayut-i-kak-podgotovitsya.webp` | https://www.pexels.com/photo/7659776/ | thirdman | Pexels License |
 | `uzi-myagkikh-tkaney-obsledovanie-uplotneniy-i-obrazovaniy-pod-kozhey.webp` | https://www.pexels.com/photo/34779797/ | carly-dernetz | Pexels License |
 | `uzi-perifericheskikh-nervov-pri-onemenii-i-boli.webp` | https://www.pexels.com/photo/7298399/ | kindelmedia | Pexels License |
-| `uzi-pochek-i-mochevogo-puzyrya-podgotovka-provedenie-i-rezultaty.webp` | https://www.pexels.com/photo/7089339/ | mart-production | Pexels License |
-| `uzi-serdtsa-ekhokardiografiya-chto-pokazyvaet-i-chem-otlichaetsya-ot-ekg.webp` | https://www.pexels.com/photo/7108362/ | pavel-danilyuk | Pexels License |
+| `uzi-pochek-model-pochek.webp` | https://www.pexels.com/photo/7269618/ | karola-g | Pexels License |
+| `uzi-serdtsa-model-serdtsa.webp` | https://www.pexels.com/photo/10064753/ | ggserpa | Pexels License |
 | `uzi-shchitovidnoy-zhelezy-chto-pokazyvaet-issledovanie-i-kogda-ego-naznachayut.webp` | https://www.pexels.com/photo/7108426/ | pavel-danilyuk | Pexels License |
 | `uzi-sosudov-shei-chto-takoe-dupleksnoe-skanirovanie-btsa.webp` | https://www.pexels.com/photo/11352554/ | picasjoe | Pexels License |
 | `uzi-sustavov-kakie-voprosy-pomogaet-reshit-obsledovanie.webp` | https://www.pexels.com/photo/34779532/ | carly-dernetz | Pexels License |
