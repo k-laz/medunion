@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![Аллергический ринит у детей](/upload/covers/allergicheskiy-rinit-u-detey.webp)
+![Мальчик с салфеткой на приёме у врача](/upload/photos/allergicheskiy-rinit-u-detey.webp)
 
 Аллергический ринит у детей: симптомы, причины, аллергены, отличие от простуды, диагностика и лечение. Когда обращаться к детскому аллергологу-иммунологу.
 

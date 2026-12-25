@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ почек и мочевого пузыря: подготовка, проведение и результаты](/upload/covers/uzi-pochek-i-mochevogo-puzyrya-podgotovka-provedenie-i-rezultaty.webp)
+![Врач смотрит на экран аппарата УЗИ](/upload/photos/uzi-pochek-i-mochevogo-puzyrya-podgotovka-provedenie-i-rezultaty.webp)
 
 УЗИ почек и мочевого пузыря помогает оценить органы мочевыделительной системы и может выполняться как совместно, так и отдельно — в зависимости от задачи обследования.
 

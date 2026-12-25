@@ -7,7 +7,7 @@ kind: "article"
 category: "ginekologiya"
 ---
 
-![Гинеколог для подростка](/upload/covers/ginekolog-dlya-podrostka.webp)
+![Врач беседует с девушкой на приёме](/upload/photos/ginekolog-dlya-podrostka.webp)
 
 ## Что лечит подростковый гинеколог:
 

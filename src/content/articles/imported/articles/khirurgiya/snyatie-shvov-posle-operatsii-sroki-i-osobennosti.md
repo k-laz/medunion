@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Снятие швов после операции: сроки и особенности](/upload/covers/snyatie-shvov-posle-operatsii-sroki-i-osobennosti.webp)
+![Руки в перчатках готовят стерильную повязку](/upload/photos/snyatie-shvov-posle-operatsii-sroki-i-osobennosti.webp)
 
 Когда снимают швы после операции? Сроки снятия швов, особенности процедуры, уход за послеоперационной раной и признаки осложнений. Приём хирурга
 

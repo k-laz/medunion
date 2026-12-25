@@ -7,7 +7,7 @@ kind: "article"
 category: "ginekologiya"
 ---
 
-![Молочница, или вагинальный кандидоз](/upload/covers/molochnitsa-ili-vaginalnyy-kandidoz.webp)
+![Женщина держится руками за низ живота](/upload/photos/molochnitsa-ili-vaginalnyy-kandidoz.webp)
 
 Молочница, или вагинальный кандидоз: причины, симптомы, диагностика и лечение. Когда обращаться к гинекологу? Запись на прием в медицинский центр Красноярска.
 

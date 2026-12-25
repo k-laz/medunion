@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![Пора позаботиться о своём здоровье](/upload/covers/pora-pozabotitsya-o-svoyem-zdorove.webp)
+![Мужчина и женщина бегут в парке](/upload/photos/pora-pozabotitsya-o-svoyem-zdorove.webp)
 
 Чтобы выявить болезнь на ранней стадии, когда симптомы еще отсутствуют, а шансы на излечение максимально велики, нужно пройти полное обследование организма.
 

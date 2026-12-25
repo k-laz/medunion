@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ щитовидной железы: что показывает исследование и когда его назначают](/upload/covers/uzi-shchitovidnoy-zhelezy-chto-pokazyvaet-issledovanie-i-kogda-ego-naznachayut.webp)
+![Рука врача на панели аппарата УЗИ](/upload/photos/uzi-shchitovidnoy-zhelezy-chto-pokazyvaet-issledovanie-i-kogda-ego-naznachayut.webp)
 
 УЗИ щитовидной железы — доступный метод оценки её размеров, структуры и видимых узловых изменений.
 

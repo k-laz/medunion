@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Шишка под мышкой — причины и к какому врачу обращаться](/upload/covers/shishka-pod-myshkoy-prichiny-i-k-kakomu-vrachu-obrashchatsya.webp)
+![Пациентка на консультации у врача](/upload/photos/shishka-pod-myshkoy-prichiny-i-k-kakomu-vrachu-obrashchatsya.webp)
 
 Появилась шишка под мышкой? Возможные причины: лимфоузел, воспаление, гидраденит, киста или липома. Когда обращаться к хирургу и какое обследование может понадобиться.
 

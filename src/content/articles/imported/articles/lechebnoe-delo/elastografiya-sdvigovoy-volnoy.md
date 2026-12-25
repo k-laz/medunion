@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![Эластография сдвиговой волной](/upload/covers/elastografiya-sdvigovoy-volnoy.webp)
+![Врач проводит ультразвуковое исследование](/upload/photos/elastografiya-sdvigovoy-volnoy.webp)
 
 Эластография сдвиговой волной – это точный метод для не инвазивной оценки диф-фузных заболеваний печени.
 
