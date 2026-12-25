@@ -19,10 +19,10 @@ items:
     price: 2900
   - id: konsultatsiya-detskogo-nevrologa-pervichnaya
     name: Консультация детского невролога (первичная)
-    price: 2200
+    price: 2800
   - id: konsultatsiya-detskogo-nevrologa-povtornaya
     name: Консультация детского невролога (повторная)
-    price: 2200
+    price: 2800
   - id: konsultatsiya-kardiologa-pervichnaya
     name: Консультация кардиолога (первичная)
     price: 2800
@@ -58,10 +58,40 @@ items:
     price: 2800
   - id: konsultatsiya-sosudistogo-khirurga-professor-popov-v-o-povtornaya
     name: Консультация сосудистого-хирурга (профессор Попов В.О.) повторная
-    price: 2600
+    price: 2800
   - id: konsultatsiya-terapevta-pervichnaya
     name: Консультация терапевта (первичная)
     price: 3000
   - id: konsultatsiya-terapevta-povtornaya
     name: Консультация терапевта (повторная)
     price: 3000
+  - id: konsultatsiya-endokrinologa-pervichnaya
+    name: "Консультация эндокринолога (первичная)"
+    price: 3000
+  - id: konsultatsiya-endokrinologa-povtornaya
+    name: "Консультация эндокринолога (повторная)"
+    price: 3000
+  - id: konsultatsiya-pediatra-gastroenterologa-pervichnaya
+    name: "Консультация педиатра-гастроэнтеролога (первичная)"
+    price: 2000
+  - id: konsultatsiya-pediatra-gastroenterologa-povtornaya
+    name: "Консультация педиатра-гастроэнтеролога (повторная)"
+    price: 1800
+  - id: konsultatsiya-terapevta-gastroenterologa-pervichnaya
+    name: "Консультация терапевта-гастроэнтеролога (первичная)"
+    price: 3000
+  - id: konsultatsiya-terapevta-gastroenterologa-povtornaya
+    name: "Консультация терапевта-гастроэнтеролога (повторная)"
+    price: 3000
+  - id: konsultatsiya-allergologa-detskiy-pervichnaya
+    name: "Консультация аллерголога детский (первичная)"
+    price: 2800
+  - id: konsultatsiya-allergologa-detskiy-povtornaya
+    name: "Консультация аллерголога детский (повторная)"
+    price: 2500
+  - id: konsultatsiya-pediatra-pervichnaya
+    name: "Консультация педиатра (первичная)"
+    price: 3000
+  - id: konsultatsiya-pediatra-povtornaya
+    name: "Консультация педиатра (повторная)"
+    price: 2900

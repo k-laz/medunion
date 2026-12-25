@@ -7,16 +7,16 @@ items:
     price: 2000
   - id: uzi-plevralnoy-polosti
     name: УЗИ плевральной полости
-    price: 1700
+    price: 1600
   - id: uzi-s-tsdk-i-ds-perifericheskikh-sosudov-sonnykh-i-pozvonochnykh-arteriy-uzi-sosudov-shei-kmn
     name: "УЗИ с ЦДК и ДС периферических сосудов: сонных и позвоночных артерий (УЗИ сосудов шеи), КМН"
     price: 2750
   - id: uzi-s-tsdk-i-ds-perifericheskikh-sosudov-arterii-verkhnikh-konechnostey-kmn
     name: "УЗИ с ЦДК и ДС периферических сосудов: артерии верхних конечностей, КМН"
-    price: 2300
+    price: 2500
   - id: uzi-s-tsdk-i-ds-perifericheskikh-sosudov-veny-verkhnikh-konechnostey-kmn
     name: "УЗИ с ЦДК и ДС периферических сосудов: вены верхних конечностей, КМН"
-    price: 2250
+    price: 2450
   - id: uzi-s-tsdk-i-ds-pri-porazheniyakh-myagkikh-tkaney
     name: "УЗИ с ЦДК и ДС: при поражениях мягких тканей"
     price: 1500
@@ -34,10 +34,10 @@ items:
     price: 1600
   - id: ultrazvukovoe-issledovanie-zhelchnogo-puzyrya-s-opredeleniem-funktsii-kmn
     name: Ультразвуковое исследование желчного пузыря с определением функции, КМН
-    price: 1600
+    price: 1800
   - id: ultrazvukovoe-issledovanie-zhelchnogo-puzyrya-kmn
     name: Ультразвуковое исследование желчного пузыря, КМН
-    price: 1300
+    price: 1500
   - id: ultrazvukovoe-issledovanie-zabryushinnogo-prostranstva
     name: Ультразвуковое исследование забрюшинного пространства
     price: 1500
@@ -46,16 +46,25 @@ items:
     price: 1800
   - id: ultrazvukovoe-issledovanie-limfouzlov-1-oblast
     name: Ультразвуковое исследование лимфоузлов (1 область)
-    price: 1200
+    price: 1400
   - id: ultrazvukovoe-issledovanie-limfouzlov-1-oblast-kmn
     name: Ультразвуковое исследование лимфоузлов (1 область), КМН
-    price: 1500
+    price: 1700
   - id: ultrazvukovoe-issledovanie-matki-i-pridatkov-v-dinamike-pervichnoe-follikulogenez
     name: Ультразвуковое исследование матки и придатков (в динамике ПЕРВИЧНОЕ) фолликулогенез
     price: 1500
   - id: ultrazvukovoe-issledovanie-matki-i-pridatkov-v-dinamike-pervichnoe-follikulogenez-kmn
     name: Ультразвуковое исследование матки и придатков (в динамике ПЕРВИЧНОЕ) фолликулогенез, КМН
-    price: 1600
+    price: 1800
   - id: ultrazvukovoe-issledovanie-matki-i-pridatkov-v-dinamike-povtornoe-follikulogenez
     name: Ультразвуковое исследование матки и придатков (в динамике ПОВТОРНОЕ) фолликулогенез
     price: 1400
+  - id: ultrazvukovoe-issledovanie-mochevogo-puzyrya-s-opredeleniem-ostatochnoy-mochi
+    name: "Ультразвуковое исследование мочевого пузыря с определением остаточной мочи"
+    price: 1400
+  - id: ultrazvukovoe-issledovanie-organov-moshonki
+    name: "Ультразвуковое исследование органов мошонки"
+    price: 1700
+  - id: ultrazvukovoe-issledovanie-organov-moshonki-kmn
+    name: "Ультразвуковое исследование органов мошонки, КМН"
+    price: 1800

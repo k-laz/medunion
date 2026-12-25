@@ -52,7 +52,7 @@ items:
     price: 6700
   - id: mrt-pridatochnykh-pazukh-nosa-ves-do-110-kg-obkhvat-bez-ogranicheniy-20-min
     name: МРТ придаточных пазух носа (вес до 110 кг, обхват без ограничений, 20 мин)
-    price: 6000
+    price: 5200
   - id: mrt-sosudov-shei-ves-do-95-kg-obkhvat-bez-ogranicheniy-20-min
     name: МРТ сосудов шеи (вес до 95 кг, обхват без ограничений, 20 мин)
     price: 5600
@@ -62,3 +62,21 @@ items:
   - id: mrt-tazobedrennogo-sustava-1-sustav-ves-do-95-kg-obkhvat-do-128-sm-40-min
     name: МРТ тазобедренного сустава (1 сустав) (вес до 95 кг, обхват до 128 см, 40 мин)
     price: 6400
+  - id: mrt-organov-malogo-taza-ves-do-95-kg-obkhvat-do-128-sm-40-min-s-14-let
+    name: "МРТ органов малого таза (вес до 95 кг, обхват до 128 см, 40 мин, с 14 лет)"
+    price: 6000
+  - id: dopolnitelno-zapis-mrt-mskt-na-nositel-cd-disk
+    name: "Дополнительно запись МРТ, МСКТ на носитель (CD диск)"
+    price: 700
+  - id: dopolnitelno-zapis-mrt-mskt-na-nositel-r-plenka-1-list
+    name: "Дополнительно запись МРТ, МСКТ на носитель (R-пленка) (1 ЛИСТ)"
+    price: 700
+  - id: mrt-myagkikh-tkaney-do-110-kg-60-min
+    name: "МРТ мягких тканей (до 110 кг, 60 мин)"
+    price: 5700
+  - id: mrt-sheynogo-otdela-pozvonochnika-ves-do-110-kg-obkhvat-bez-ogranicheniy-20-min
+    name: "МРТ шейного отдела позвоночника (вес до 110 кг, обхват без ограничений, 20 мин)"
+    price: 5200
+  - id: mrt-doobsledovanie-nepolnoe-obsledovanie-15-minut
+    name: "МРТ дообследование/ неполное обследование (15 минут)"
+    price: 2400

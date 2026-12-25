@@ -29,3 +29,6 @@ items:
   - id: reoentsefalografiya-reg
     name: Реоэнцефалография (РЭГ)
     price: 1450
+  - id: elektroentsefalografiya-eeg-90-min
+    name: "Электроэнцефалография (ЭЭГ) 90 мин"
+    price: 4800

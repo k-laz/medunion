@@ -7,13 +7,13 @@ items:
     price: 8500
   - id: biopsiya-sheyki-matki-s-gistologicheskim-issledovaniem
     name: Биопсия шейки матки с гистологическим исследованием
-    price: 8500
+    price: 10000
   - id: vvedenie-vms
     name: Введение ВМС
     price: 2500
   - id: vskrytie-abstsessa-bartolinovoy-zhelezy
     name: Вскрытие абсцесса бартолиновой железы
-    price: 5000
+    price: 8000
   - id: vulvoskopiya
     name: Вульвоскопия
     price: 3000
@@ -43,7 +43,7 @@ items:
     price: 35000
   - id: kolposkopiya
     name: Кольпоскопия
-    price: 2700
+    price: 3000
   - id: kolposkopiya-vulvoskopiya
     name: Кольпоскопия + Вульвоскопия
     price: 5500
