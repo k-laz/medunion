@@ -8,6 +8,7 @@ import Base from '../layouts/Base.astro';
 import SearchBox from '../components/SearchBox.astro';
 import DoctorCard from '../components/DoctorCard.astro';
 import Ratings from '../components/Ratings.astro';
+import Awards from '../components/Awards.astro';
 import Banners from '../components/Banners.astro';
 import ReviewList from '../components/ReviewList.astro';
 import { clinics, clinicPage, integrations, phones, bookingPage, founded, awards, ratingsChecked, reviewsPage, reviewFormPage } from '../data/site';
@@ -169,21 +170,11 @@ const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true
     <section class="block trust" aria-labelledby="trust-title">
       <h2 class="sr-only" id="trust-title">Медюнион в цифрах</h2>
       <dl class="trust-numbers">
-        <div><dt><span data-since={founded}>{age}</span> <span data-since-word={founded}>{plural(age, 'год', 'года', 'лет')}</span></dt><dd>работаем с 2011 года</dd></div>
-        <div><dt>{doctorCount} {plural(doctorCount, 'врач', 'врача', 'врачей')}</dt><dd>взрослые и детские специалисты</dd></div>
-        <div><dt>{clinicCount} {plural(clinicCount, 'клиника', 'клиники', 'клиник')}</dt><dd>в Красноярске и Канске</dd></div>
+        <div><dt><span class="trust-num" data-since={founded}>{age}</span> <span data-since-word={founded}>{plural(age, 'год', 'года', 'лет')}</span></dt><dd>работаем с 2011 года</dd></div>
+        <div><dt><span class="trust-num">{doctorCount}</span> <span>{plural(doctorCount, 'врач', 'врача', 'врачей')}</span></dt><dd>взрослые и детские специалисты</dd></div>
+        <div><dt><span class="trust-num">{clinicCount}</span> <span>{plural(clinicCount, 'клиника', 'клиники', 'клиник')}</span></dt><dd>в Красноярске и Канске</dd></div>
       </dl>
-      {awardsHere.length > 0 && (
-        <ul class="awards">
-          {awardsHere.map((a) => (
-            <li class="award">
-              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /></svg>
-              <span><strong>{a.url ? <a href={a.url}>{a.title}</a> : a.title}</strong><span class="muted">{a.by}</span></span>
-              <span class="award-years">{a.years}</span>
-            </li>
-          ))}
-        </ul>
-      )}
+      {awardsHere.length > 0 && <Awards items={awardsHere} />}
       <div class="block-head trust-head">
         <h3>Клиники и их рейтинг</h3>
         <a class="link-more" href="/contacts/">Все адреса и контакты</a>

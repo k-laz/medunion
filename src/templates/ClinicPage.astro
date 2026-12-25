@@ -4,6 +4,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import PageHead from '../components/PageHead.astro';
 import Ratings from '../components/Ratings.astro';
+import Awards from '../components/Awards.astro';
 import DoctorCard from '../components/DoctorCard.astro';
 import { clinics, clinicPage, awards, bookingPage, reviewFormPage, type ClinicKey } from '../data/site';
 import { yearsSince, years, plural } from '../lib/content';
@@ -63,17 +64,7 @@ const others = (Object.keys(clinics) as ClinicKey[]).filter((k) => k !== key);
       <a class="link-more" href={`${reviewFormPage}?clinic=${key}`}>Оставить отзыв</a>
     </div>
     <Ratings ratings={c.ratings} />
-    {own.length > 0 && (
-      <ul class="awards">
-        {own.map((a) => (
-          <li class="award">
-            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /></svg>
-            <span><strong>{a.url ? <a href={a.url}>{a.title}</a> : a.title}</strong><span class="muted">{a.by}</span></span>
-            <span class="award-years">{a.years}</span>
-          </li>
-        ))}
-      </ul>
-    )}
+    {own.length > 0 && <Awards items={own} />}
   </section>
 
   {doctors.length > 0 && (
