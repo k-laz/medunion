@@ -10,7 +10,7 @@ items:
     price: 3000
   - id: vnutrisustavnoe-vvedenie-preparata-diprospan-bez-stoimosti-preparata
     name: Внутрисуставное введение препарата (Дипроспан) (без стоимости препарата)
-    price: 1800
+    price: 2000
   - id: vnutrisustavnoe-vvedenie-lekarstvennogo-preparata-diprospan-kenalog
     name: Внутрисуставное введение лекарственного препарата (Дипроспан/Кеналог)
     price: 2750

@@ -4,7 +4,7 @@ order: 5
 items:
   - id: biopsiya-patologicheskikh-obrazovaniy-vlagalishcha-s-gistologicheskim-issledovaniem
     name: Биопсия патологических образований влагалища с гистологическим исследованием
-    price: 8500
+    price: 10000
   - id: biopsiya-sheyki-matki-s-gistologicheskim-issledovaniem
     name: Биопсия шейки матки с гистологическим исследованием
     price: 10000

@@ -7,7 +7,7 @@ items:
     price: 2700
   - id: konsultativnyy-priem-vracha-otorinolaringologa-povtornyy
     name: Консультативный прием врача-оториноларинголога (повторный)
-    price: 2500
+    price: 2700
   - id: konsultatsiya-ginekologa-endokrinologa
     name: Консультация гинеколога-эндокринолога
     price: 3000
@@ -43,7 +43,7 @@ items:
     price: 3400
   - id: konsultatsiya-nevrologa-pervichnaya
     name: Консультация невролога (первичная)
-    price: 2500
+    price: 3000
   - id: konsultatsiya-neyrokhirurga
     name: Консультация нейрохирурга
     price: 3200
