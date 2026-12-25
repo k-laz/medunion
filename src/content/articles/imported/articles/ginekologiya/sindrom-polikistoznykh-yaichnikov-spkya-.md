@@ -7,7 +7,7 @@ kind: "article"
 category: "ginekologiya"
 ---
 
-![Врач с записями рядом с аппаратом УЗИ](/upload/photos/sindrom-polikistoznykh-yaichnikov-spkya.webp)
+![Матка и яичники, вырезанные из бумаги](/upload/photos/spkya-matka-i-yaichniki.webp)
 
 Синдром поликистозных яичников: причины, нерегулярный цикл, акне, избыточный рост волос, трудности с беременностью. Диагностика и лечение СПКЯ у гинеколога в Красноярске.
 
