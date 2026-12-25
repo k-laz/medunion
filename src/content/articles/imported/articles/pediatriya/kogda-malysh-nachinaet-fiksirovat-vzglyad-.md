@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![Когда малыш начинает фиксировать взгляд](/upload/covers/kogda-malysh-nachinaet-fiksirovat-vzglyad.webp)
+![Малыш лежит на животе и внимательно смотрит вперёд](/upload/photos/kogda-malysh-nachinaet-fiksirovat-vzglyad.webp)
 
 ### Когда появляется фиксация взгляда?
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Инфицированная рана — признаки инфекции, обработка и лечение](/upload/covers/infitsirovannaya-rana-priznaki-infektsii-obrabotka-i-lechenie.webp)
+![Перевязка раны на руке](/upload/photos/infitsirovannaya-rana-priznaki-infektsii-obrabotka-i-lechenie.webp)
 
 Инфицированная рана: признаки воспаления и нагноения, причины, диагностика, хирургическая обработка и лечение. Когда необходимо срочно обратиться к хирургу
 

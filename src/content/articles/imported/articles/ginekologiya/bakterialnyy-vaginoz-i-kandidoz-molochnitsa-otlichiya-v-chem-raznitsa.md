@@ -7,7 +7,7 @@ kind: "article"
 category: "ginekologiya"
 ---
 
-![Бактериальный вагиноз и Кандидоз (молочница) отличия в чем разница](/upload/covers/bakterialnyy-vaginoz-i-kandidoz-molochnitsa-otlichiya-v-chem-raznitsa.webp)
+![Врач и пациентка разговаривают в кабинете](/upload/photos/bakterialnyy-vaginoz-i-kandidoz-molochnitsa-otlichiya-v-chem-raznitsa.webp)
 
 Бактериальный вагиноз и Кандидоз (молочница) отличия в чем разница.
 

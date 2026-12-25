@@ -7,7 +7,7 @@ kind: "article"
 category: "travmotologiya"
 ---
 
-![Патология коленного сустава, травмы и заболевания](/upload/covers/patologiya-kolennogo-sustava-travmy-i-zabolevaniya.webp)
+![Мужчина держится руками за колено](/upload/photos/patologiya-kolennogo-sustava-travmy-i-zabolevaniya.webp)
 
 Коленный сустав — это один из самых больших суставов в организме, он образуется двумя самыми большими костями — большеберцовая кость и бедренная кость.
 

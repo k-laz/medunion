@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Послеоперационная гематома — симптомы и когда нужен хирург](/upload/covers/posleoperatsionnaya-gematoma-simptomy-i-kogda-nuzhen-khirurg.webp)
+![Медсестра накладывает повязку на руку](/upload/photos/posleoperatsionnaya-gematoma-simptomy-i-kogda-nuzhen-khirurg.webp)
 
 Послеоперационная гематома: почему появляется, какие симптомы считаются тревожными, диагностика и лечение. Когда после операции необходимо обратиться к хирургу.
 

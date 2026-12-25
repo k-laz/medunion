@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ сердца — эхокардиография: что показывает и чем отличается от ЭКГ](/upload/covers/uzi-serdtsa-ekhokardiografiya-chto-pokazyvaet-i-chem-otlichaetsya-ot-ekg.webp)
+![Датчики ЭКГ на груди пациента](/upload/photos/uzi-serdtsa-ekhokardiografiya-chto-pokazyvaet-i-chem-otlichaetsya-ot-ekg.webp)
 
 Эхокардиография, или ЭхоКГ, — ультразвуковое исследование, которое позволяет увидеть структуры сердца и оценить особенности его работы.
 

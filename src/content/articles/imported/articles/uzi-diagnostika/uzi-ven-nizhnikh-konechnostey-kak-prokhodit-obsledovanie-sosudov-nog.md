@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ вен нижних конечностей: как проходит обследование сосудов ног](/upload/covers/uzi-ven-nizhnikh-konechnostey-kak-prokhodit-obsledovanie-sosudov-nog.webp)
+![Ноги женщины на сером фоне](/upload/photos/uzi-ven-nizhnikh-konechnostey-kak-prokhodit-obsledovanie-sosudov-nog.webp)
 
 УЗИ вен нижних конечностей помогает оценить состояние венозной системы ног и особенности движения крови.
 

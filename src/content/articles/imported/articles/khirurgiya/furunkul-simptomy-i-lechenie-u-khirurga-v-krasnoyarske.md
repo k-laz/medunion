@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Фурункул: симптомы и лечение у хирурга в Красноярске](/upload/covers/furunkul-simptomy-i-lechenie-u-khirurga-v-krasnoyarske.webp)
+![Врач заполняет карту на приёме](/upload/photos/furunkul-simptomy-i-lechenie-u-khirurga-v-krasnoyarske.webp)
 
 Фурункул: симптомы, причины и лечение у хирурга
 

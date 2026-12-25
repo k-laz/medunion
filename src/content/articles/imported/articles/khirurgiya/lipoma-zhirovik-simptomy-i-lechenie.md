@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Липома (жировик): симптомы и лечение](/upload/covers/lipoma-zhirovik-simptomy-i-lechenie.webp)
+![Врач осматривает руку пациента](/upload/photos/lipoma-zhirovik-simptomy-i-lechenie.webp)
 
 Липома (жировик): причины, симптомы и лечение у хирурга
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ молочных желёз: когда назначают и как подготовиться](/upload/covers/uzi-molochnykh-zhelyez-kogda-naznachayut-i-kak-podgotovitsya.webp)
+![Врач держит розовую ленту](/upload/photos/uzi-molochnykh-zhelyez-kogda-naznachayut-i-kak-podgotovitsya.webp)
 
 УЗИ молочных желёз помогает оценить структуру тканей груди, уточнить характер обнаруженного уплотнения и выявить изменения, которые требуют дальнейшей оценки.
 

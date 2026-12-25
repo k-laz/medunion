@@ -10,7 +10,7 @@ group: "social"
 summary: "Детям и родителям из многодетных семей, по удостоверению многодетной семьи."
 ---
 
-![Скидка 4% многодетным семьям](/upload/iblock/bff/64uvhkax3qz7z47kxj835clv6y22wdfu.jpg)
+![Родители с тремя детьми на пикнике в парке](/upload/photos/akciya-skidka-4-mnogodetnym-semyam.webp)
 
 Растет семья? да будут скидки!
 

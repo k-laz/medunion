@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![Детские справки без долгих очередей и лишних переживаний](/upload/covers/detskie-spravki-bez-dolgikh-ocheredey-i-lishnikh-perezhivaniy.webp)
+![Врач разговаривает с девочкой за столом](/upload/photos/detskie-spravki-bez-dolgikh-ocheredey-i-lishnikh-perezhivaniy.webp)
 
 Справка в школу, детский сад, лагерь, бассейн или спортивную секцию — одна из тех задач, которые часто появляются у родителей неожиданно и «нужны уже завтра».
 

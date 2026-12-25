@@ -7,7 +7,7 @@ kind: "article"
 category: "allergologiya-i-pulmonologiya"
 ---
 
-![Укус комара, мошки или пчелы: когда аллергическая реакция опасна?](/upload/covers/ukus-komara-moshki-ili-pchely-kogda-allergicheskaya-reaktsiya-opasna.webp)
+![Мужчина чешет руку после укуса насекомого](/upload/photos/ukus-komara-moshki-ili-pchely-kogda-allergicheskaya-reaktsiya-opasna.webp)
 
 Летом укусы насекомых — частая проблема у взрослых и детей. В большинстве случаев после укуса комара, мошки или пчелы появляется небольшое покраснение, зуд и отек, которые проходят самостоятельно. Но иногда реакция бывает чрезмерной и может быть признаком аллергии.
 

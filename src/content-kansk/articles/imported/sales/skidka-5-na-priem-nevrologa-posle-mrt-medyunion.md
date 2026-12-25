@@ -17,7 +17,7 @@ links:
     url: "/uslugi/centr/nevrologiya/"
 ---
 
-![Скидка 5% на прием невролога после МРТ  ](/upload/iblock/1e7/62bizbhfpzosocvax4b52rcic318rrsj.jpg)
+![Врач рядом с пациентом перед МРТ](/upload/photos/akciya-skidka-5-na-priem-nevrologa-posle-mrt-medyunion.webp)
 
 Скидка 5% на консультацию невролога при прохождении МРТ диагностики
 

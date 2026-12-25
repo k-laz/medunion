@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ периферических нервов: при онемении и боли](/upload/covers/uzi-perifericheskikh-nervov-pri-onemenii-i-boli.webp)
+![Человек держится за запястье](/upload/photos/uzi-perifericheskikh-nervov-pri-onemenii-i-boli.webp)
 
 Онемение, покалывание, боль или неприятные ощущения в руке или ноге могут быть связаны в том числе с состоянием периферических нервов.
 

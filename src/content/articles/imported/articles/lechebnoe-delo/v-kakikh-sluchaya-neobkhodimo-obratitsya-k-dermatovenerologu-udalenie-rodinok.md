@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![В каких случая необходимо обратиться к дерматовенерологу. Удаление родинок.](/upload/covers/v-kakikh-sluchaya-neobkhodimo-obratitsya-k-dermatovenerologu-udalenie-rodinok.webp)
+![Врач рассматривает родинку на руке через лупу](/upload/photos/v-kakikh-sluchaya-neobkhodimo-obratitsya-k-dermatovenerologu-udalenie-rodinok.webp)
 
 В данной статье врач — дерматовенеролог, Кочнева Ирина Валерьевна, ответит на простые, но немаловажные вопросы:
 

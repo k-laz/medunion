@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ лимфоузлов: когда назначают и что оценивает врач](/upload/covers/uzi-limfouzlov-kogda-naznachayut-i-chto-otsenivaet-vrach.webp)
+![Специалист ощупывает шею пациента](/upload/photos/uzi-limfouzlov-kogda-naznachayut-i-chto-otsenivaet-vrach.webp)
 
 УЗИ лимфатических узлов помогает оценить их размеры, форму, внутреннюю структуру и особенности кровотока.
 

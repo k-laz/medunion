@@ -7,7 +7,7 @@ kind: "article"
 category: "ginekologiya"
 ---
 
-![Синдром поликистозных яичников (СПКЯ )](/upload/covers/sindrom-polikistoznykh-yaichnikov-spkya.webp)
+![Врач с записями рядом с аппаратом УЗИ](/upload/photos/sindrom-polikistoznykh-yaichnikov-spkya.webp)
 
 Синдром поликистозных яичников: причины, нерегулярный цикл, акне, избыточный рост волос, трудности с беременностью. Диагностика и лечение СПКЯ у гинеколога в Красноярске.
 

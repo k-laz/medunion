@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![Неонатальный скрининг](/upload/covers/neonatalnyy-skrining.webp)
+![Ножки новорождённого на белой ткани](/upload/photos/neonatalnyy-skrining.webp)
 
 ### Для чего проводят неонатальный скринг?
 
