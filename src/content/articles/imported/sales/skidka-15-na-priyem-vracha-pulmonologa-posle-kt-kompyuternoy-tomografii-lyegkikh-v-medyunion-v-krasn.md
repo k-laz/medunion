@@ -14,7 +14,9 @@ links:
     url: "/uslugi/diagnostika/mskt/kt-legkih/"
 ---
 
-![Скидка 5% на приём врача-пульмонолога после КТ (компьютерной томографии) лёгких в Медюнион в Красноярске](/upload/covers/akciya-skidka-15-na-priyem-vracha-pulmonologa-posle-kt-kompyuternoy-tomografii-lyegkikh-v-medyunion-v-krasn.webp)
+![Врач показывает пациенту снимок лёгких](/upload/photos/akciya-skidka-15-na-priyem-vracha-pulmonologa-posle-kt-kompyuternoy-tomografii-lyegkikh-v-medyunion-v-krasn.webp)
 
 **Скидка 5% на приём врача-пульмонолога после КТ (компьютерной томографии) лёгких**\
 [МСКТ, КТ (компьютерная томография)](/uslugi/diagnostika/mskt/) проводится в Медюнион на Инструментальной, 12 стр 35
+
+Акция действует с 01.01.2025, бессрочно. Имеются противопоказания, необходима консультация специалиста.

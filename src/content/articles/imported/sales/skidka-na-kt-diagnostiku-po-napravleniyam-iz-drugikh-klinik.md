@@ -14,7 +14,7 @@ links:
     url: "/uslugi/diagnostika/mskt/"
 ---
 
-![Скидка на КТ диагностику по направлениям из других клиник](/upload/iblock/a05/2v9leo5wtcccdl6mtmmxtapoxy4jbe38.jpg)
+![Кабинет компьютерной томографии](/upload/photos/akciya-skidka-na-kt-diagnostiku-po-napravleniyam-iz-drugikh-klinik.webp)
 
 Скидка 5 % на КТ диагностику по направлениям из других клиник
 

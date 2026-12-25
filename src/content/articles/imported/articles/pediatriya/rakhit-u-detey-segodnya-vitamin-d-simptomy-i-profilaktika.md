@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![Рахит у детей сегодня: витамин D, симптомы и профилактика](/upload/covers/rakhit-u-detey-segodnya-vitamin-d-simptomy-i-profilaktika.webp)
+![Жёлтые капсулы рядом с баночкой](/upload/photos/rakhit-u-detey-segodnya-vitamin-d-simptomy-i-profilaktika.webp)
 
 Встречается ли рахит у современных детей в России? Причины, роль витамина D, признаки рахита, диагностика, профилактика и когда обращаться к педиатру.
 

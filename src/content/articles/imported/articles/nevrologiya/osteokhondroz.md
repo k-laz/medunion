@@ -7,7 +7,7 @@ kind: "article"
 category: "nevrologiya"
 ---
 
-![Остеохондроз](/upload/covers/osteokhondroz.webp)
+![Врач осматривает шею и спину пациентки](/upload/photos/osteokhondroz.webp)
 
 В данной статье мы затронем одну из самых распространенных причин болей в спине, остеохондроз.
 

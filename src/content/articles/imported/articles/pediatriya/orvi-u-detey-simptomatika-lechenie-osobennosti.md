@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![ОРВИ у детей: симптоматика, лечение, особенности.](/upload/covers/orvi-u-detey-simptomatika-lechenie-osobennosti.webp)
+![Мама измеряет температуру больному ребёнку](/upload/photos/orvi-u-detey-simptomatika-lechenie-osobennosti.webp)
 
 Причиной ОРВИ заболеваний детей являются различные вирусы. Как правило вспышки бывают осенью, зимой и ранней весной.
 

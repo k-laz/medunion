@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ мягких тканей: обследование уплотнений и образований под кожей](/upload/covers/uzi-myagkikh-tkaney-obsledovanie-uplotneniy-i-obrazovaniy-pod-kozhey.webp)
+![Датчик УЗИ у плеча пациента](/upload/photos/uzi-myagkikh-tkaney-obsledovanie-uplotneniy-i-obrazovaniy-pod-kozhey.webp)
 
 Появилось уплотнение, «шишка» или образование под кожей? УЗИ мягких тканей помогает врачу определить, где именно располагается изменение, оценить его размеры и структуру.
 

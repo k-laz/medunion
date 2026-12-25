@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![9 причин обратиться к пульмонологу](/upload/covers/9-prichin-obratitsya-k-pulmonologu.webp)
+![Врач слушает лёгкие пациента стетоскопом](/upload/photos/9-prichin-obratitsya-k-pulmonologu.webp)
 
 Основные причины обращения к врачу-пульмонологу читайте в короткой статье ниже.
 

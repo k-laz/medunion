@@ -7,7 +7,7 @@ kind: "article"
 category: "onkologiya-i-mammologiya"
 ---
 
-![Что нужно знать о раке кожи и солнце](/upload/covers/chto-nuzhno-znat-o-rake-kozhi-i-solntse.webp)
+![Женщина наносит на руку солнцезащитный крем](/upload/photos/chto-nuzhno-znat-o-rake-kozhi-i-solntse.webp)
 
 Сами по себе ожоги не страшны для человека и никак не влияют на здоровье, однако изменения, которые происходят на клеточном уровне, в корне меняют понимание об отдыхе на солнце.
 

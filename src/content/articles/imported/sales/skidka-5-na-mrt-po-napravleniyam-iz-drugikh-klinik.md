@@ -8,7 +8,7 @@ discount: "5%"
 period: "бессрочно"
 ---
 
-![Скидка 5% на МРТ по направлениям из других клиник](https://medunion.group/upload/iblock/6ea/zfoj2jerq8may0ojd4rmxbzmolza5sqr.jpg)
+![Кабинет МРТ](/upload/photos/akciya-skidka-5-na-mrt-po-napravleniyam-iz-drugikh-klinik.webp)
 
 Скидка 5 % на МРТ диагностику по направлениям из других клиник
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "luchevaya-diagnostika"
 ---
 
-![Флюорография и рентген лёгких: в чём разница и что выбрать](/upload/covers/flyuorografiya-i-rentgen-lyegkikh-v-chyem-raznitsa-i-chto-vybrat.webp)
+![Врач рассматривает рентгеновский снимок лёгких](/upload/photos/flyuorografiya-i-rentgen-lyegkikh-v-chyem-raznitsa-i-chto-vybrat.webp)
 
 ## Флюорография и рентгенография (рентген) лёгких
 

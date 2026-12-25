@@ -8,7 +8,7 @@ category: "otorinolaringologiya"
 date: "2026-04-27"
 ---
 
-![Лечение тонзиллита ](/upload/iblock/57e/3cqq9sfgqv9560tapxqeel496ur47v43.jpg)
+![Врач осматривает горло пациентки](/upload/photos/lechenie-tonzillita.webp)
 
 Лечение тонзиллита: эффективные методы и профессиональная помощь
 

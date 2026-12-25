@@ -15,7 +15,7 @@ links:
     url: "/uslugi/centr/ginekologiya/"
 ---
 
-![Прием гинеколога со скидкой 15%](/upload/covers/akciya-priem-ginekologa-so-skidkoy-15.webp)
+![Врач и пациентка на консультации](/upload/photos/akciya-priem-ginekologa-so-skidkoy-15.webp)
 
 Не откладывайте заботу о женском здоровье. Запишитесь на консультацию врача-гинеколога со скидкой 15%.
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "urologiya-"
 ---
 
-![Варикоцеле: симптомы, диагностика и лечение в Красноярске](/upload/covers/varikotsele-simptomy-diagnostika-i-lechenie-v-krasnoyarske.webp)
+![Мужчина на консультации у врача](/upload/photos/varikotsele-simptomy-diagnostika-i-lechenie-v-krasnoyarske.webp)
 
 Варикоцеле: что это такое, причины, симптомы, степени, влияние на фертильность, диагностика и лечение. Запись к урологу в Красноярске.
 

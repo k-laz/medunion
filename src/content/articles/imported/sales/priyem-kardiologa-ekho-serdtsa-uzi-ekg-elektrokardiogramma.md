@@ -18,7 +18,7 @@ links:
     url: "/uslugi/proczedurnyj-kabinet/ekg-ekg-s-nagruzkoy/"
 ---
 
-![Приём кардиолога + ЭХО-сердца (УЗИ) + ЭКГ (электрокардиограмма) = 5500 рублей](/upload/covers/akciya-priyem-kardiologa-ekho-serdtsa-uzi-ekg-elektrokardiogramma.webp)
+![Врач измеряет давление пациенту на приёме](/upload/photos/akciya-priyem-kardiologa-ekho-serdtsa-uzi-ekg-elektrokardiogramma.webp)
 
 Специальная цена: 5500 рублей
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ малого таза у женщин: способы проведения и выбор дня цикла](/upload/covers/uzi-malogo-taza-u-zhenshchin-sposoby-provedeniya-i-vybor-dnya-tsikla.webp)
+![Врач проводит УЗИ](/upload/photos/uzi-malogo-taza-u-zhenshchin-sposoby-provedeniya-i-vybor-dnya-tsikla.webp)
 
 УЗИ органов малого таза помогает оценить матку, эндометрий, яичники и другие структуры малого таза.
 
