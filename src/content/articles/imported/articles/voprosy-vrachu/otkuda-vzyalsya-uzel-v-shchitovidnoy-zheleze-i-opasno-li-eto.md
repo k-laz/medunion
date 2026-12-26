@@ -7,7 +7,7 @@ kind: "article"
 category: "voprosy-vrachu"
 ---
 
-![Женщина касается руками шеи](/upload/photos/otkuda-vzyalsya-uzel-v-shchitovidnoy-zheleze-i-opasno-li-eto.webp)
+![Аппарат УЗИ в кабинете](/upload/photos/uzel-shchitovidnoy-apparat-uzi.webp)
 
 Если при проведении УЗИ у вас обнаружили узел в щитовидной железе, или же вы это сделали самостоятельно методом ощупывания, не стоит пугаться и заниматься поиском самолечения.
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![Женщина держится рукой за шею](/upload/photos/uzi-sosudov-shei-chto-takoe-dupleksnoe-skanirovanie-btsa.webp)
+![Женщина держится рукой за шею](/upload/photos/uzi-sosudov-shei-sheya.webp)
 
 УЗИ сосудов шеи помогает оценить состояние крупных артерий, которые участвуют в кровоснабжении головного мозга.
 

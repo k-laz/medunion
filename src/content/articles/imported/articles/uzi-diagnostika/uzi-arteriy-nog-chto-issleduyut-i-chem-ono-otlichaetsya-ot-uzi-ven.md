@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![Ультразвуковой датчик на ноге пациента](/upload/photos/uzi-arteriy-nog-chto-issleduyut-i-chem-ono-otlichaetsya-ot-uzi-ven.webp)
+![Датчики аппарата УЗИ](/upload/photos/uzi-arteriy-datchiki.webp)
 
 УЗИ артерий нижних конечностей позволяет оценить кровоснабжение ног, состояние артериальных сосудов и особенности кровотока.
 

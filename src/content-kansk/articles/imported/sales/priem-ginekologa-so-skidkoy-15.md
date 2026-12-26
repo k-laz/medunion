@@ -15,7 +15,7 @@ links:
     url: "/uslugi/centr/ginekologiya/"
 ---
 
-![Врач и пациентка на консультации](/upload/photos/akciya-priem-ginekologa-so-skidkoy-15.webp)
+![Врач за столом в кабинете с аппаратом УЗИ](/upload/photos/akciya-ginekolog-kabinet-uzi.webp)
 
 Не откладывайте заботу о женском здоровье. Запишитесь на консультацию врача-гинеколога со скидкой 15%.
 

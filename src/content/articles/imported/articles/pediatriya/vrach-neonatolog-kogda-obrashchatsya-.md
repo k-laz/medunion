@@ -7,7 +7,7 @@ kind: "article"
 category: "pediatriya"
 ---
 
-![Врач осматривает новорождённого](/upload/photos/vrach-neonatolog-kogda-obrashchatsya.webp)
+![Рука новорождённого на белом пледе](/upload/photos/neonatolog-ruchka-malysha.webp)
 
 ### Кто такой врач-неонатолог?
 

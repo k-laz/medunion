@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![Мужчина и женщина бегут в парке](/upload/photos/pora-pozabotitsya-o-svoyem-zdorove.webp)
+![Люди гуляют по набережной Енисея в Красноярске](/upload/photos/progulka-po-naberezhnoy-krasnoyarsk.webp)
 
 Чтобы выявить болезнь на ранней стадии, когда симптомы еще отсутствуют, а шансы на излечение максимально велики, нужно пройти полное обследование организма.
 

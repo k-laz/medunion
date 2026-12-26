@@ -8,7 +8,7 @@ category: "otorinolaringologiya"
 date: "2026-04-27"
 ---
 
-![Врач осматривает горло пациентки](/upload/photos/lechenie-tonzillita.webp)
+![Врач осматривает горло пациентки шпателем](/upload/photos/tonzillit-osmotr-gorla.webp)
 
 Лечение тонзиллита: эффективные методы и профессиональная помощь
 

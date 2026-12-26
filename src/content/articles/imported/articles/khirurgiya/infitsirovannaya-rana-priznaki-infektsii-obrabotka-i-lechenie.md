@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Перевязка раны на руке](/upload/photos/infitsirovannaya-rana-priznaki-infektsii-obrabotka-i-lechenie.webp)
+![Бинты, ватные диски, пластырь и ножницы на белом столе](/upload/photos/rana-perevyazochnye-materialy.webp)
 
 Инфицированная рана: признаки воспаления и нагноения, причины, диагностика, хирургическая обработка и лечение. Когда необходимо срочно обратиться к хирургу
 

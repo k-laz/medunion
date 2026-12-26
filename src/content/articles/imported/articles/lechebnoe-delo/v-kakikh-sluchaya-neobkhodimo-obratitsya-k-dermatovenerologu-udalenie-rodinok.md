@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![Врач рассматривает родинку на руке через лупу](/upload/photos/v-kakikh-sluchaya-neobkhodimo-obratitsya-k-dermatovenerologu-udalenie-rodinok.webp)
+![Родинки на коже спины](/upload/photos/rodinki-na-spine.webp)
 
 В данной статье врач — дерматовенеролог, Кочнева Ирина Валерьевна, ответит на простые, но немаловажные вопросы:
 
