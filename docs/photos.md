@@ -1,6 +1,6 @@
-# Фото для акций и статей
+# Фото для акций, статей и новостей
 
-Обложки акций и статей лежат в `public/upload/photos/`: просто фото, без надписей и логотипов.
+Обложки акций, статей и новостей лежат в `public/upload/photos/`: просто фото, без надписей и логотипов.
 Все обрезаны до 1280×800 (16:10), чтобы целиком заполнять карточку на главной (`scripts/thumbs.mjs`).
 
 Фото с Pexels можно бесплатно использовать на коммерческих сайтах и обрезать, подпись автора не обязательна
@@ -72,3 +72,8 @@
 | `akciya-skidka-5-na-priem-nevrologa-posle-mrt-medyunion.webp` | https://www.pexels.com/photo/15277947/ | charlss-gonzhu | Pexels License |
 | `akciya-skidka-5-na-mrt-po-napravleniyam-iz-drugikh-klinik.webp` | /upload/iblock/9f7/37s14p9yh0qljh2vcz98ktl4foul55bj.jpeg | Медюнион | фото уже было на сайте |
 | `akciya-skidka-na-kt-diagnostiku-po-napravleniyam-iz-drugikh-klinik.webp` | /upload/iblock/985/adgzrl8zhwb2y584trvkkxcnxkm3piol.JPG | Медюнион | фото уже было на сайте |
+| `novost-den-pozhilogo-cheloveka.webp` | https://www.pexels.com/photo/8145945/ | sofia-shultz-59970339 | Pexels License |
+| `novost-urok-v-shkole.webp` | https://www.pexels.com/photo/36650154/ | valentin-ivantsov-2154772556 | Pexels License |
+| `novost-mskt-32-sreza.webp` | /upload/iblock/985/adgzrl8zhwb2y584trvkkxcnxkm3piol.JPG | Медюнион | фото уже было на сайте |
+| `novost-omurali-utro-na-enisee.webp` | src/assets/doctors/omurali-aktilek.jpg | Медюнион | фото врача с сайта, фон продолжен по бокам |
+| `novost-kozulina-utro-na-enisee.webp` | src/assets/doctors/kozulina-ekaterina-aleksandrovna.jpg | Медюнион | фото врача с сайта, фон продолжен по бокам |
