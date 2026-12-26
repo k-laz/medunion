@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![Врач проводит УЗИ живота и смотрит на экран](/upload/photos/uzi-bryushnoy-polosti-v-krasnoyarske-podgotovka-i-chto-vkhodit-medyunion.webp)
+![Врач проводит УЗИ живота](/upload/photos/uzi-bryushnoy-osmotr.webp)
 
 УЗИ брюшной полости помогает оценить состояние внутренних органов без рентгеновского излучения и может назначаться как при наличии жалоб, так и для контроля ранее выявленных изменений.
 

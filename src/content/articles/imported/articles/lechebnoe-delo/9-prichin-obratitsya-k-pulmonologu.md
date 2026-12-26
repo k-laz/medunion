@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![Врач слушает лёгкие пациента стетоскопом](/upload/photos/9-prichin-obratitsya-k-pulmonologu.webp)
+![Врач в белом халате и колпаке слушает пациентку стетоскопом](/upload/photos/pulmonolog-slushaet-lyegkie.webp)
 
 Основные причины обращения к врачу-пульмонологу читайте в короткой статье ниже.
 

@@ -7,7 +7,7 @@ kind: "article"
 category: "uzi-diagnostika"
 ---
 
-![УЗИ плечевого сустава](/upload/photos/uzi-sustavov-kakie-voprosy-pomogaet-reshit-obsledovanie.webp)
+![УЗИ плечевого сустава](/upload/photos/uzi-sustavov-plecho.webp)
 
 УЗИ суставов помогает оценить многие мягкотканные структуры в области сустава и определить, есть ли жидкость, изменения синовиальной оболочки, сухожилий и других доступных ультразвуку тканей.
 

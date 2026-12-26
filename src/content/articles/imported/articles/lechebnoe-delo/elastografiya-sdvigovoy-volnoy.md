@@ -7,7 +7,7 @@ kind: "article"
 category: "lechebnoe-delo"
 ---
 
-![Врач проводит ультразвуковое исследование](/upload/photos/elastografiya-sdvigovoy-volnoy.webp)
+![Врач работает на аппарате УЗИ](/upload/photos/elastografiya-apparat-uzi.webp)
 
 Эластография сдвиговой волной – это точный метод для не инвазивной оценки диф-фузных заболеваний печени.
 

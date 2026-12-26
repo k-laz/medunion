@@ -7,7 +7,7 @@ kind: "article"
 category: "khirurgiya"
 ---
 
-![Медсестра накладывает повязку на руку](/upload/photos/posleoperatsionnaya-gematoma-simptomy-i-kogda-nuzhen-khirurg.webp)
+![Врач записывает жалобы пациентки в кабинете](/upload/photos/gematoma-priem-vracha.webp)
 
 Послеоперационная гематома: почему появляется, какие симптомы считаются тревожными, диагностика и лечение. Когда после операции необходимо обратиться к хирургу.
 

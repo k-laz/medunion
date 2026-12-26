@@ -7,7 +7,7 @@ kind: "article"
 category: "luchevaya-diagnostika"
 ---
 
-![Врач рассматривает рентгеновский снимок лёгких](/upload/photos/flyuorografiya-i-rentgen-lyegkikh-v-chyem-raznitsa-i-chto-vybrat.webp)
+![Врач в маске и перчатках рассматривает рентгеновский снимок лёгких](/upload/photos/flyuorografiya-vrach-smotrit-snimok.webp)
 
 ## Флюорография и рентгенография (рентген) лёгких
 
