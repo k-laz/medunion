@@ -143,6 +143,20 @@ export const bookingPage = '/appointment/';
 // while off, that page books by phone.
 export const bookingFormOn = false;
 
+// The page behind the QR code on the clinic's business cards (src/pages/[card].astro).
+// PRINTED ON PAPER: never change or delete `path`. What the buttons open can
+// change at any time, and the cards stay right.
+export const cardPage = {
+  path: '/card/',
+  // «Записаться»: the home page for now. When online booking opens, put its address here.
+  booking: '/',
+  vk: 'https://vk.ru/medunion',
+  // The clinic's booking number in MAX. MAX has no link made from a phone number,
+  // so its own link (https://max.ru/u/...) has to be copied in the app on that
+  // phone. While it is empty, the button shows the number and copies it.
+  max: { link: '', phone: { display: '8 (905) 976-27-10', copy: '+79059762710' } },
+};
+
 // Analytics, call tracking and chat only load on the real site.
 // Preview builds stay silent so test visits don't pollute Metrica.
 export const isProduction = import.meta.env.PUBLIC_SITE_ENV === 'production';

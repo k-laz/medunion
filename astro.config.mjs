@@ -24,5 +24,5 @@ export default defineConfig({
   devToolbar: { enabled: false },
   // Service descriptions: the first mention of a topic links to our article on it
   markdown: { processor: satteri({ hastPlugins: [linkArticles] }) },
-  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/napisat/') && !sharedCopy(page) })],
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/napisat/') && !page.endsWith('/card/') && !sharedCopy(page) })],
 });
